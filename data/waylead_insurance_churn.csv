@@ -1,0 +1,2501 @@
+Customer_ID,Age,Gender,Location,Policy_Type,Tenure_Months,Monthly_Premium,Claims_Filed,Claim_Outcome,Churn
+WL-0001,60,Female,Lagos,Auto,27,20240,1,Settled,No
+WL-0002,50,Male,Port Harcourt,Auto,17,22264,1,Denied,Yes
+WL-0003,36,Female,Lagos,Auto,29,22000,0,No Claim Filed,No
+WL-0004,64,Male,Abuja,Health,56,32200,0,No Claim Filed,No
+WL-0005,29,Male,Lagos,Auto,3,22000,0,No Claim Filed,No
+WL-0006,42,Male,Kano,Auto,43,22000,0,No Claim Filed,No
+WL-0007,60,Male,Enugu,Auto,20,20240,0,No Claim Filed,No
+WL-0008,40,Female,Kano,Auto,24,22000,0,No Claim Filed,Yes
+WL-0009,44,Female,Lagos,Auto,30,31460,2,Denied,No
+WL-0010,32,Female,Lagos,Auto,60,22000,0,No Claim Filed,No
+WL-0011,32,Male,Abuja,Health,2,35000,0,No Claim Filed,No
+WL-0012,45,Male,Lagos,Auto,1,22000,0,No Claim Filed,No
+WL-0013,57,Male,Lagos,Auto,6,20240,1,Settled,No
+WL-0014,61,Female,Abuja,Auto,60,20240,0,No Claim Filed,No
+WL-0015,45,Female,Abuja,Auto,36,22000,0,No Claim Filed,No
+WL-0016,24,Male,Enugu,Home,27,55000,0,No Claim Filed,No
+WL-0017,43,Male,Lagos,Auto,2,22000,1,Settled,Yes
+WL-0018,23,Female,Lagos,Home,60,71500,2,Delayed,Yes
+WL-0019,45,Female,Lagos,Auto,48,28600,2,Settled,No
+WL-0020,51,Female,Kano,Health,31,32200,0,No Claim Filed,No
+WL-0021,59,Female,Port Harcourt,Auto,12,20240,1,Settled,Yes
+WL-0022,23,Male,Port Harcourt,Health,3,35000,0,No Claim Filed,Yes
+WL-0023,42,Male,Kano,Auto,25,22000,0,No Claim Filed,No
+WL-0024,54,Female,Abuja,Auto,36,20240,0,No Claim Filed,Yes
+WL-0025,33,Female,Abuja,Health,3,35000,0,No Claim Filed,No
+WL-0026,43,Male,Lagos,Health,29,35000,1,Delayed,No
+WL-0027,46,Female,Abuja,Auto,10,20240,0,No Claim Filed,No
+WL-0028,48,Female,Abuja,Auto,41,20240,0,No Claim Filed,No
+WL-0029,63,Female,Abuja,Auto,22,20240,0,No Claim Filed,No
+WL-0030,49,Female,Kano,Health,4,32200,0,No Claim Filed,Yes
+WL-0031,37,Male,Enugu,Auto,21,22000,1,Settled,No
+WL-0032,36,Male,Port Harcourt,Auto,15,22000,1,Settled,No
+WL-0033,24,Male,Port Harcourt,Health,6,35000,1,Settled,No
+WL-0034,58,Female,Abuja,Home,52,50600,0,No Claim Filed,No
+WL-0035,28,Female,Lagos,Health,1,35000,0,No Claim Filed,No
+WL-0036,42,Female,Lagos,Health,11,35000,0,No Claim Filed,No
+WL-0037,30,Male,Abuja,Health,1,45500,2,Settled,No
+WL-0038,60,Female,Port Harcourt,Auto,3,26312,3,Settled,No
+WL-0039,39,Female,Lagos,Auto,10,22000,1,Settled,No
+WL-0040,25,Female,Kano,Health,2,35000,0,No Claim Filed,Yes
+WL-0041,46,Female,Lagos,Auto,26,20240,0,No Claim Filed,Yes
+WL-0042,35,Female,Lagos,Home,3,55000,0,No Claim Filed,No
+WL-0043,30,Male,Abuja,Auto,34,22000,1,Settled,Yes
+WL-0044,47,Male,Lagos,Auto,2,20240,1,Settled,No
+WL-0045,23,Male,Lagos,Home,2,78650,2,Denied,Yes
+WL-0046,41,Male,Lagos,Health,11,38500,1,Denied,Yes
+WL-0047,49,Female,Port Harcourt,Auto,60,20240,0,No Claim Filed,Yes
+WL-0048,28,Female,Lagos,Health,29,35000,0,No Claim Filed,Yes
+WL-0049,29,Male,Abuja,Health,42,35000,0,No Claim Filed,No
+WL-0050,56,Male,Abuja,Auto,5,20240,0,No Claim Filed,No
+WL-0051,35,Female,Lagos,Auto,51,22000,0,No Claim Filed,No
+WL-0052,38,Male,Enugu,Health,1,35000,1,Settled,No
+WL-0053,57,Male,Lagos,Home,7,50600,1,Delayed,Yes
+WL-0054,61,Male,Enugu,Auto,27,20240,0,No Claim Filed,No
+WL-0055,25,Male,Abuja,Home,14,55000,0,No Claim Filed,Yes
+WL-0056,23,Male,Enugu,Home,60,55000,0,No Claim Filed,Yes
+WL-0057,27,Male,Lagos,Auto,1,22000,1,Delayed,No
+WL-0058,63,Male,Abuja,Health,60,32200,0,No Claim Filed,No
+WL-0059,25,Female,Lagos,Auto,28,22000,0,No Claim Filed,No
+WL-0060,50,Male,Lagos,Auto,23,20240,1,Delayed,Yes
+WL-0061,39,Female,Abuja,Health,2,35000,0,No Claim Filed,No
+WL-0062,47,Male,Lagos,Home,9,50600,0,No Claim Filed,Yes
+WL-0063,55,Male,Abuja,Health,60,32200,1,Settled,No
+WL-0064,31,Female,Lagos,Auto,13,22000,1,Settled,Yes
+WL-0065,57,Male,Lagos,Auto,31,20240,1,Delayed,No
+WL-0066,35,Male,Port Harcourt,Auto,60,22000,0,No Claim Filed,No
+WL-0067,52,Female,Lagos,Auto,9,20240,0,No Claim Filed,No
+WL-0068,36,Female,Abuja,Auto,25,22000,1,Settled,No
+WL-0069,29,Male,Abuja,Health,34,35000,0,No Claim Filed,No
+WL-0070,35,Male,Port Harcourt,Auto,6,22000,1,Settled,No
+WL-0071,44,Female,Lagos,Health,5,45500,2,Settled,No
+WL-0072,61,Male,Abuja,Auto,18,28943,2,Denied,No
+WL-0073,42,Female,Enugu,Health,14,35000,0,No Claim Filed,No
+WL-0074,37,Female,Port Harcourt,Auto,36,22000,0,No Claim Filed,Yes
+WL-0075,39,Female,Abuja,Auto,3,22000,0,No Claim Filed,No
+WL-0076,45,Male,Abuja,Auto,60,22000,1,Settled,No
+WL-0077,47,Female,Port Harcourt,Auto,1,20240,0,No Claim Filed,No
+WL-0078,46,Male,Abuja,Home,26,50600,0,No Claim Filed,Yes
+WL-0079,62,Male,Lagos,Auto,24,20240,0,No Claim Filed,Yes
+WL-0080,50,Male,Lagos,Health,5,32200,0,No Claim Filed,No
+WL-0081,36,Female,Port Harcourt,Home,5,55000,0,No Claim Filed,No
+WL-0082,22,Male,Lagos,Health,45,35000,0,No Claim Filed,No
+WL-0083,46,Male,Port Harcourt,Auto,60,20240,1,Settled,Yes
+WL-0084,28,Male,Lagos,Home,10,55000,0,No Claim Filed,No
+WL-0085,30,Female,Abuja,Auto,17,22000,0,No Claim Filed,No
+WL-0086,45,Female,Lagos,Auto,13,22000,1,Settled,Yes
+WL-0087,22,Female,Lagos,Home,3,55000,1,Delayed,Yes
+WL-0088,29,Male,Enugu,Health,32,35000,0,No Claim Filed,No
+WL-0089,45,Male,Kano,Auto,49,22000,0,No Claim Filed,No
+WL-0090,32,Female,Abuja,Auto,11,22000,1,Settled,No
+WL-0091,38,Male,Abuja,Auto,60,22000,0,No Claim Filed,Yes
+WL-0092,29,Male,Abuja,Auto,3,22000,0,No Claim Filed,No
+WL-0093,56,Female,Abuja,Auto,31,20240,0,No Claim Filed,No
+WL-0094,56,Female,Abuja,Home,17,50600,0,No Claim Filed,No
+WL-0095,54,Female,Lagos,Home,17,50600,0,No Claim Filed,No
+WL-0096,26,Female,Abuja,Home,18,71500,2,Settled,No
+WL-0097,63,Female,Port Harcourt,Auto,9,20240,1,Settled,No
+WL-0098,60,Male,Enugu,Health,36,32200,0,No Claim Filed,No
+WL-0099,62,Female,Lagos,Home,36,50600,0,No Claim Filed,No
+WL-0100,49,Female,Port Harcourt,Home,10,50600,1,Settled,No
+WL-0101,28,Male,Abuja,Auto,51,22000,0,No Claim Filed,Yes
+WL-0102,30,Female,Lagos,Auto,11,22000,0,No Claim Filed,No
+WL-0103,29,Female,Lagos,Auto,37,22000,1,Settled,No
+WL-0104,33,Female,Lagos,Health,4,35000,1,Settled,No
+WL-0105,55,Female,Lagos,Health,6,32200,0,No Claim Filed,No
+WL-0106,54,Female,Lagos,Health,11,32200,1,Settled,Yes
+WL-0107,44,Female,Port Harcourt,Auto,26,22000,0,No Claim Filed,No
+WL-0108,45,Male,Port Harcourt,Auto,30,22000,0,No Claim Filed,No
+WL-0109,58,Female,Abuja,Auto,15,20240,0,No Claim Filed,No
+WL-0110,56,Male,Kano,Auto,3,20240,1,Settled,No
+WL-0111,61,Male,Lagos,Auto,14,20240,1,Delayed,No
+WL-0112,43,Male,Lagos,Health,33,35000,1,Settled,No
+WL-0113,48,Male,Abuja,Auto,32,20240,0,No Claim Filed,No
+WL-0114,56,Male,Lagos,Health,5,32200,0,No Claim Filed,Yes
+WL-0115,22,Female,Lagos,Auto,1,22000,0,No Claim Filed,Yes
+WL-0116,56,Female,Lagos,Auto,40,20240,0,No Claim Filed,No
+WL-0117,58,Female,Lagos,Auto,4,20240,0,No Claim Filed,No
+WL-0118,35,Male,Port Harcourt,Home,3,71500,2,Settled,No
+WL-0119,24,Female,Lagos,Auto,1,22000,1,Settled,No
+WL-0120,22,Female,Abuja,Health,16,35000,0,No Claim Filed,No
+WL-0121,26,Female,Lagos,Auto,20,22000,0,No Claim Filed,No
+WL-0122,47,Male,Abuja,Home,29,50600,0,No Claim Filed,No
+WL-0123,35,Male,Lagos,Health,10,35000,1,Settled,No
+WL-0124,60,Male,Port Harcourt,Auto,35,20240,1,Settled,No
+WL-0125,48,Male,Lagos,Health,6,32200,1,Settled,No
+WL-0126,30,Male,Lagos,Auto,51,22000,0,No Claim Filed,No
+WL-0127,36,Female,Abuja,Home,24,55000,0,No Claim Filed,No
+WL-0128,36,Male,Lagos,Auto,25,28600,2,Delayed,Yes
+WL-0129,47,Male,Lagos,Auto,7,26312,3,Settled,No
+WL-0130,63,Male,Lagos,Health,3,32200,0,No Claim Filed,No
+WL-0131,34,Male,Kano,Health,18,35000,0,No Claim Filed,Yes
+WL-0132,53,Male,Lagos,Auto,27,20240,0,No Claim Filed,No
+WL-0133,60,Male,Abuja,Health,3,41860,2,Settled,No
+WL-0134,53,Male,Lagos,Auto,60,20240,1,Settled,No
+WL-0135,25,Female,Lagos,Auto,60,22000,1,Settled,No
+WL-0136,51,Female,Lagos,Health,23,32200,0,No Claim Filed,Yes
+WL-0137,58,Male,Kano,Auto,60,20240,0,No Claim Filed,No
+WL-0138,44,Male,Lagos,Auto,6,22000,0,No Claim Filed,No
+WL-0139,60,Female,Lagos,Health,1,41860,2,Settled,No
+WL-0140,36,Male,Lagos,Auto,2,22000,0,No Claim Filed,Yes
+WL-0141,64,Male,Lagos,Health,25,32200,1,Settled,Yes
+WL-0142,50,Female,Lagos,Auto,2,20240,0,No Claim Filed,No
+WL-0143,57,Male,Abuja,Auto,60,26312,2,Settled,Yes
+WL-0144,34,Female,Lagos,Auto,5,22000,1,Settled,No
+WL-0145,53,Female,Lagos,Health,11,32200,0,No Claim Filed,No
+WL-0146,28,Male,Port Harcourt,Health,49,35000,1,Settled,No
+WL-0147,43,Male,Lagos,Auto,7,22000,0,No Claim Filed,No
+WL-0148,49,Female,Lagos,Auto,8,20240,0,No Claim Filed,No
+WL-0149,23,Male,Lagos,Home,29,55000,0,No Claim Filed,No
+WL-0150,63,Male,Abuja,Auto,10,26312,2,Settled,No
+WL-0151,27,Female,Lagos,Home,7,71500,2,Settled,No
+WL-0152,49,Male,Abuja,Auto,9,20240,0,No Claim Filed,Yes
+WL-0153,49,Male,Lagos,Health,19,32200,1,Settled,No
+WL-0154,41,Female,Abuja,Auto,60,22000,1,Settled,No
+WL-0155,51,Male,Lagos,Home,51,50600,1,Settled,No
+WL-0156,32,Female,Abuja,Health,10,35000,0,No Claim Filed,No
+WL-0157,49,Female,Port Harcourt,Auto,13,20240,0,No Claim Filed,Yes
+WL-0158,46,Female,Abuja,Auto,18,20240,1,Settled,No
+WL-0159,60,Male,Lagos,Health,60,32200,0,No Claim Filed,No
+WL-0160,54,Female,Lagos,Health,6,32200,0,No Claim Filed,No
+WL-0161,22,Male,Lagos,Auto,13,22000,1,Settled,No
+WL-0162,48,Female,Lagos,Auto,37,20240,0,No Claim Filed,No
+WL-0163,34,Male,Lagos,Health,60,45500,2,Settled,Yes
+WL-0164,62,Male,Port Harcourt,Auto,5,20240,0,No Claim Filed,No
+WL-0165,24,Male,Lagos,Health,8,45500,2,Settled,Yes
+WL-0166,60,Female,Lagos,Auto,8,20240,0,No Claim Filed,No
+WL-0167,27,Female,Abuja,Home,1,55000,0,No Claim Filed,No
+WL-0168,29,Male,Abuja,Home,27,55000,0,No Claim Filed,No
+WL-0169,48,Male,Lagos,Home,32,50600,1,Settled,No
+WL-0170,30,Female,Port Harcourt,Auto,26,22000,1,Settled,No
+WL-0171,58,Male,Lagos,Home,3,50600,0,No Claim Filed,No
+WL-0172,54,Male,Port Harcourt,Auto,3,20240,0,No Claim Filed,No
+WL-0173,63,Female,Port Harcourt,Health,7,32200,1,Settled,No
+WL-0174,45,Male,Port Harcourt,Auto,10,22000,0,No Claim Filed,No
+WL-0175,36,Female,Abuja,Auto,44,22000,1,Delayed,No
+WL-0176,53,Male,Lagos,Home,5,50600,0,No Claim Filed,No
+WL-0177,53,Male,Lagos,Auto,2,20240,1,Delayed,No
+WL-0178,45,Male,Abuja,Health,15,35000,1,Settled,No
+WL-0179,62,Female,Lagos,Health,16,41860,3,Delayed,Yes
+WL-0180,33,Male,Kano,Health,17,35000,1,Settled,No
+WL-0181,60,Female,Lagos,Auto,50,20240,0,No Claim Filed,No
+WL-0182,23,Male,Lagos,Auto,3,22000,0,No Claim Filed,No
+WL-0183,24,Female,Lagos,Health,35,35000,1,Settled,Yes
+WL-0184,58,Male,Lagos,Auto,12,20240,0,No Claim Filed,No
+WL-0185,38,Male,Abuja,Auto,11,31460,2,Denied,Yes
+WL-0186,23,Female,Port Harcourt,Auto,60,22000,1,Delayed,Yes
+WL-0187,23,Male,Abuja,Auto,9,22000,0,No Claim Filed,No
+WL-0188,49,Male,Port Harcourt,Home,29,50600,0,No Claim Filed,No
+WL-0189,44,Female,Kano,Auto,10,22000,0,No Claim Filed,No
+WL-0190,58,Male,Port Harcourt,Health,20,32200,0,No Claim Filed,No
+WL-0191,53,Female,Lagos,Auto,44,20240,0,No Claim Filed,No
+WL-0192,54,Male,Port Harcourt,Auto,60,20240,0,No Claim Filed,Yes
+WL-0193,22,Female,Lagos,Auto,52,22000,0,No Claim Filed,No
+WL-0194,40,Male,Lagos,Auto,25,22000,0,No Claim Filed,No
+WL-0195,23,Male,Abuja,Auto,9,22000,0,No Claim Filed,Yes
+WL-0196,47,Female,Lagos,Health,31,32200,0,No Claim Filed,No
+WL-0197,53,Female,Lagos,Auto,35,20240,0,No Claim Filed,No
+WL-0198,27,Male,Lagos,Auto,1,24200,1,Denied,No
+WL-0199,53,Male,Lagos,Auto,17,20240,0,No Claim Filed,No
+WL-0200,25,Female,Kano,Auto,53,22000,0,No Claim Filed,Yes
+WL-0201,32,Male,Lagos,Home,19,55000,1,Settled,No
+WL-0202,38,Female,Lagos,Auto,11,28600,2,Settled,No
+WL-0203,59,Female,Lagos,Auto,58,20240,0,No Claim Filed,No
+WL-0204,45,Male,Lagos,Auto,5,22000,0,No Claim Filed,No
+WL-0205,26,Male,Kano,Home,7,55000,0,No Claim Filed,Yes
+WL-0206,55,Female,Lagos,Auto,33,20240,0,No Claim Filed,No
+WL-0207,27,Male,Abuja,Health,13,45500,2,Settled,Yes
+WL-0208,43,Male,Abuja,Auto,36,22000,1,Settled,No
+WL-0209,32,Female,Kano,Home,5,55000,1,Settled,No
+WL-0210,37,Female,Abuja,Home,9,55000,0,No Claim Filed,No
+WL-0211,54,Female,Port Harcourt,Health,5,32200,1,Delayed,No
+WL-0212,30,Female,Lagos,Auto,60,22000,0,No Claim Filed,No
+WL-0213,27,Female,Lagos,Auto,15,22000,0,No Claim Filed,No
+WL-0214,37,Male,Lagos,Auto,12,22000,0,No Claim Filed,No
+WL-0215,50,Male,Kano,Auto,1,20240,0,No Claim Filed,No
+WL-0216,24,Male,Lagos,Auto,5,22000,0,No Claim Filed,No
+WL-0217,41,Male,Lagos,Auto,16,22000,1,Settled,Yes
+WL-0218,57,Female,Lagos,Health,2,32200,0,No Claim Filed,Yes
+WL-0219,40,Male,Lagos,Auto,21,22000,0,No Claim Filed,No
+WL-0220,47,Male,Lagos,Auto,18,20240,0,No Claim Filed,Yes
+WL-0221,24,Male,Enugu,Auto,41,22000,0,No Claim Filed,No
+WL-0222,40,Male,Lagos,Home,31,55000,1,Settled,Yes
+WL-0223,41,Male,Abuja,Auto,17,22000,1,Settled,No
+WL-0224,53,Male,Port Harcourt,Health,8,32200,1,Settled,No
+WL-0225,28,Male,Lagos,Auto,37,22000,0,No Claim Filed,Yes
+WL-0226,62,Male,Lagos,Auto,35,20240,1,Settled,Yes
+WL-0227,54,Male,Lagos,Auto,5,22264,1,Denied,Yes
+WL-0228,61,Female,Lagos,Auto,60,20240,0,No Claim Filed,No
+WL-0229,60,Male,Abuja,Health,2,32200,0,No Claim Filed,No
+WL-0230,39,Male,Lagos,Health,2,45500,2,Settled,No
+WL-0231,61,Female,Lagos,Auto,6,20240,0,No Claim Filed,Yes
+WL-0232,22,Male,Abuja,Home,60,55000,0,No Claim Filed,Yes
+WL-0233,32,Female,Kano,Auto,21,22000,0,No Claim Filed,Yes
+WL-0234,49,Male,Port Harcourt,Home,44,50600,0,No Claim Filed,No
+WL-0235,46,Male,Port Harcourt,Home,8,50600,0,No Claim Filed,No
+WL-0236,44,Female,Port Harcourt,Auto,19,22000,0,No Claim Filed,Yes
+WL-0237,52,Male,Lagos,Auto,13,20240,1,Settled,No
+WL-0238,51,Female,Port Harcourt,Auto,50,20240,0,No Claim Filed,No
+WL-0239,63,Male,Lagos,Health,1,32200,1,Delayed,No
+WL-0240,56,Female,Abuja,Auto,8,20240,0,No Claim Filed,No
+WL-0241,28,Male,Abuja,Home,5,78650,2,Denied,Yes
+WL-0242,37,Male,Lagos,Health,56,45500,2,Delayed,No
+WL-0243,47,Female,Port Harcourt,Auto,18,20240,1,Delayed,No
+WL-0244,23,Male,Kano,Auto,15,28600,2,Settled,No
+WL-0245,22,Male,Lagos,Health,17,38500,1,Denied,Yes
+WL-0246,33,Female,Port Harcourt,Auto,60,28600,2,Settled,No
+WL-0247,26,Female,Lagos,Health,54,35000,0,No Claim Filed,No
+WL-0248,58,Male,Abuja,Auto,35,20240,0,No Claim Filed,No
+WL-0249,53,Female,Abuja,Auto,10,20240,1,Delayed,No
+WL-0250,30,Female,Abuja,Auto,6,22000,0,No Claim Filed,No
+WL-0251,62,Female,Kano,Health,60,32200,1,Settled,No
+WL-0252,56,Male,Kano,Auto,16,20240,1,Settled,No
+WL-0253,40,Female,Port Harcourt,Health,10,35000,0,No Claim Filed,No
+WL-0254,37,Male,Lagos,Auto,18,22000,1,Settled,No
+WL-0255,24,Female,Kano,Health,60,35000,0,No Claim Filed,No
+WL-0256,41,Male,Lagos,Health,14,35000,0,No Claim Filed,No
+WL-0257,45,Male,Kano,Auto,24,22000,0,No Claim Filed,No
+WL-0258,54,Female,Lagos,Health,46,32200,0,No Claim Filed,No
+WL-0259,45,Male,Lagos,Auto,16,22000,0,No Claim Filed,No
+WL-0260,32,Female,Abuja,Auto,8,22000,0,No Claim Filed,No
+WL-0261,29,Female,Lagos,Auto,60,22000,0,No Claim Filed,Yes
+WL-0262,57,Female,Lagos,Health,60,32200,1,Settled,No
+WL-0263,59,Male,Lagos,Home,53,50600,1,Settled,No
+WL-0264,61,Female,Lagos,Health,33,32200,0,No Claim Filed,No
+WL-0265,41,Male,Lagos,Auto,10,22000,0,No Claim Filed,No
+WL-0266,56,Male,Lagos,Health,60,32200,1,Settled,No
+WL-0267,46,Female,Lagos,Auto,10,20240,1,Delayed,Yes
+WL-0268,56,Male,Lagos,Home,46,50600,0,No Claim Filed,No
+WL-0269,46,Male,Abuja,Auto,60,20240,0,No Claim Filed,No
+WL-0270,50,Female,Lagos,Home,26,50600,1,Settled,No
+WL-0271,39,Male,Kano,Health,46,35000,1,Settled,No
+WL-0272,39,Male,Kano,Health,45,35000,0,No Claim Filed,No
+WL-0273,23,Female,Lagos,Health,7,35000,0,No Claim Filed,No
+WL-0274,56,Male,Port Harcourt,Auto,31,20240,0,No Claim Filed,No
+WL-0275,37,Female,Port Harcourt,Health,3,35000,1,Delayed,No
+WL-0276,62,Female,Enugu,Auto,20,20240,0,No Claim Filed,No
+WL-0277,57,Female,Abuja,Health,5,32200,0,No Claim Filed,No
+WL-0278,54,Female,Lagos,Health,16,32200,0,No Claim Filed,No
+WL-0279,25,Male,Abuja,Home,51,71500,2,Settled,No
+WL-0280,54,Male,Abuja,Auto,60,20240,1,Settled,Yes
+WL-0281,35,Female,Abuja,Auto,11,22000,1,Settled,No
+WL-0282,42,Female,Lagos,Auto,22,22000,1,Settled,No
+WL-0283,41,Male,Kano,Health,21,35000,0,No Claim Filed,No
+WL-0284,29,Male,Enugu,Auto,60,31460,2,Denied,Yes
+WL-0285,28,Male,Lagos,Auto,19,22000,0,No Claim Filed,Yes
+WL-0286,24,Male,Lagos,Health,34,38500,1,Denied,No
+WL-0287,38,Female,Lagos,Health,60,35000,0,No Claim Filed,No
+WL-0288,54,Male,Port Harcourt,Auto,14,20240,0,No Claim Filed,No
+WL-0289,33,Female,Abuja,Auto,60,22000,0,No Claim Filed,No
+WL-0290,43,Female,Abuja,Health,60,35000,1,Settled,Yes
+WL-0291,43,Male,Lagos,Auto,60,22000,1,Settled,No
+WL-0292,51,Female,Abuja,Health,9,32200,0,No Claim Filed,No
+WL-0293,59,Male,Lagos,Auto,15,20240,0,No Claim Filed,No
+WL-0294,59,Female,Abuja,Home,58,65780,2,Settled,No
+WL-0295,29,Female,Port Harcourt,Auto,13,22000,0,No Claim Filed,No
+WL-0296,48,Female,Enugu,Auto,26,20240,1,Settled,No
+WL-0297,48,Female,Kano,Health,4,32200,1,Settled,No
+WL-0298,55,Male,Kano,Health,2,32200,0,No Claim Filed,No
+WL-0299,42,Male,Lagos,Auto,15,22000,0,No Claim Filed,No
+WL-0300,51,Female,Abuja,Health,25,32200,0,No Claim Filed,Yes
+WL-0301,54,Male,Port Harcourt,Auto,14,20240,0,No Claim Filed,No
+WL-0302,49,Male,Kano,Home,25,50600,0,No Claim Filed,No
+WL-0303,54,Male,Lagos,Health,21,32200,0,No Claim Filed,No
+WL-0304,26,Female,Lagos,Auto,33,22000,0,No Claim Filed,No
+WL-0305,40,Male,Lagos,Health,30,35000,1,Settled,No
+WL-0306,25,Female,Abuja,Auto,16,22000,1,Settled,No
+WL-0307,56,Female,Lagos,Auto,16,20240,0,No Claim Filed,No
+WL-0308,38,Male,Lagos,Home,5,55000,0,No Claim Filed,No
+WL-0309,49,Male,Lagos,Health,21,32200,0,No Claim Filed,Yes
+WL-0310,51,Male,Lagos,Auto,25,20240,0,No Claim Filed,Yes
+WL-0311,50,Female,Kano,Auto,19,20240,1,Settled,No
+WL-0312,27,Male,Lagos,Auto,12,22000,0,No Claim Filed,Yes
+WL-0313,56,Male,Abuja,Home,36,50600,1,Settled,No
+WL-0314,62,Male,Abuja,Auto,3,20240,0,No Claim Filed,No
+WL-0315,58,Female,Kano,Auto,60,20240,1,Settled,No
+WL-0316,45,Male,Lagos,Auto,1,22000,0,No Claim Filed,No
+WL-0317,50,Female,Enugu,Auto,60,22264,1,Denied,Yes
+WL-0318,52,Female,Abuja,Auto,18,26312,2,Settled,No
+WL-0319,56,Male,Enugu,Auto,15,20240,1,Delayed,No
+WL-0320,54,Female,Kano,Auto,9,20240,1,Delayed,No
+WL-0321,42,Male,Lagos,Auto,1,22000,0,No Claim Filed,No
+WL-0322,53,Female,Lagos,Home,10,65780,2,Settled,No
+WL-0323,44,Female,Lagos,Auto,4,22000,0,No Claim Filed,No
+WL-0324,54,Female,Abuja,Health,31,32200,0,No Claim Filed,No
+WL-0325,24,Male,Lagos,Health,11,35000,0,No Claim Filed,No
+WL-0326,39,Male,Lagos,Health,41,45500,2,Settled,No
+WL-0327,46,Male,Abuja,Home,7,50600,1,Settled,No
+WL-0328,63,Male,Lagos,Auto,60,26312,2,Settled,Yes
+WL-0329,52,Male,Lagos,Auto,21,20240,1,Settled,No
+WL-0330,24,Male,Lagos,Auto,4,22000,0,No Claim Filed,No
+WL-0331,61,Male,Lagos,Auto,15,28943,2,Denied,Yes
+WL-0332,45,Male,Lagos,Health,7,50050,2,Denied,No
+WL-0333,53,Female,Abuja,Health,7,32200,0,No Claim Filed,No
+WL-0334,43,Male,Abuja,Home,20,55000,0,No Claim Filed,No
+WL-0335,44,Male,Kano,Auto,32,22000,1,Settled,No
+WL-0336,23,Male,Abuja,Home,60,78650,2,Denied,Yes
+WL-0337,48,Male,Abuja,Auto,20,20240,1,Settled,No
+WL-0338,63,Female,Lagos,Auto,60,20240,1,Delayed,Yes
+WL-0339,23,Male,Port Harcourt,Auto,60,28600,2,Settled,No
+WL-0340,47,Female,Kano,Health,57,41860,2,Settled,No
+WL-0341,38,Female,Kano,Auto,20,22000,1,Settled,Yes
+WL-0342,61,Female,Abuja,Home,5,50600,1,Delayed,No
+WL-0343,54,Female,Lagos,Home,7,50600,0,No Claim Filed,No
+WL-0344,30,Female,Lagos,Home,30,55000,1,Settled,No
+WL-0345,64,Female,Lagos,Auto,16,20240,0,No Claim Filed,Yes
+WL-0346,60,Female,Kano,Home,5,50600,1,Settled,No
+WL-0347,50,Female,Abuja,Health,19,32200,0,No Claim Filed,No
+WL-0348,63,Female,Port Harcourt,Auto,1,20240,0,No Claim Filed,No
+WL-0349,47,Male,Lagos,Auto,38,20240,0,No Claim Filed,No
+WL-0350,56,Female,Port Harcourt,Auto,3,22264,1,Denied,No
+WL-0351,46,Male,Lagos,Auto,28,20240,0,No Claim Filed,No
+WL-0352,45,Male,Lagos,Auto,45,22000,0,No Claim Filed,No
+WL-0353,34,Male,Lagos,Home,4,55000,0,No Claim Filed,No
+WL-0354,28,Male,Abuja,Auto,21,22000,0,No Claim Filed,No
+WL-0355,57,Male,Abuja,Auto,43,20240,0,No Claim Filed,No
+WL-0356,41,Male,Kano,Home,9,55000,0,No Claim Filed,No
+WL-0357,22,Female,Lagos,Auto,5,22000,0,No Claim Filed,No
+WL-0358,29,Male,Abuja,Home,12,55000,0,No Claim Filed,Yes
+WL-0359,37,Female,Abuja,Auto,23,22000,0,No Claim Filed,Yes
+WL-0360,35,Male,Lagos,Health,25,35000,0,No Claim Filed,Yes
+WL-0361,33,Male,Port Harcourt,Auto,4,24200,1,Denied,Yes
+WL-0362,44,Female,Port Harcourt,Health,18,35000,0,No Claim Filed,No
+WL-0363,36,Female,Port Harcourt,Auto,9,22000,0,No Claim Filed,No
+WL-0364,49,Male,Kano,Health,52,32200,0,No Claim Filed,No
+WL-0365,55,Female,Port Harcourt,Auto,11,20240,0,No Claim Filed,No
+WL-0366,23,Female,Lagos,Home,52,55000,0,No Claim Filed,Yes
+WL-0367,53,Male,Port Harcourt,Auto,16,20240,0,No Claim Filed,No
+WL-0368,44,Male,Lagos,Auto,37,22000,1,Settled,No
+WL-0369,43,Female,Lagos,Health,21,35000,1,Delayed,Yes
+WL-0370,46,Female,Lagos,Auto,28,20240,0,No Claim Filed,No
+WL-0371,43,Male,Port Harcourt,Health,15,35000,1,Settled,No
+WL-0372,43,Female,Port Harcourt,Home,42,55000,0,No Claim Filed,No
+WL-0373,63,Male,Lagos,Health,16,41860,2,Settled,No
+WL-0374,27,Male,Port Harcourt,Auto,18,22000,0,No Claim Filed,No
+WL-0375,36,Male,Kano,Health,21,35000,1,Settled,No
+WL-0376,64,Female,Lagos,Health,51,32200,0,No Claim Filed,No
+WL-0377,58,Female,Lagos,Health,31,32200,1,Settled,No
+WL-0378,54,Female,Port Harcourt,Auto,13,20240,0,No Claim Filed,Yes
+WL-0379,29,Male,Lagos,Auto,32,22000,0,No Claim Filed,Yes
+WL-0380,26,Male,Abuja,Auto,29,22000,1,Settled,No
+WL-0381,60,Male,Lagos,Auto,60,20240,0,No Claim Filed,No
+WL-0382,25,Female,Abuja,Auto,52,22000,1,Settled,No
+WL-0383,27,Male,Port Harcourt,Auto,30,22000,1,Settled,No
+WL-0384,53,Male,Abuja,Health,12,32200,0,No Claim Filed,Yes
+WL-0385,51,Female,Port Harcourt,Home,43,50600,0,No Claim Filed,No
+WL-0386,56,Male,Kano,Health,25,32200,0,No Claim Filed,No
+WL-0387,61,Female,Port Harcourt,Auto,60,20240,1,Settled,No
+WL-0388,37,Male,Abuja,Auto,8,22000,0,No Claim Filed,No
+WL-0389,34,Female,Lagos,Home,3,55000,0,No Claim Filed,No
+WL-0390,63,Male,Abuja,Home,3,65780,2,Settled,No
+WL-0391,51,Female,Lagos,Home,29,50600,0,No Claim Filed,No
+WL-0392,40,Male,Port Harcourt,Health,60,45500,3,Settled,No
+WL-0393,38,Male,Lagos,Auto,1,22000,1,Settled,No
+WL-0394,40,Male,Abuja,Health,37,35000,0,No Claim Filed,No
+WL-0395,49,Male,Lagos,Auto,31,20240,0,No Claim Filed,No
+WL-0396,47,Male,Port Harcourt,Auto,37,20240,1,Settled,No
+WL-0397,58,Female,Kano,Health,13,32200,0,No Claim Filed,No
+WL-0398,47,Male,Lagos,Auto,49,20240,0,No Claim Filed,No
+WL-0399,44,Female,Kano,Auto,2,22000,0,No Claim Filed,Yes
+WL-0400,30,Female,Lagos,Auto,40,22000,1,Delayed,No
+WL-0401,33,Female,Abuja,Auto,9,22000,1,Settled,Yes
+WL-0402,22,Male,Kano,Home,19,55000,0,No Claim Filed,No
+WL-0403,22,Male,Lagos,Auto,49,22000,0,No Claim Filed,No
+WL-0404,55,Female,Enugu,Auto,9,20240,1,Settled,No
+WL-0405,53,Female,Lagos,Auto,6,26312,2,Settled,No
+WL-0406,46,Male,Lagos,Auto,33,20240,0,No Claim Filed,No
+WL-0407,61,Male,Kano,Auto,22,20240,0,No Claim Filed,No
+WL-0408,22,Male,Lagos,Health,21,45500,2,Settled,No
+WL-0409,37,Female,Enugu,Auto,9,22000,1,Settled,No
+WL-0410,60,Male,Enugu,Health,1,35420,1,Denied,Yes
+WL-0411,26,Male,Lagos,Home,15,71500,2,Settled,No
+WL-0412,43,Female,Abuja,Health,4,35000,1,Settled,No
+WL-0413,50,Male,Lagos,Auto,60,20240,0,No Claim Filed,Yes
+WL-0414,24,Male,Lagos,Auto,2,22000,1,Settled,No
+WL-0415,33,Female,Lagos,Home,16,55000,1,Delayed,Yes
+WL-0416,47,Female,Lagos,Auto,2,26312,3,Settled,No
+WL-0417,37,Male,Lagos,Health,3,35000,0,No Claim Filed,No
+WL-0418,58,Male,Lagos,Home,31,50600,0,No Claim Filed,No
+WL-0419,43,Male,Enugu,Home,30,55000,1,Settled,No
+WL-0420,50,Male,Port Harcourt,Home,1,50600,0,No Claim Filed,No
+WL-0421,35,Female,Port Harcourt,Health,1,35000,0,No Claim Filed,No
+WL-0422,49,Male,Abuja,Auto,3,26312,2,Settled,No
+WL-0423,26,Male,Port Harcourt,Home,41,55000,0,No Claim Filed,No
+WL-0424,51,Male,Lagos,Auto,25,20240,1,Delayed,Yes
+WL-0425,26,Female,Port Harcourt,Auto,2,28600,2,Settled,No
+WL-0426,33,Male,Enugu,Health,19,35000,0,No Claim Filed,No
+WL-0427,37,Female,Lagos,Health,35,45500,3,Settled,No
+WL-0428,47,Male,Abuja,Home,58,55660,1,Denied,Yes
+WL-0429,47,Female,Port Harcourt,Health,60,32200,0,No Claim Filed,No
+WL-0430,42,Female,Kano,Auto,12,22000,0,No Claim Filed,No
+WL-0431,60,Male,Port Harcourt,Home,5,72358,2,Denied,No
+WL-0432,57,Male,Lagos,Health,8,32200,0,No Claim Filed,No
+WL-0433,54,Male,Lagos,Health,43,32200,0,No Claim Filed,No
+WL-0434,51,Male,Lagos,Auto,60,20240,0,No Claim Filed,Yes
+WL-0435,58,Male,Port Harcourt,Auto,18,20240,0,No Claim Filed,No
+WL-0436,44,Male,Lagos,Health,11,35000,0,No Claim Filed,No
+WL-0437,31,Male,Kano,Auto,16,28600,3,Settled,No
+WL-0438,26,Female,Lagos,Auto,11,31460,2,Denied,Yes
+WL-0439,57,Male,Lagos,Health,9,32200,0,No Claim Filed,No
+WL-0440,55,Female,Abuja,Auto,26,20240,0,No Claim Filed,No
+WL-0441,52,Male,Port Harcourt,Auto,1,20240,1,Settled,No
+WL-0442,31,Female,Lagos,Auto,9,22000,0,No Claim Filed,No
+WL-0443,40,Female,Lagos,Auto,31,22000,1,Settled,No
+WL-0444,53,Male,Abuja,Health,1,32200,1,Settled,No
+WL-0445,22,Female,Lagos,Auto,3,22000,1,Settled,No
+WL-0446,26,Male,Lagos,Auto,10,22000,0,No Claim Filed,No
+WL-0447,25,Male,Port Harcourt,Health,60,35000,0,No Claim Filed,No
+WL-0448,37,Female,Abuja,Home,41,55000,0,No Claim Filed,No
+WL-0449,45,Male,Lagos,Health,1,35000,0,No Claim Filed,No
+WL-0450,37,Male,Port Harcourt,Auto,20,22000,0,No Claim Filed,No
+WL-0451,23,Female,Enugu,Auto,10,28600,2,Settled,No
+WL-0452,49,Female,Abuja,Home,30,65780,2,Settled,No
+WL-0453,53,Female,Abuja,Auto,36,26312,2,Delayed,Yes
+WL-0454,48,Male,Kano,Health,56,41860,2,Delayed,No
+WL-0455,41,Female,Enugu,Auto,19,22000,0,No Claim Filed,No
+WL-0456,45,Male,Port Harcourt,Auto,60,22000,1,Settled,No
+WL-0457,33,Female,Lagos,Health,60,35000,0,No Claim Filed,No
+WL-0458,56,Female,Abuja,Health,60,32200,0,No Claim Filed,Yes
+WL-0459,54,Female,Port Harcourt,Health,25,32200,0,No Claim Filed,Yes
+WL-0460,54,Female,Lagos,Auto,15,20240,1,Settled,No
+WL-0461,64,Male,Lagos,Auto,13,20240,1,Settled,No
+WL-0462,58,Female,Port Harcourt,Health,1,32200,0,No Claim Filed,No
+WL-0463,33,Female,Abuja,Health,9,35000,0,No Claim Filed,No
+WL-0464,24,Male,Lagos,Auto,36,22000,0,No Claim Filed,No
+WL-0465,22,Female,Abuja,Auto,26,22000,0,No Claim Filed,No
+WL-0466,54,Male,Lagos,Auto,60,20240,0,No Claim Filed,Yes
+WL-0467,61,Female,Lagos,Home,2,50600,1,Settled,No
+WL-0468,31,Female,Port Harcourt,Health,5,35000,1,Settled,No
+WL-0469,64,Female,Lagos,Home,44,50600,0,No Claim Filed,Yes
+WL-0470,50,Male,Lagos,Auto,13,20240,1,Settled,Yes
+WL-0471,34,Female,Enugu,Home,4,55000,0,No Claim Filed,No
+WL-0472,33,Male,Lagos,Auto,60,28600,2,Settled,No
+WL-0473,52,Female,Lagos,Auto,44,20240,0,No Claim Filed,No
+WL-0474,23,Male,Enugu,Health,15,35000,1,Settled,No
+WL-0475,56,Male,Port Harcourt,Auto,49,26312,2,Delayed,Yes
+WL-0476,44,Female,Abuja,Auto,33,22000,1,Delayed,Yes
+WL-0477,38,Male,Kano,Auto,44,22000,0,No Claim Filed,No
+WL-0478,47,Female,Lagos,Auto,48,20240,1,Settled,No
+WL-0479,29,Female,Port Harcourt,Health,3,35000,0,No Claim Filed,No
+WL-0480,50,Female,Abuja,Health,28,32200,0,No Claim Filed,No
+WL-0481,47,Female,Port Harcourt,Health,1,32200,0,No Claim Filed,No
+WL-0482,31,Male,Abuja,Health,2,45500,2,Settled,No
+WL-0483,47,Male,Abuja,Health,60,41860,2,Settled,No
+WL-0484,55,Male,Abuja,Auto,22,20240,0,No Claim Filed,Yes
+WL-0485,62,Male,Abuja,Auto,38,20240,0,No Claim Filed,Yes
+WL-0486,28,Male,Port Harcourt,Home,52,71500,2,Settled,No
+WL-0487,25,Female,Abuja,Auto,60,22000,0,No Claim Filed,No
+WL-0488,32,Female,Abuja,Health,58,35000,0,No Claim Filed,No
+WL-0489,50,Male,Abuja,Auto,19,20240,0,No Claim Filed,No
+WL-0490,57,Female,Abuja,Health,12,32200,1,Settled,No
+WL-0491,46,Female,Port Harcourt,Health,5,32200,0,No Claim Filed,No
+WL-0492,42,Female,Port Harcourt,Auto,15,22000,1,Settled,No
+WL-0493,57,Female,Abuja,Auto,13,20240,0,No Claim Filed,Yes
+WL-0494,31,Male,Kano,Health,24,35000,0,No Claim Filed,Yes
+WL-0495,58,Male,Port Harcourt,Auto,31,20240,0,No Claim Filed,No
+WL-0496,30,Male,Abuja,Auto,60,22000,0,No Claim Filed,No
+WL-0497,45,Male,Abuja,Health,37,35000,0,No Claim Filed,Yes
+WL-0498,56,Female,Kano,Auto,29,20240,0,No Claim Filed,Yes
+WL-0499,56,Female,Abuja,Home,12,50600,1,Settled,No
+WL-0500,57,Male,Port Harcourt,Auto,1,20240,0,No Claim Filed,No
+WL-0501,39,Male,Abuja,Auto,10,22000,1,Settled,No
+WL-0502,60,Female,Abuja,Health,42,41860,2,Settled,No
+WL-0503,53,Male,Lagos,Auto,7,20240,1,Settled,No
+WL-0504,45,Male,Lagos,Auto,35,28600,2,Settled,Yes
+WL-0505,44,Female,Enugu,Auto,25,22000,0,No Claim Filed,Yes
+WL-0506,53,Male,Abuja,Auto,6,20240,0,No Claim Filed,No
+WL-0507,58,Male,Abuja,Auto,9,28943,2,Denied,Yes
+WL-0508,33,Male,Kano,Auto,20,22000,1,Delayed,No
+WL-0509,34,Female,Abuja,Auto,16,22000,1,Settled,No
+WL-0510,44,Female,Abuja,Auto,43,22000,1,Settled,No
+WL-0511,46,Male,Port Harcourt,Health,38,32200,1,Delayed,No
+WL-0512,56,Male,Port Harcourt,Health,24,32200,0,No Claim Filed,Yes
+WL-0513,62,Male,Lagos,Auto,49,20240,1,Settled,No
+WL-0514,51,Female,Abuja,Health,24,32200,0,No Claim Filed,Yes
+WL-0515,38,Female,Abuja,Health,60,35000,0,No Claim Filed,No
+WL-0516,41,Male,Lagos,Health,7,35000,0,No Claim Filed,No
+WL-0517,46,Female,Abuja,Health,36,32200,0,No Claim Filed,Yes
+WL-0518,43,Male,Lagos,Auto,13,22000,0,No Claim Filed,Yes
+WL-0519,34,Male,Lagos,Home,10,55000,1,Delayed,Yes
+WL-0520,40,Male,Lagos,Auto,6,22000,1,Settled,No
+WL-0521,57,Male,Lagos,Auto,23,22264,1,Denied,Yes
+WL-0522,33,Male,Abuja,Health,7,35000,0,No Claim Filed,No
+WL-0523,62,Male,Kano,Auto,7,26312,2,Delayed,No
+WL-0524,40,Male,Port Harcourt,Auto,60,22000,0,No Claim Filed,No
+WL-0525,33,Female,Lagos,Health,46,35000,1,Settled,No
+WL-0526,30,Male,Lagos,Health,39,35000,0,No Claim Filed,Yes
+WL-0527,28,Female,Lagos,Health,45,35000,0,No Claim Filed,No
+WL-0528,49,Female,Abuja,Health,60,32200,0,No Claim Filed,Yes
+WL-0529,35,Male,Lagos,Auto,24,22000,1,Settled,Yes
+WL-0530,52,Male,Abuja,Auto,7,20240,0,No Claim Filed,No
+WL-0531,40,Male,Lagos,Health,56,35000,0,No Claim Filed,No
+WL-0532,37,Male,Port Harcourt,Auto,39,22000,0,No Claim Filed,No
+WL-0533,26,Male,Lagos,Health,16,35000,0,No Claim Filed,No
+WL-0534,56,Female,Lagos,Auto,19,20240,1,Settled,No
+WL-0535,33,Female,Port Harcourt,Auto,15,22000,0,No Claim Filed,Yes
+WL-0536,46,Male,Lagos,Auto,60,20240,0,No Claim Filed,No
+WL-0537,42,Female,Lagos,Health,12,35000,0,No Claim Filed,Yes
+WL-0538,57,Male,Abuja,Auto,60,20240,0,No Claim Filed,Yes
+WL-0539,44,Female,Abuja,Auto,60,22000,0,No Claim Filed,No
+WL-0540,37,Female,Port Harcourt,Auto,28,22000,1,Settled,No
+WL-0541,60,Female,Lagos,Auto,25,20240,0,No Claim Filed,Yes
+WL-0542,63,Male,Lagos,Auto,13,20240,0,No Claim Filed,Yes
+WL-0543,60,Male,Lagos,Auto,1,20240,0,No Claim Filed,No
+WL-0544,35,Female,Lagos,Auto,4,22000,0,No Claim Filed,No
+WL-0545,52,Male,Kano,Auto,40,20240,0,No Claim Filed,Yes
+WL-0546,26,Female,Port Harcourt,Auto,18,22000,0,No Claim Filed,No
+WL-0547,56,Male,Lagos,Health,5,32200,0,No Claim Filed,Yes
+WL-0548,44,Male,Abuja,Home,9,55000,0,No Claim Filed,No
+WL-0549,50,Male,Lagos,Auto,60,20240,1,Settled,No
+WL-0550,64,Male,Kano,Auto,13,20240,1,Settled,Yes
+WL-0551,32,Female,Lagos,Auto,60,22000,1,Settled,Yes
+WL-0552,39,Male,Lagos,Health,11,35000,0,No Claim Filed,Yes
+WL-0553,33,Male,Abuja,Auto,22,22000,1,Settled,No
+WL-0554,30,Male,Abuja,Auto,1,28600,2,Delayed,Yes
+WL-0555,31,Male,Abuja,Health,21,35000,1,Settled,No
+WL-0556,38,Male,Lagos,Auto,29,22000,0,No Claim Filed,No
+WL-0557,59,Male,Lagos,Health,8,32200,0,No Claim Filed,Yes
+WL-0558,28,Female,Abuja,Auto,25,22000,0,No Claim Filed,No
+WL-0559,34,Male,Lagos,Health,30,35000,0,No Claim Filed,Yes
+WL-0560,61,Male,Kano,Auto,33,20240,0,No Claim Filed,No
+WL-0561,63,Male,Lagos,Home,43,50600,1,Settled,No
+WL-0562,30,Male,Abuja,Health,11,35000,1,Settled,Yes
+WL-0563,48,Female,Abuja,Auto,24,20240,0,No Claim Filed,Yes
+WL-0564,23,Male,Lagos,Auto,60,22000,0,No Claim Filed,Yes
+WL-0565,26,Male,Abuja,Auto,60,22000,0,No Claim Filed,No
+WL-0566,50,Female,Port Harcourt,Health,60,32200,0,No Claim Filed,Yes
+WL-0567,58,Male,Lagos,Health,14,32200,0,No Claim Filed,No
+WL-0568,59,Male,Kano,Auto,44,20240,0,No Claim Filed,No
+WL-0569,40,Female,Abuja,Home,28,55000,0,No Claim Filed,No
+WL-0570,29,Female,Lagos,Auto,3,28600,2,Settled,No
+WL-0571,22,Female,Lagos,Auto,49,22000,0,No Claim Filed,No
+WL-0572,43,Male,Lagos,Home,32,55000,0,No Claim Filed,Yes
+WL-0573,38,Male,Port Harcourt,Health,7,35000,0,No Claim Filed,No
+WL-0574,28,Male,Port Harcourt,Auto,3,22000,0,No Claim Filed,Yes
+WL-0575,46,Male,Port Harcourt,Health,51,32200,0,No Claim Filed,Yes
+WL-0576,25,Female,Enugu,Home,3,55000,1,Settled,Yes
+WL-0577,57,Male,Port Harcourt,Health,3,32200,0,No Claim Filed,No
+WL-0578,27,Female,Abuja,Health,16,35000,0,No Claim Filed,No
+WL-0579,52,Female,Lagos,Health,5,35420,1,Denied,Yes
+WL-0580,40,Male,Abuja,Auto,60,22000,0,No Claim Filed,Yes
+WL-0581,60,Male,Lagos,Health,18,32200,0,No Claim Filed,Yes
+WL-0582,48,Female,Port Harcourt,Auto,24,20240,0,No Claim Filed,Yes
+WL-0583,31,Male,Lagos,Home,60,55000,1,Settled,Yes
+WL-0584,47,Female,Lagos,Auto,22,20240,0,No Claim Filed,No
+WL-0585,40,Male,Lagos,Health,13,35000,0,No Claim Filed,Yes
+WL-0586,60,Male,Lagos,Auto,45,20240,1,Settled,No
+WL-0587,24,Female,Abuja,Auto,17,22000,0,No Claim Filed,Yes
+WL-0588,34,Female,Abuja,Auto,11,22000,0,No Claim Filed,No
+WL-0589,49,Male,Abuja,Home,37,50600,0,No Claim Filed,No
+WL-0590,41,Female,Abuja,Home,46,55000,1,Settled,No
+WL-0591,49,Male,Abuja,Auto,45,20240,1,Settled,No
+WL-0592,29,Female,Lagos,Home,60,71500,2,Delayed,Yes
+WL-0593,62,Female,Lagos,Health,44,41860,2,Settled,No
+WL-0594,60,Male,Abuja,Health,42,32200,1,Settled,No
+WL-0595,22,Male,Abuja,Auto,55,22000,1,Settled,No
+WL-0596,24,Female,Lagos,Home,1,60500,1,Denied,Yes
+WL-0597,34,Male,Lagos,Health,13,35000,0,No Claim Filed,Yes
+WL-0598,49,Female,Lagos,Home,38,50600,0,No Claim Filed,No
+WL-0599,46,Male,Abuja,Health,26,32200,0,No Claim Filed,No
+WL-0600,54,Female,Lagos,Health,6,32200,0,No Claim Filed,No
+WL-0601,59,Female,Abuja,Health,11,32200,1,Settled,No
+WL-0602,27,Female,Port Harcourt,Auto,12,22000,0,No Claim Filed,Yes
+WL-0603,53,Male,Lagos,Auto,24,20240,0,No Claim Filed,Yes
+WL-0604,42,Female,Enugu,Auto,51,22000,0,No Claim Filed,No
+WL-0605,37,Female,Abuja,Auto,60,22000,1,Delayed,Yes
+WL-0606,42,Male,Abuja,Health,39,35000,1,Settled,No
+WL-0607,32,Male,Abuja,Health,52,35000,0,No Claim Filed,Yes
+WL-0608,58,Male,Abuja,Home,18,50600,0,No Claim Filed,No
+WL-0609,57,Female,Abuja,Auto,14,20240,0,No Claim Filed,No
+WL-0610,56,Male,Lagos,Auto,14,20240,0,No Claim Filed,No
+WL-0611,40,Male,Lagos,Auto,27,22000,0,No Claim Filed,No
+WL-0612,41,Female,Lagos,Auto,4,22000,1,Settled,No
+WL-0613,39,Male,Lagos,Auto,25,22000,0,No Claim Filed,No
+WL-0614,62,Male,Lagos,Health,31,32200,0,No Claim Filed,No
+WL-0615,35,Female,Lagos,Auto,17,22000,0,No Claim Filed,No
+WL-0616,36,Female,Lagos,Health,60,35000,0,No Claim Filed,Yes
+WL-0617,52,Male,Port Harcourt,Auto,27,20240,0,No Claim Filed,No
+WL-0618,22,Male,Kano,Home,7,55000,0,No Claim Filed,No
+WL-0619,24,Female,Kano,Health,19,35000,0,No Claim Filed,No
+WL-0620,37,Male,Abuja,Home,32,55000,1,Settled,Yes
+WL-0621,44,Male,Port Harcourt,Home,11,55000,0,No Claim Filed,No
+WL-0622,32,Male,Kano,Home,3,55000,0,No Claim Filed,No
+WL-0623,33,Male,Lagos,Home,25,55000,0,No Claim Filed,No
+WL-0624,31,Female,Lagos,Health,60,35000,1,Settled,Yes
+WL-0625,53,Male,Kano,Auto,19,20240,0,No Claim Filed,No
+WL-0626,37,Female,Abuja,Auto,60,22000,1,Settled,No
+WL-0627,29,Female,Abuja,Auto,51,28600,2,Settled,No
+WL-0628,59,Male,Lagos,Health,5,32200,0,No Claim Filed,No
+WL-0629,33,Female,Lagos,Auto,35,22000,1,Settled,No
+WL-0630,45,Female,Port Harcourt,Home,17,55000,1,Delayed,No
+WL-0631,49,Male,Abuja,Home,9,50600,0,No Claim Filed,No
+WL-0632,29,Male,Lagos,Auto,33,22000,1,Settled,No
+WL-0633,49,Female,Lagos,Auto,39,20240,0,No Claim Filed,No
+WL-0634,57,Female,Abuja,Home,6,50600,0,No Claim Filed,No
+WL-0635,47,Female,Abuja,Auto,60,20240,1,Settled,Yes
+WL-0636,29,Male,Lagos,Health,40,35000,1,Settled,Yes
+WL-0637,49,Female,Kano,Auto,60,26312,2,Settled,No
+WL-0638,49,Male,Lagos,Health,11,32200,0,No Claim Filed,Yes
+WL-0639,58,Male,Lagos,Auto,60,20240,0,No Claim Filed,No
+WL-0640,62,Female,Abuja,Home,13,50600,0,No Claim Filed,No
+WL-0641,57,Male,Lagos,Health,2,32200,0,No Claim Filed,No
+WL-0642,48,Male,Port Harcourt,Auto,41,20240,0,No Claim Filed,No
+WL-0643,38,Male,Port Harcourt,Auto,35,22000,0,No Claim Filed,No
+WL-0644,30,Male,Port Harcourt,Auto,26,22000,0,No Claim Filed,No
+WL-0645,54,Male,Lagos,Home,19,50600,0,No Claim Filed,No
+WL-0646,41,Female,Lagos,Health,1,35000,0,No Claim Filed,No
+WL-0647,34,Male,Lagos,Auto,28,28600,3,Settled,No
+WL-0648,49,Female,Abuja,Auto,16,20240,1,Settled,Yes
+WL-0649,50,Female,Port Harcourt,Auto,24,20240,0,No Claim Filed,No
+WL-0650,34,Female,Port Harcourt,Health,16,35000,1,Settled,No
+WL-0651,56,Male,Port Harcourt,Health,60,32200,1,Settled,No
+WL-0652,27,Female,Kano,Auto,27,28600,2,Settled,No
+WL-0653,39,Male,Port Harcourt,Health,39,35000,0,No Claim Filed,Yes
+WL-0654,26,Female,Lagos,Health,60,35000,0,No Claim Filed,No
+WL-0655,46,Female,Lagos,Home,26,65780,2,Delayed,No
+WL-0656,23,Female,Abuja,Home,1,55000,0,No Claim Filed,No
+WL-0657,31,Male,Lagos,Health,1,45500,2,Settled,No
+WL-0658,51,Female,Lagos,Health,35,32200,1,Settled,Yes
+WL-0659,26,Male,Abuja,Auto,10,28600,3,Delayed,Yes
+WL-0660,54,Female,Port Harcourt,Health,25,32200,0,No Claim Filed,No
+WL-0661,22,Female,Lagos,Auto,7,22000,0,No Claim Filed,Yes
+WL-0662,39,Male,Port Harcourt,Auto,9,22000,0,No Claim Filed,No
+WL-0663,53,Female,Port Harcourt,Auto,20,26312,2,Settled,No
+WL-0664,32,Male,Abuja,Health,60,35000,0,No Claim Filed,No
+WL-0665,42,Male,Lagos,Auto,27,22000,0,No Claim Filed,No
+WL-0666,47,Male,Lagos,Auto,60,20240,0,No Claim Filed,No
+WL-0667,46,Male,Port Harcourt,Auto,60,20240,0,No Claim Filed,Yes
+WL-0668,43,Female,Port Harcourt,Auto,7,22000,0,No Claim Filed,No
+WL-0669,48,Male,Kano,Auto,11,20240,0,No Claim Filed,Yes
+WL-0670,34,Male,Abuja,Health,42,35000,1,Settled,No
+WL-0671,54,Female,Lagos,Health,57,32200,0,No Claim Filed,No
+WL-0672,55,Female,Lagos,Auto,21,26312,2,Settled,No
+WL-0673,62,Female,Port Harcourt,Home,60,50600,1,Delayed,No
+WL-0674,56,Female,Lagos,Health,1,35420,1,Denied,Yes
+WL-0675,22,Female,Lagos,Auto,10,22000,1,Settled,No
+WL-0676,42,Male,Abuja,Health,28,35000,0,No Claim Filed,No
+WL-0677,27,Male,Lagos,Home,18,55000,0,No Claim Filed,No
+WL-0678,49,Female,Lagos,Auto,4,20240,1,Settled,No
+WL-0679,38,Male,Lagos,Auto,13,22000,0,No Claim Filed,No
+WL-0680,26,Female,Lagos,Home,1,55000,0,No Claim Filed,No
+WL-0681,52,Male,Lagos,Health,29,32200,0,No Claim Filed,No
+WL-0682,26,Male,Port Harcourt,Auto,60,22000,1,Settled,No
+WL-0683,59,Male,Port Harcourt,Health,60,32200,0,No Claim Filed,Yes
+WL-0684,24,Female,Lagos,Auto,34,22000,0,No Claim Filed,No
+WL-0685,44,Female,Port Harcourt,Home,18,55000,0,No Claim Filed,Yes
+WL-0686,58,Female,Lagos,Auto,21,26312,3,Settled,No
+WL-0687,58,Male,Abuja,Auto,5,20240,0,No Claim Filed,No
+WL-0688,31,Male,Kano,Health,12,35000,1,Settled,Yes
+WL-0689,31,Female,Port Harcourt,Auto,6,22000,0,No Claim Filed,No
+WL-0690,40,Female,Port Harcourt,Auto,49,24200,1,Denied,Yes
+WL-0691,38,Male,Lagos,Health,60,35000,0,No Claim Filed,No
+WL-0692,42,Female,Lagos,Health,22,35000,1,Settled,No
+WL-0693,35,Male,Kano,Auto,37,22000,0,No Claim Filed,No
+WL-0694,30,Male,Lagos,Health,4,35000,0,No Claim Filed,No
+WL-0695,22,Male,Lagos,Auto,27,22000,1,Settled,No
+WL-0696,34,Female,Port Harcourt,Auto,35,22000,1,Delayed,No
+WL-0697,25,Female,Port Harcourt,Auto,17,22000,1,Delayed,Yes
+WL-0698,22,Male,Kano,Auto,8,28600,2,Settled,No
+WL-0699,61,Female,Lagos,Health,59,32200,0,No Claim Filed,Yes
+WL-0700,53,Male,Kano,Auto,39,26312,2,Settled,No
+WL-0701,55,Male,Lagos,Health,60,32200,0,No Claim Filed,Yes
+WL-0702,49,Male,Lagos,Auto,48,20240,1,Settled,No
+WL-0703,52,Male,Abuja,Home,60,50600,0,No Claim Filed,No
+WL-0704,29,Male,Lagos,Health,6,35000,0,No Claim Filed,No
+WL-0705,60,Female,Lagos,Health,3,32200,0,No Claim Filed,No
+WL-0706,47,Female,Abuja,Auto,12,20240,0,No Claim Filed,No
+WL-0707,55,Male,Lagos,Auto,4,20240,0,No Claim Filed,No
+WL-0708,24,Male,Lagos,Auto,21,22000,0,No Claim Filed,No
+WL-0709,33,Male,Lagos,Home,29,55000,0,No Claim Filed,No
+WL-0710,22,Male,Abuja,Auto,25,22000,0,No Claim Filed,Yes
+WL-0711,26,Male,Abuja,Health,9,35000,0,No Claim Filed,Yes
+WL-0712,51,Female,Port Harcourt,Health,60,32200,0,No Claim Filed,No
+WL-0713,51,Male,Port Harcourt,Auto,1,20240,0,No Claim Filed,No
+WL-0714,38,Female,Abuja,Health,13,35000,0,No Claim Filed,Yes
+WL-0715,44,Female,Port Harcourt,Health,36,35000,1,Settled,Yes
+WL-0716,36,Male,Lagos,Health,41,45500,2,Settled,No
+WL-0717,58,Female,Lagos,Auto,16,20240,0,No Claim Filed,No
+WL-0718,42,Female,Port Harcourt,Auto,1,22000,1,Settled,No
+WL-0719,35,Female,Lagos,Auto,28,24200,1,Denied,No
+WL-0720,23,Male,Enugu,Health,2,35000,0,No Claim Filed,No
+WL-0721,32,Male,Abuja,Health,4,35000,1,Settled,No
+WL-0722,60,Male,Port Harcourt,Auto,30,20240,0,No Claim Filed,No
+WL-0723,59,Male,Lagos,Home,11,50600,0,No Claim Filed,Yes
+WL-0724,55,Male,Lagos,Auto,13,20240,0,No Claim Filed,No
+WL-0725,59,Female,Lagos,Home,19,50600,0,No Claim Filed,No
+WL-0726,55,Male,Port Harcourt,Home,60,50600,1,Settled,Yes
+WL-0727,39,Female,Abuja,Home,60,55000,0,No Claim Filed,Yes
+WL-0728,51,Female,Kano,Health,16,32200,0,No Claim Filed,No
+WL-0729,36,Male,Lagos,Auto,9,22000,0,No Claim Filed,No
+WL-0730,48,Male,Lagos,Auto,11,20240,1,Settled,No
+WL-0731,55,Female,Lagos,Health,9,32200,1,Settled,No
+WL-0732,59,Female,Abuja,Auto,22,20240,1,Settled,No
+WL-0733,54,Female,Kano,Auto,27,20240,0,No Claim Filed,No
+WL-0734,45,Male,Lagos,Health,19,35000,0,No Claim Filed,No
+WL-0735,36,Male,Abuja,Auto,15,22000,0,No Claim Filed,No
+WL-0736,51,Male,Lagos,Home,7,50600,0,No Claim Filed,No
+WL-0737,63,Male,Abuja,Health,19,32200,0,No Claim Filed,No
+WL-0738,38,Female,Kano,Health,12,35000,0,No Claim Filed,No
+WL-0739,26,Female,Lagos,Health,22,35000,0,No Claim Filed,No
+WL-0740,50,Female,Lagos,Home,32,72358,2,Denied,Yes
+WL-0741,25,Female,Enugu,Health,29,35000,1,Delayed,Yes
+WL-0742,31,Female,Kano,Health,18,35000,0,No Claim Filed,No
+WL-0743,38,Male,Abuja,Auto,23,22000,0,No Claim Filed,No
+WL-0744,31,Male,Abuja,Home,10,55000,0,No Claim Filed,No
+WL-0745,38,Female,Lagos,Health,1,35000,1,Settled,No
+WL-0746,41,Male,Abuja,Auto,28,22000,1,Delayed,No
+WL-0747,45,Female,Port Harcourt,Auto,9,28600,3,Settled,No
+WL-0748,26,Female,Abuja,Health,32,35000,0,No Claim Filed,No
+WL-0749,55,Male,Lagos,Auto,39,20240,1,Settled,No
+WL-0750,27,Female,Lagos,Home,60,55000,0,No Claim Filed,No
+WL-0751,23,Female,Lagos,Home,60,55000,1,Settled,Yes
+WL-0752,34,Female,Lagos,Auto,1,22000,1,Delayed,No
+WL-0753,64,Female,Lagos,Health,60,32200,1,Settled,Yes
+WL-0754,64,Female,Lagos,Auto,33,20240,0,No Claim Filed,No
+WL-0755,32,Male,Lagos,Health,29,35000,1,Settled,No
+WL-0756,44,Male,Lagos,Auto,1,22000,0,No Claim Filed,No
+WL-0757,37,Female,Abuja,Health,56,35000,0,No Claim Filed,No
+WL-0758,52,Female,Lagos,Auto,5,20240,0,No Claim Filed,No
+WL-0759,32,Male,Lagos,Auto,51,22000,0,No Claim Filed,No
+WL-0760,37,Male,Lagos,Auto,1,22000,0,No Claim Filed,No
+WL-0761,29,Female,Lagos,Auto,30,22000,0,No Claim Filed,No
+WL-0762,25,Female,Abuja,Health,17,35000,0,No Claim Filed,No
+WL-0763,61,Female,Lagos,Auto,7,20240,0,No Claim Filed,No
+WL-0764,25,Female,Port Harcourt,Auto,4,22000,0,No Claim Filed,Yes
+WL-0765,46,Male,Kano,Home,17,50600,0,No Claim Filed,No
+WL-0766,24,Male,Port Harcourt,Health,4,35000,0,No Claim Filed,No
+WL-0767,53,Female,Abuja,Home,19,50600,0,No Claim Filed,No
+WL-0768,24,Male,Kano,Home,28,55000,0,No Claim Filed,No
+WL-0769,48,Male,Abuja,Auto,50,20240,1,Delayed,No
+WL-0770,50,Male,Lagos,Auto,32,20240,0,No Claim Filed,No
+WL-0771,53,Female,Lagos,Health,2,32200,1,Settled,No
+WL-0772,40,Female,Kano,Home,11,55000,0,No Claim Filed,No
+WL-0773,42,Male,Lagos,Home,10,71500,2,Settled,Yes
+WL-0774,26,Male,Lagos,Auto,60,22000,0,No Claim Filed,Yes
+WL-0775,39,Female,Port Harcourt,Auto,57,22000,0,No Claim Filed,No
+WL-0776,49,Female,Port Harcourt,Auto,13,20240,0,No Claim Filed,No
+WL-0777,63,Male,Lagos,Health,3,32200,0,No Claim Filed,No
+WL-0778,43,Male,Abuja,Health,60,35000,1,Settled,No
+WL-0779,42,Male,Lagos,Auto,60,22000,0,No Claim Filed,No
+WL-0780,27,Female,Port Harcourt,Auto,55,22000,0,No Claim Filed,Yes
+WL-0781,22,Male,Lagos,Health,53,35000,1,Settled,No
+WL-0782,26,Male,Lagos,Health,19,35000,0,No Claim Filed,No
+WL-0783,62,Female,Port Harcourt,Auto,6,20240,0,No Claim Filed,No
+WL-0784,33,Female,Abuja,Home,19,55000,0,No Claim Filed,No
+WL-0785,47,Male,Abuja,Health,20,32200,0,No Claim Filed,No
+WL-0786,55,Female,Lagos,Health,19,41860,2,Settled,Yes
+WL-0787,35,Male,Lagos,Health,22,35000,1,Settled,No
+WL-0788,47,Female,Abuja,Auto,9,22264,1,Denied,No
+WL-0789,48,Male,Lagos,Auto,13,26312,2,Settled,No
+WL-0790,30,Female,Lagos,Health,16,35000,0,No Claim Filed,No
+WL-0791,47,Male,Lagos,Auto,4,20240,0,No Claim Filed,No
+WL-0792,43,Female,Abuja,Health,18,35000,0,No Claim Filed,No
+WL-0793,51,Female,Kano,Health,47,32200,1,Settled,Yes
+WL-0794,64,Female,Enugu,Health,50,32200,1,Settled,No
+WL-0795,38,Female,Abuja,Auto,15,22000,0,No Claim Filed,No
+WL-0796,47,Female,Lagos,Auto,21,20240,0,No Claim Filed,No
+WL-0797,57,Male,Lagos,Health,1,41860,2,Delayed,No
+WL-0798,22,Male,Port Harcourt,Auto,32,22000,0,No Claim Filed,No
+WL-0799,29,Female,Lagos,Health,15,38500,1,Denied,Yes
+WL-0800,56,Male,Enugu,Health,17,32200,0,No Claim Filed,No
+WL-0801,36,Female,Lagos,Auto,59,22000,0,No Claim Filed,Yes
+WL-0802,43,Female,Enugu,Health,18,35000,0,No Claim Filed,No
+WL-0803,35,Male,Port Harcourt,Auto,1,22000,1,Settled,No
+WL-0804,47,Female,Port Harcourt,Auto,8,20240,0,No Claim Filed,No
+WL-0805,49,Male,Lagos,Home,19,50600,0,No Claim Filed,No
+WL-0806,44,Female,Lagos,Home,16,55000,1,Settled,No
+WL-0807,35,Male,Lagos,Auto,56,22000,1,Delayed,No
+WL-0808,45,Male,Lagos,Home,22,55000,1,Delayed,Yes
+WL-0809,23,Female,Lagos,Auto,33,22000,0,No Claim Filed,Yes
+WL-0810,47,Female,Abuja,Auto,18,26312,2,Settled,No
+WL-0811,35,Female,Lagos,Auto,17,22000,0,No Claim Filed,Yes
+WL-0812,28,Male,Abuja,Home,17,55000,0,No Claim Filed,No
+WL-0813,24,Male,Abuja,Auto,15,22000,0,No Claim Filed,No
+WL-0814,44,Female,Lagos,Health,22,35000,0,No Claim Filed,No
+WL-0815,64,Male,Enugu,Health,9,41860,2,Settled,No
+WL-0816,39,Female,Lagos,Health,60,35000,0,No Claim Filed,Yes
+WL-0817,59,Female,Lagos,Auto,12,20240,0,No Claim Filed,Yes
+WL-0818,56,Female,Abuja,Auto,5,20240,1,Settled,No
+WL-0819,36,Female,Port Harcourt,Auto,3,22000,1,Settled,No
+WL-0820,46,Male,Lagos,Health,1,35420,1,Denied,Yes
+WL-0821,58,Female,Lagos,Health,16,32200,0,No Claim Filed,No
+WL-0822,49,Male,Abuja,Health,6,32200,1,Settled,No
+WL-0823,31,Female,Lagos,Health,1,35000,0,No Claim Filed,No
+WL-0824,60,Male,Abuja,Auto,21,26312,3,Settled,No
+WL-0825,38,Female,Kano,Home,32,55000,0,No Claim Filed,No
+WL-0826,60,Female,Enugu,Health,3,32200,1,Settled,No
+WL-0827,43,Male,Lagos,Auto,18,22000,0,No Claim Filed,No
+WL-0828,47,Male,Lagos,Auto,39,20240,0,No Claim Filed,No
+WL-0829,46,Female,Lagos,Health,60,32200,0,No Claim Filed,No
+WL-0830,38,Male,Lagos,Home,31,55000,0,No Claim Filed,No
+WL-0831,34,Male,Lagos,Auto,8,22000,0,No Claim Filed,No
+WL-0832,41,Male,Lagos,Health,36,35000,1,Settled,Yes
+WL-0833,46,Male,Enugu,Auto,26,20240,0,No Claim Filed,No
+WL-0834,25,Female,Kano,Auto,7,22000,1,Settled,No
+WL-0835,31,Female,Lagos,Health,54,35000,0,No Claim Filed,No
+WL-0836,24,Male,Lagos,Health,16,35000,0,No Claim Filed,No
+WL-0837,62,Male,Lagos,Health,60,32200,1,Settled,Yes
+WL-0838,39,Male,Lagos,Auto,37,22000,1,Settled,No
+WL-0839,57,Male,Abuja,Auto,30,20240,0,No Claim Filed,No
+WL-0840,43,Male,Abuja,Auto,37,22000,0,No Claim Filed,No
+WL-0841,55,Male,Kano,Auto,19,20240,1,Settled,No
+WL-0842,29,Male,Port Harcourt,Auto,20,22000,0,No Claim Filed,No
+WL-0843,61,Female,Abuja,Auto,54,20240,0,No Claim Filed,Yes
+WL-0844,40,Male,Abuja,Auto,33,22000,1,Settled,Yes
+WL-0845,63,Female,Lagos,Auto,60,20240,0,No Claim Filed,No
+WL-0846,62,Female,Abuja,Health,60,32200,0,No Claim Filed,Yes
+WL-0847,58,Female,Abuja,Auto,60,26312,2,Delayed,Yes
+WL-0848,27,Female,Lagos,Auto,34,24200,1,Denied,No
+WL-0849,47,Male,Lagos,Health,20,32200,0,No Claim Filed,No
+WL-0850,55,Female,Lagos,Auto,6,20240,0,No Claim Filed,No
+WL-0851,27,Female,Kano,Health,35,35000,0,No Claim Filed,No
+WL-0852,58,Male,Lagos,Auto,10,20240,1,Settled,No
+WL-0853,54,Female,Lagos,Auto,10,20240,1,Delayed,No
+WL-0854,43,Female,Lagos,Auto,8,22000,0,No Claim Filed,No
+WL-0855,42,Male,Abuja,Auto,59,22000,0,No Claim Filed,No
+WL-0856,27,Male,Lagos,Health,57,35000,0,No Claim Filed,No
+WL-0857,27,Male,Enugu,Home,28,55000,0,No Claim Filed,No
+WL-0858,25,Female,Kano,Auto,18,22000,1,Settled,No
+WL-0859,51,Female,Abuja,Auto,32,20240,0,No Claim Filed,No
+WL-0860,32,Female,Abuja,Health,27,35000,0,No Claim Filed,No
+WL-0861,51,Female,Lagos,Auto,16,20240,0,No Claim Filed,No
+WL-0862,52,Male,Lagos,Health,14,32200,0,No Claim Filed,No
+WL-0863,45,Male,Port Harcourt,Auto,14,22000,0,No Claim Filed,No
+WL-0864,30,Female,Lagos,Home,25,55000,0,No Claim Filed,Yes
+WL-0865,24,Female,Lagos,Auto,30,22000,1,Settled,No
+WL-0866,52,Female,Abuja,Auto,17,28943,2,Denied,No
+WL-0867,61,Male,Lagos,Home,60,65780,2,Settled,No
+WL-0868,58,Male,Kano,Health,3,32200,0,No Claim Filed,No
+WL-0869,57,Female,Lagos,Auto,12,20240,1,Settled,No
+WL-0870,45,Female,Port Harcourt,Health,16,50050,2,Denied,No
+WL-0871,52,Female,Abuja,Health,1,32200,0,No Claim Filed,Yes
+WL-0872,27,Female,Port Harcourt,Auto,13,22000,0,No Claim Filed,No
+WL-0873,23,Male,Lagos,Health,9,35000,0,No Claim Filed,No
+WL-0874,41,Female,Abuja,Auto,20,22000,0,No Claim Filed,No
+WL-0875,49,Female,Kano,Health,12,32200,1,Delayed,Yes
+WL-0876,32,Female,Abuja,Home,37,55000,0,No Claim Filed,No
+WL-0877,25,Female,Lagos,Auto,21,22000,0,No Claim Filed,No
+WL-0878,36,Male,Abuja,Auto,4,22000,0,No Claim Filed,No
+WL-0879,27,Male,Port Harcourt,Auto,39,22000,0,No Claim Filed,No
+WL-0880,51,Female,Lagos,Auto,3,20240,0,No Claim Filed,No
+WL-0881,59,Male,Kano,Home,52,50600,0,No Claim Filed,No
+WL-0882,23,Female,Lagos,Auto,60,22000,0,No Claim Filed,No
+WL-0883,36,Male,Abuja,Auto,11,22000,1,Settled,No
+WL-0884,32,Female,Port Harcourt,Health,60,38500,1,Denied,Yes
+WL-0885,29,Female,Abuja,Home,45,55000,1,Settled,Yes
+WL-0886,47,Female,Kano,Auto,60,20240,1,Settled,Yes
+WL-0887,26,Male,Enugu,Health,31,35000,1,Settled,No
+WL-0888,27,Female,Lagos,Health,8,35000,1,Settled,No
+WL-0889,47,Male,Lagos,Home,60,50600,1,Settled,Yes
+WL-0890,25,Male,Lagos,Health,6,35000,1,Settled,No
+WL-0891,40,Female,Port Harcourt,Health,7,35000,0,No Claim Filed,No
+WL-0892,41,Female,Kano,Auto,9,22000,0,No Claim Filed,No
+WL-0893,54,Female,Lagos,Auto,11,20240,1,Settled,No
+WL-0894,41,Male,Lagos,Health,21,35000,0,No Claim Filed,No
+WL-0895,33,Male,Lagos,Home,36,55000,0,No Claim Filed,Yes
+WL-0896,22,Male,Port Harcourt,Home,60,55000,0,No Claim Filed,No
+WL-0897,47,Male,Lagos,Home,3,50600,0,No Claim Filed,Yes
+WL-0898,35,Male,Lagos,Auto,60,28600,2,Settled,No
+WL-0899,59,Female,Abuja,Health,60,32200,0,No Claim Filed,No
+WL-0900,58,Male,Port Harcourt,Health,2,32200,0,No Claim Filed,No
+WL-0901,32,Female,Abuja,Health,13,35000,0,No Claim Filed,No
+WL-0902,57,Female,Abuja,Auto,48,20240,1,Settled,No
+WL-0903,34,Female,Lagos,Auto,27,22000,0,No Claim Filed,No
+WL-0904,64,Female,Abuja,Home,43,50600,1,Settled,No
+WL-0905,24,Female,Port Harcourt,Auto,36,24200,1,Denied,Yes
+WL-0906,54,Male,Enugu,Home,20,50600,0,No Claim Filed,No
+WL-0907,27,Male,Lagos,Auto,2,22000,0,No Claim Filed,No
+WL-0908,31,Male,Lagos,Health,25,35000,0,No Claim Filed,No
+WL-0909,26,Female,Lagos,Health,2,35000,1,Settled,No
+WL-0910,44,Female,Lagos,Health,26,35000,1,Settled,No
+WL-0911,31,Male,Port Harcourt,Auto,46,22000,0,No Claim Filed,No
+WL-0912,23,Female,Lagos,Home,25,55000,0,No Claim Filed,No
+WL-0913,34,Female,Abuja,Health,60,35000,0,No Claim Filed,No
+WL-0914,61,Male,Lagos,Auto,18,20240,1,Settled,No
+WL-0915,23,Female,Lagos,Health,39,35000,0,No Claim Filed,No
+WL-0916,41,Male,Abuja,Auto,31,22000,0,No Claim Filed,No
+WL-0917,22,Male,Lagos,Auto,60,22000,0,No Claim Filed,No
+WL-0918,58,Female,Lagos,Auto,36,20240,1,Delayed,No
+WL-0919,30,Male,Port Harcourt,Home,6,55000,1,Settled,Yes
+WL-0920,38,Female,Abuja,Auto,60,22000,0,No Claim Filed,No
+WL-0921,30,Male,Lagos,Health,31,35000,1,Settled,No
+WL-0922,32,Male,Enugu,Auto,2,22000,0,No Claim Filed,No
+WL-0923,36,Female,Abuja,Auto,31,28600,2,Settled,No
+WL-0924,45,Male,Port Harcourt,Home,60,55000,0,No Claim Filed,No
+WL-0925,59,Male,Lagos,Health,25,32200,1,Settled,Yes
+WL-0926,56,Male,Lagos,Home,13,50600,0,No Claim Filed,Yes
+WL-0927,51,Female,Lagos,Auto,49,20240,0,No Claim Filed,No
+WL-0928,52,Male,Lagos,Auto,43,20240,1,Settled,No
+WL-0929,26,Male,Lagos,Home,23,55000,0,No Claim Filed,Yes
+WL-0930,35,Male,Kano,Health,5,35000,0,No Claim Filed,No
+WL-0931,32,Male,Abuja,Auto,9,22000,0,No Claim Filed,No
+WL-0932,30,Female,Lagos,Auto,38,22000,0,No Claim Filed,Yes
+WL-0933,55,Female,Abuja,Health,47,32200,0,No Claim Filed,Yes
+WL-0934,33,Male,Lagos,Auto,10,22000,0,No Claim Filed,No
+WL-0935,56,Female,Abuja,Health,13,32200,1,Settled,Yes
+WL-0936,56,Male,Abuja,Auto,3,22264,1,Denied,Yes
+WL-0937,22,Female,Port Harcourt,Auto,36,22000,0,No Claim Filed,No
+WL-0938,61,Female,Enugu,Home,1,50600,0,No Claim Filed,No
+WL-0939,43,Male,Lagos,Auto,2,28600,2,Settled,No
+WL-0940,50,Female,Abuja,Auto,1,20240,0,No Claim Filed,No
+WL-0941,29,Female,Kano,Health,30,35000,0,No Claim Filed,No
+WL-0942,32,Male,Port Harcourt,Auto,16,22000,1,Delayed,Yes
+WL-0943,62,Male,Abuja,Auto,10,22264,1,Denied,Yes
+WL-0944,58,Male,Kano,Health,60,32200,0,No Claim Filed,No
+WL-0945,35,Female,Lagos,Auto,7,22000,0,No Claim Filed,No
+WL-0946,51,Female,Kano,Auto,14,20240,0,No Claim Filed,Yes
+WL-0947,56,Female,Lagos,Auto,60,28943,3,Denied,Yes
+WL-0948,42,Female,Abuja,Health,16,35000,0,No Claim Filed,Yes
+WL-0949,58,Female,Kano,Health,23,46046,3,Denied,No
+WL-0950,26,Female,Lagos,Health,3,35000,0,No Claim Filed,No
+WL-0951,40,Female,Abuja,Auto,44,22000,0,No Claim Filed,No
+WL-0952,35,Male,Lagos,Health,16,35000,0,No Claim Filed,No
+WL-0953,47,Female,Enugu,Home,46,50600,1,Delayed,No
+WL-0954,25,Female,Port Harcourt,Auto,9,22000,0,No Claim Filed,No
+WL-0955,46,Male,Port Harcourt,Health,16,32200,0,No Claim Filed,No
+WL-0956,63,Female,Abuja,Health,44,32200,1,Settled,No
+WL-0957,46,Male,Port Harcourt,Home,60,65780,3,Settled,No
+WL-0958,39,Male,Lagos,Home,2,55000,0,No Claim Filed,No
+WL-0959,61,Female,Lagos,Auto,47,20240,0,No Claim Filed,Yes
+WL-0960,29,Male,Port Harcourt,Auto,11,22000,1,Settled,Yes
+WL-0961,60,Male,Lagos,Auto,23,20240,1,Delayed,Yes
+WL-0962,61,Male,Lagos,Auto,10,20240,0,No Claim Filed,No
+WL-0963,35,Female,Lagos,Auto,27,28600,2,Settled,No
+WL-0964,53,Male,Lagos,Health,13,32200,0,No Claim Filed,No
+WL-0965,59,Female,Kano,Auto,12,20240,1,Settled,Yes
+WL-0966,54,Male,Abuja,Auto,2,20240,0,No Claim Filed,No
+WL-0967,44,Female,Port Harcourt,Health,5,35000,0,No Claim Filed,No
+WL-0968,36,Female,Lagos,Auto,60,22000,0,No Claim Filed,Yes
+WL-0969,54,Male,Lagos,Home,60,50600,1,Settled,Yes
+WL-0970,46,Male,Lagos,Health,43,41860,2,Delayed,Yes
+WL-0971,38,Male,Port Harcourt,Auto,10,22000,0,No Claim Filed,No
+WL-0972,54,Female,Abuja,Auto,15,20240,0,No Claim Filed,No
+WL-0973,23,Male,Kano,Auto,38,22000,0,No Claim Filed,No
+WL-0974,35,Male,Abuja,Health,60,45500,2,Delayed,No
+WL-0975,61,Male,Abuja,Auto,18,26312,2,Settled,No
+WL-0976,61,Male,Abuja,Health,50,32200,1,Settled,No
+WL-0977,60,Male,Kano,Health,60,32200,0,No Claim Filed,Yes
+WL-0978,27,Female,Port Harcourt,Auto,59,28600,2,Settled,Yes
+WL-0979,27,Female,Lagos,Home,8,55000,0,No Claim Filed,No
+WL-0980,24,Male,Abuja,Auto,1,22000,0,No Claim Filed,No
+WL-0981,28,Female,Abuja,Home,20,55000,0,No Claim Filed,No
+WL-0982,29,Male,Port Harcourt,Auto,22,22000,0,No Claim Filed,No
+WL-0983,63,Female,Lagos,Health,7,32200,1,Settled,No
+WL-0984,36,Female,Kano,Auto,10,22000,1,Settled,No
+WL-0985,50,Female,Enugu,Health,41,32200,0,No Claim Filed,No
+WL-0986,54,Female,Lagos,Auto,18,20240,0,No Claim Filed,No
+WL-0987,51,Male,Kano,Auto,11,20240,0,No Claim Filed,Yes
+WL-0988,60,Female,Lagos,Health,28,32200,0,No Claim Filed,Yes
+WL-0989,48,Female,Lagos,Auto,30,20240,0,No Claim Filed,No
+WL-0990,57,Male,Lagos,Health,42,32200,0,No Claim Filed,No
+WL-0991,50,Female,Lagos,Home,5,50600,1,Settled,Yes
+WL-0992,59,Male,Port Harcourt,Auto,38,22264,1,Denied,Yes
+WL-0993,54,Female,Lagos,Auto,26,26312,2,Settled,No
+WL-0994,58,Male,Lagos,Auto,2,26312,2,Settled,No
+WL-0995,48,Male,Lagos,Health,43,32200,1,Settled,No
+WL-0996,54,Female,Lagos,Auto,14,20240,0,No Claim Filed,No
+WL-0997,25,Female,Lagos,Auto,12,22000,1,Settled,Yes
+WL-0998,43,Male,Abuja,Auto,17,22000,0,No Claim Filed,No
+WL-0999,23,Male,Lagos,Auto,12,22000,1,Settled,Yes
+WL-1000,31,Female,Kano,Home,12,55000,0,No Claim Filed,Yes
+WL-1001,26,Male,Port Harcourt,Auto,47,22000,1,Settled,Yes
+WL-1002,31,Male,Lagos,Health,4,35000,0,No Claim Filed,No
+WL-1003,54,Female,Kano,Health,60,32200,0,No Claim Filed,Yes
+WL-1004,59,Female,Lagos,Health,23,32200,0,No Claim Filed,Yes
+WL-1005,34,Male,Lagos,Auto,6,22000,0,No Claim Filed,Yes
+WL-1006,52,Female,Lagos,Health,4,46046,2,Denied,No
+WL-1007,57,Female,Lagos,Home,26,50600,0,No Claim Filed,No
+WL-1008,45,Female,Abuja,Auto,29,22000,0,No Claim Filed,No
+WL-1009,36,Male,Port Harcourt,Auto,2,28600,2,Settled,No
+WL-1010,50,Male,Lagos,Auto,8,20240,1,Settled,No
+WL-1011,29,Male,Port Harcourt,Auto,45,22000,0,No Claim Filed,No
+WL-1012,26,Male,Lagos,Auto,2,22000,0,No Claim Filed,Yes
+WL-1013,50,Female,Port Harcourt,Health,55,32200,0,No Claim Filed,No
+WL-1014,25,Male,Lagos,Auto,31,24200,1,Denied,No
+WL-1015,33,Female,Lagos,Auto,16,22000,1,Delayed,No
+WL-1016,23,Male,Lagos,Health,12,45500,2,Settled,Yes
+WL-1017,48,Male,Lagos,Auto,1,20240,0,No Claim Filed,No
+WL-1018,52,Female,Abuja,Health,49,32200,0,No Claim Filed,No
+WL-1019,57,Male,Port Harcourt,Auto,5,20240,0,No Claim Filed,No
+WL-1020,57,Male,Lagos,Home,11,50600,1,Delayed,Yes
+WL-1021,47,Female,Port Harcourt,Auto,24,20240,0,No Claim Filed,No
+WL-1022,64,Male,Abuja,Health,8,32200,0,No Claim Filed,No
+WL-1023,48,Female,Kano,Health,20,32200,0,No Claim Filed,No
+WL-1024,26,Female,Lagos,Auto,47,22000,0,No Claim Filed,Yes
+WL-1025,41,Male,Abuja,Auto,18,24200,1,Denied,No
+WL-1026,32,Female,Kano,Health,60,35000,0,No Claim Filed,Yes
+WL-1027,31,Male,Abuja,Auto,53,22000,0,No Claim Filed,No
+WL-1028,61,Male,Lagos,Home,12,50600,0,No Claim Filed,Yes
+WL-1029,59,Male,Lagos,Home,15,55660,1,Denied,Yes
+WL-1030,27,Male,Lagos,Auto,16,22000,0,No Claim Filed,No
+WL-1031,29,Female,Abuja,Auto,28,22000,0,No Claim Filed,Yes
+WL-1032,44,Male,Port Harcourt,Auto,10,22000,0,No Claim Filed,No
+WL-1033,47,Male,Lagos,Auto,60,20240,0,No Claim Filed,Yes
+WL-1034,64,Male,Abuja,Health,27,35420,1,Denied,No
+WL-1035,33,Female,Abuja,Health,15,35000,0,No Claim Filed,No
+WL-1036,47,Male,Abuja,Auto,30,26312,2,Settled,No
+WL-1037,34,Male,Abuja,Auto,15,22000,0,No Claim Filed,No
+WL-1038,61,Female,Port Harcourt,Auto,48,26312,2,Settled,No
+WL-1039,39,Male,Lagos,Auto,24,22000,1,Settled,Yes
+WL-1040,46,Male,Kano,Health,2,32200,0,No Claim Filed,No
+WL-1041,54,Male,Lagos,Auto,6,20240,1,Settled,No
+WL-1042,61,Male,Lagos,Health,57,32200,0,No Claim Filed,No
+WL-1043,64,Female,Lagos,Health,24,32200,0,No Claim Filed,Yes
+WL-1044,33,Male,Lagos,Health,60,35000,0,No Claim Filed,No
+WL-1045,57,Male,Lagos,Auto,3,20240,0,No Claim Filed,No
+WL-1046,25,Male,Lagos,Health,10,38500,1,Denied,No
+WL-1047,26,Female,Port Harcourt,Health,7,35000,0,No Claim Filed,No
+WL-1048,58,Female,Lagos,Health,23,32200,1,Delayed,Yes
+WL-1049,29,Male,Port Harcourt,Auto,14,22000,0,No Claim Filed,No
+WL-1050,63,Female,Lagos,Auto,5,20240,0,No Claim Filed,No
+WL-1051,49,Female,Kano,Health,29,41860,2,Settled,No
+WL-1052,52,Female,Port Harcourt,Auto,22,20240,1,Settled,No
+WL-1053,30,Female,Lagos,Auto,10,22000,1,Settled,Yes
+WL-1054,50,Male,Port Harcourt,Home,19,50600,1,Settled,No
+WL-1055,35,Male,Abuja,Auto,39,28600,2,Settled,No
+WL-1056,61,Male,Port Harcourt,Auto,7,20240,0,No Claim Filed,Yes
+WL-1057,62,Male,Abuja,Auto,10,20240,1,Settled,No
+WL-1058,43,Female,Abuja,Health,12,35000,0,No Claim Filed,No
+WL-1059,32,Male,Port Harcourt,Auto,39,22000,0,No Claim Filed,No
+WL-1060,44,Male,Lagos,Health,53,35000,0,No Claim Filed,No
+WL-1061,22,Female,Lagos,Auto,14,22000,0,No Claim Filed,No
+WL-1062,58,Male,Port Harcourt,Auto,10,20240,0,No Claim Filed,No
+WL-1063,42,Male,Lagos,Health,60,45500,2,Settled,No
+WL-1064,47,Male,Abuja,Auto,60,20240,1,Settled,No
+WL-1065,57,Male,Lagos,Home,32,50600,0,No Claim Filed,No
+WL-1066,44,Female,Abuja,Auto,60,22000,0,No Claim Filed,No
+WL-1067,22,Male,Enugu,Auto,31,22000,0,No Claim Filed,No
+WL-1068,61,Male,Lagos,Auto,38,20240,0,No Claim Filed,No
+WL-1069,36,Male,Lagos,Auto,14,22000,1,Settled,No
+WL-1070,42,Male,Abuja,Home,16,55000,0,No Claim Filed,Yes
+WL-1071,30,Female,Port Harcourt,Home,5,55000,0,No Claim Filed,No
+WL-1072,30,Male,Lagos,Auto,49,31460,2,Denied,No
+WL-1073,31,Male,Lagos,Health,60,35000,1,Settled,Yes
+WL-1074,47,Female,Kano,Health,28,35420,1,Denied,Yes
+WL-1075,62,Female,Abuja,Auto,12,20240,1,Settled,Yes
+WL-1076,56,Male,Lagos,Auto,5,20240,0,No Claim Filed,No
+WL-1077,46,Female,Lagos,Home,9,50600,0,No Claim Filed,No
+WL-1078,47,Female,Abuja,Home,9,50600,1,Settled,No
+WL-1079,32,Female,Lagos,Home,27,55000,1,Settled,No
+WL-1080,59,Male,Lagos,Health,60,32200,0,No Claim Filed,Yes
+WL-1081,23,Female,Kano,Health,2,35000,0,No Claim Filed,No
+WL-1082,28,Male,Lagos,Auto,1,22000,1,Delayed,No
+WL-1083,39,Male,Port Harcourt,Auto,26,22000,0,No Claim Filed,No
+WL-1084,48,Male,Lagos,Auto,10,20240,0,No Claim Filed,No
+WL-1085,55,Male,Port Harcourt,Health,60,32200,0,No Claim Filed,No
+WL-1086,48,Female,Port Harcourt,Health,12,32200,0,No Claim Filed,No
+WL-1087,38,Male,Lagos,Health,10,35000,0,No Claim Filed,No
+WL-1088,64,Male,Abuja,Home,9,50600,0,No Claim Filed,Yes
+WL-1089,45,Female,Lagos,Home,5,55000,1,Settled,No
+WL-1090,46,Male,Kano,Home,25,50600,0,No Claim Filed,No
+WL-1091,28,Male,Kano,Auto,6,22000,0,No Claim Filed,No
+WL-1092,27,Male,Lagos,Health,16,35000,0,No Claim Filed,No
+WL-1093,45,Male,Lagos,Health,18,45500,2,Settled,No
+WL-1094,54,Male,Lagos,Auto,1,20240,0,No Claim Filed,No
+WL-1095,50,Female,Port Harcourt,Home,1,50600,0,No Claim Filed,No
+WL-1096,64,Male,Lagos,Home,21,50600,1,Settled,No
+WL-1097,43,Male,Lagos,Auto,34,22000,0,No Claim Filed,No
+WL-1098,47,Female,Lagos,Auto,60,20240,0,No Claim Filed,No
+WL-1099,49,Female,Lagos,Health,6,32200,0,No Claim Filed,No
+WL-1100,42,Male,Port Harcourt,Health,4,45500,2,Settled,No
+WL-1101,28,Male,Lagos,Home,2,71500,2,Settled,Yes
+WL-1102,38,Male,Abuja,Auto,17,28600,2,Settled,No
+WL-1103,41,Male,Lagos,Auto,28,22000,0,No Claim Filed,No
+WL-1104,62,Male,Lagos,Auto,52,20240,1,Settled,Yes
+WL-1105,41,Male,Abuja,Auto,33,22000,0,No Claim Filed,No
+WL-1106,43,Female,Enugu,Auto,7,22000,1,Settled,No
+WL-1107,49,Male,Port Harcourt,Home,18,50600,1,Settled,No
+WL-1108,61,Female,Lagos,Auto,60,20240,0,No Claim Filed,No
+WL-1109,28,Male,Lagos,Auto,12,22000,1,Settled,No
+WL-1110,22,Female,Kano,Auto,20,22000,0,No Claim Filed,No
+WL-1111,53,Female,Lagos,Auto,60,20240,0,No Claim Filed,No
+WL-1112,34,Female,Lagos,Health,38,50050,2,Denied,Yes
+WL-1113,51,Male,Kano,Health,39,32200,0,No Claim Filed,Yes
+WL-1114,44,Female,Port Harcourt,Health,9,35000,0,No Claim Filed,No
+WL-1115,40,Male,Enugu,Auto,16,22000,0,No Claim Filed,No
+WL-1116,53,Female,Kano,Auto,3,20240,1,Settled,No
+WL-1117,51,Male,Kano,Auto,27,20240,0,No Claim Filed,No
+WL-1118,50,Male,Lagos,Auto,4,20240,0,No Claim Filed,No
+WL-1119,50,Male,Lagos,Health,51,46046,2,Denied,Yes
+WL-1120,51,Male,Abuja,Auto,48,20240,0,No Claim Filed,No
+WL-1121,37,Male,Abuja,Health,22,35000,0,No Claim Filed,No
+WL-1122,61,Male,Abuja,Auto,5,20240,1,Settled,No
+WL-1123,40,Female,Lagos,Health,1,35000,0,No Claim Filed,No
+WL-1124,39,Female,Lagos,Home,45,55000,1,Delayed,No
+WL-1125,22,Female,Abuja,Health,26,35000,0,No Claim Filed,No
+WL-1126,35,Male,Lagos,Health,35,45500,2,Settled,No
+WL-1127,23,Female,Lagos,Home,11,71500,2,Settled,Yes
+WL-1128,49,Female,Abuja,Health,20,32200,0,No Claim Filed,No
+WL-1129,51,Female,Port Harcourt,Auto,39,20240,0,No Claim Filed,No
+WL-1130,59,Female,Lagos,Auto,18,26312,3,Delayed,No
+WL-1131,25,Male,Abuja,Health,26,35000,0,No Claim Filed,No
+WL-1132,22,Female,Port Harcourt,Health,44,35000,0,No Claim Filed,No
+WL-1133,29,Male,Lagos,Auto,7,22000,1,Delayed,Yes
+WL-1134,50,Male,Lagos,Auto,2,20240,1,Delayed,No
+WL-1135,60,Male,Lagos,Home,22,50600,1,Delayed,No
+WL-1136,24,Female,Lagos,Auto,2,22000,0,No Claim Filed,No
+WL-1137,53,Female,Kano,Auto,41,20240,0,No Claim Filed,No
+WL-1138,31,Female,Lagos,Auto,36,22000,1,Settled,Yes
+WL-1139,31,Female,Abuja,Health,60,35000,1,Settled,No
+WL-1140,40,Male,Lagos,Auto,29,22000,1,Settled,No
+WL-1141,55,Male,Lagos,Health,2,41860,3,Delayed,Yes
+WL-1142,54,Male,Abuja,Auto,9,20240,1,Settled,No
+WL-1143,44,Male,Lagos,Health,47,35000,0,No Claim Filed,No
+WL-1144,49,Male,Abuja,Health,6,35420,1,Denied,No
+WL-1145,53,Male,Lagos,Auto,34,20240,0,No Claim Filed,No
+WL-1146,28,Male,Lagos,Auto,43,22000,0,No Claim Filed,No
+WL-1147,50,Female,Abuja,Auto,12,20240,0,No Claim Filed,Yes
+WL-1148,29,Male,Lagos,Auto,11,22000,1,Settled,No
+WL-1149,22,Female,Kano,Health,23,45500,2,Settled,Yes
+WL-1150,24,Female,Abuja,Auto,56,22000,0,No Claim Filed,Yes
+WL-1151,45,Male,Lagos,Health,8,35000,0,No Claim Filed,No
+WL-1152,44,Male,Lagos,Auto,60,22000,0,No Claim Filed,Yes
+WL-1153,29,Male,Abuja,Auto,26,22000,1,Settled,No
+WL-1154,58,Male,Port Harcourt,Auto,60,20240,1,Settled,No
+WL-1155,24,Female,Lagos,Health,3,35000,0,No Claim Filed,No
+WL-1156,54,Male,Port Harcourt,Auto,4,20240,1,Settled,No
+WL-1157,49,Male,Lagos,Health,50,32200,0,No Claim Filed,No
+WL-1158,29,Male,Port Harcourt,Auto,57,22000,0,No Claim Filed,No
+WL-1159,55,Female,Lagos,Auto,17,20240,0,No Claim Filed,No
+WL-1160,56,Female,Kano,Health,36,41860,2,Settled,Yes
+WL-1161,53,Female,Abuja,Health,57,32200,0,No Claim Filed,No
+WL-1162,45,Male,Lagos,Auto,2,24200,1,Denied,No
+WL-1163,35,Female,Lagos,Health,24,35000,0,No Claim Filed,No
+WL-1164,53,Female,Lagos,Auto,54,20240,0,No Claim Filed,No
+WL-1165,64,Female,Enugu,Health,15,32200,0,No Claim Filed,Yes
+WL-1166,37,Female,Lagos,Home,11,55000,0,No Claim Filed,No
+WL-1167,25,Male,Lagos,Home,45,55000,0,No Claim Filed,No
+WL-1168,58,Female,Abuja,Health,12,32200,1,Delayed,Yes
+WL-1169,42,Female,Abuja,Auto,1,22000,0,No Claim Filed,No
+WL-1170,35,Male,Abuja,Health,60,35000,1,Settled,No
+WL-1171,52,Male,Abuja,Auto,26,20240,0,No Claim Filed,No
+WL-1172,39,Female,Lagos,Auto,49,22000,0,No Claim Filed,No
+WL-1173,28,Male,Kano,Auto,49,22000,0,No Claim Filed,No
+WL-1174,31,Male,Lagos,Home,2,71500,2,Delayed,Yes
+WL-1175,28,Female,Lagos,Home,6,55000,0,No Claim Filed,No
+WL-1176,54,Female,Port Harcourt,Auto,11,20240,0,No Claim Filed,No
+WL-1177,44,Male,Abuja,Health,11,45500,2,Settled,No
+WL-1178,42,Female,Lagos,Health,31,35000,0,No Claim Filed,No
+WL-1179,40,Male,Abuja,Auto,28,22000,1,Settled,No
+WL-1180,40,Male,Lagos,Auto,20,22000,0,No Claim Filed,Yes
+WL-1181,57,Male,Lagos,Health,7,32200,1,Settled,No
+WL-1182,50,Female,Kano,Auto,14,20240,0,No Claim Filed,No
+WL-1183,39,Male,Lagos,Auto,23,28600,2,Settled,No
+WL-1184,23,Female,Lagos,Health,18,35000,0,No Claim Filed,No
+WL-1185,22,Female,Port Harcourt,Home,4,55000,0,No Claim Filed,Yes
+WL-1186,26,Male,Enugu,Health,30,35000,0,No Claim Filed,No
+WL-1187,41,Female,Abuja,Health,3,35000,0,No Claim Filed,Yes
+WL-1188,32,Male,Abuja,Auto,14,22000,1,Settled,No
+WL-1189,63,Female,Abuja,Auto,35,20240,0,No Claim Filed,Yes
+WL-1190,23,Male,Kano,Health,1,35000,0,No Claim Filed,No
+WL-1191,24,Female,Kano,Auto,24,22000,0,No Claim Filed,Yes
+WL-1192,44,Male,Lagos,Home,12,55000,0,No Claim Filed,Yes
+WL-1193,33,Male,Lagos,Auto,1,22000,0,No Claim Filed,No
+WL-1194,41,Female,Abuja,Auto,6,22000,0,No Claim Filed,No
+WL-1195,26,Male,Port Harcourt,Auto,60,22000,1,Delayed,No
+WL-1196,58,Male,Abuja,Home,21,65780,2,Settled,No
+WL-1197,59,Female,Abuja,Auto,60,20240,0,No Claim Filed,Yes
+WL-1198,51,Female,Enugu,Auto,21,20240,1,Settled,No
+WL-1199,30,Female,Lagos,Auto,23,22000,0,No Claim Filed,No
+WL-1200,55,Male,Lagos,Health,14,32200,0,No Claim Filed,No
+WL-1201,56,Female,Lagos,Auto,11,20240,0,No Claim Filed,No
+WL-1202,43,Male,Lagos,Auto,9,22000,0,No Claim Filed,No
+WL-1203,45,Female,Lagos,Auto,12,22000,0,No Claim Filed,Yes
+WL-1204,38,Female,Lagos,Health,18,45500,2,Settled,No
+WL-1205,31,Male,Abuja,Auto,6,28600,2,Settled,No
+WL-1206,51,Male,Kano,Auto,8,20240,0,No Claim Filed,No
+WL-1207,44,Male,Abuja,Auto,9,22000,0,No Claim Filed,No
+WL-1208,53,Male,Abuja,Health,17,41860,2,Settled,No
+WL-1209,38,Male,Lagos,Health,30,35000,0,No Claim Filed,No
+WL-1210,38,Male,Port Harcourt,Auto,55,22000,1,Settled,No
+WL-1211,35,Female,Port Harcourt,Home,10,55000,0,No Claim Filed,Yes
+WL-1212,30,Male,Abuja,Home,6,55000,0,No Claim Filed,No
+WL-1213,61,Female,Lagos,Auto,14,20240,0,No Claim Filed,No
+WL-1214,23,Male,Lagos,Health,60,35000,1,Settled,Yes
+WL-1215,46,Female,Lagos,Health,1,41860,2,Delayed,No
+WL-1216,60,Female,Abuja,Home,32,50600,0,No Claim Filed,No
+WL-1217,30,Male,Port Harcourt,Auto,19,22000,1,Settled,No
+WL-1218,43,Male,Kano,Auto,5,22000,0,No Claim Filed,No
+WL-1219,64,Female,Abuja,Auto,11,20240,0,No Claim Filed,No
+WL-1220,25,Male,Port Harcourt,Home,8,55000,1,Settled,No
+WL-1221,47,Female,Kano,Auto,60,20240,0,No Claim Filed,No
+WL-1222,50,Male,Lagos,Auto,19,20240,0,No Claim Filed,No
+WL-1223,55,Female,Lagos,Auto,24,20240,0,No Claim Filed,No
+WL-1224,44,Male,Kano,Auto,26,28600,2,Settled,No
+WL-1225,58,Female,Lagos,Health,29,32200,1,Settled,No
+WL-1226,32,Female,Kano,Auto,20,22000,1,Delayed,No
+WL-1227,27,Female,Enugu,Auto,1,22000,0,No Claim Filed,No
+WL-1228,39,Male,Abuja,Home,12,55000,1,Settled,Yes
+WL-1229,42,Female,Port Harcourt,Auto,6,22000,0,No Claim Filed,Yes
+WL-1230,63,Male,Port Harcourt,Health,32,41860,2,Settled,Yes
+WL-1231,57,Female,Abuja,Auto,2,20240,0,No Claim Filed,No
+WL-1232,62,Male,Lagos,Auto,24,20240,0,No Claim Filed,Yes
+WL-1233,59,Female,Lagos,Health,7,32200,0,No Claim Filed,No
+WL-1234,55,Male,Lagos,Health,60,32200,1,Settled,Yes
+WL-1235,38,Female,Abuja,Auto,12,22000,1,Settled,No
+WL-1236,58,Female,Lagos,Home,12,50600,0,No Claim Filed,Yes
+WL-1237,46,Female,Lagos,Home,60,50600,0,No Claim Filed,Yes
+WL-1238,59,Male,Lagos,Home,16,50600,1,Settled,No
+WL-1239,33,Male,Port Harcourt,Auto,60,22000,0,No Claim Filed,No
+WL-1240,44,Female,Enugu,Auto,1,22000,1,Settled,No
+WL-1241,63,Male,Enugu,Health,11,46046,2,Denied,Yes
+WL-1242,43,Male,Abuja,Health,31,35000,0,No Claim Filed,No
+WL-1243,42,Female,Kano,Auto,60,22000,0,No Claim Filed,Yes
+WL-1244,48,Female,Port Harcourt,Health,9,32200,0,No Claim Filed,No
+WL-1245,52,Male,Abuja,Auto,60,20240,0,No Claim Filed,Yes
+WL-1246,27,Female,Abuja,Auto,26,22000,0,No Claim Filed,No
+WL-1247,48,Female,Lagos,Auto,46,20240,1,Delayed,No
+WL-1248,61,Male,Kano,Health,15,32200,0,No Claim Filed,No
+WL-1249,55,Female,Lagos,Auto,7,20240,0,No Claim Filed,No
+WL-1250,33,Male,Lagos,Health,60,35000,1,Settled,No
+WL-1251,28,Male,Abuja,Health,60,35000,1,Delayed,Yes
+WL-1252,31,Male,Lagos,Health,20,45500,2,Settled,Yes
+WL-1253,38,Male,Lagos,Home,1,55000,0,No Claim Filed,No
+WL-1254,47,Female,Abuja,Health,4,32200,1,Settled,No
+WL-1255,42,Male,Lagos,Home,24,71500,2,Settled,Yes
+WL-1256,49,Male,Port Harcourt,Auto,1,20240,0,No Claim Filed,No
+WL-1257,23,Male,Abuja,Auto,15,22000,0,No Claim Filed,No
+WL-1258,64,Female,Abuja,Auto,11,20240,0,No Claim Filed,Yes
+WL-1259,22,Female,Abuja,Auto,36,22000,1,Settled,No
+WL-1260,57,Male,Abuja,Health,2,32200,0,No Claim Filed,No
+WL-1261,47,Male,Abuja,Auto,19,26312,2,Delayed,No
+WL-1262,50,Female,Abuja,Auto,25,20240,1,Settled,Yes
+WL-1263,42,Male,Port Harcourt,Health,27,35000,0,No Claim Filed,No
+WL-1264,32,Male,Port Harcourt,Health,15,35000,0,No Claim Filed,No
+WL-1265,61,Male,Kano,Auto,11,20240,0,No Claim Filed,No
+WL-1266,32,Female,Lagos,Health,33,35000,0,No Claim Filed,No
+WL-1267,57,Male,Lagos,Auto,53,20240,1,Delayed,No
+WL-1268,60,Male,Kano,Auto,34,20240,1,Settled,No
+WL-1269,61,Male,Lagos,Health,60,32200,0,No Claim Filed,No
+WL-1270,56,Female,Lagos,Health,36,32200,1,Settled,No
+WL-1271,55,Male,Abuja,Auto,41,20240,0,No Claim Filed,No
+WL-1272,45,Female,Lagos,Home,6,55000,0,No Claim Filed,No
+WL-1273,43,Male,Lagos,Auto,16,22000,0,No Claim Filed,No
+WL-1274,26,Male,Enugu,Auto,19,22000,0,No Claim Filed,No
+WL-1275,54,Female,Abuja,Auto,9,26312,2,Delayed,No
+WL-1276,57,Male,Lagos,Health,22,32200,1,Settled,No
+WL-1277,41,Female,Enugu,Health,10,35000,0,No Claim Filed,No
+WL-1278,40,Female,Enugu,Auto,33,22000,0,No Claim Filed,No
+WL-1279,56,Female,Lagos,Auto,18,20240,0,No Claim Filed,No
+WL-1280,64,Male,Lagos,Health,18,32200,0,No Claim Filed,No
+WL-1281,38,Female,Port Harcourt,Auto,60,22000,1,Settled,No
+WL-1282,64,Male,Port Harcourt,Auto,14,26312,2,Settled,No
+WL-1283,55,Female,Abuja,Health,13,32200,1,Settled,No
+WL-1284,30,Female,Kano,Auto,11,22000,0,No Claim Filed,No
+WL-1285,47,Female,Abuja,Home,60,50600,0,No Claim Filed,Yes
+WL-1286,23,Male,Lagos,Auto,20,22000,0,No Claim Filed,No
+WL-1287,30,Male,Abuja,Health,26,35000,0,No Claim Filed,No
+WL-1288,30,Male,Lagos,Auto,6,22000,0,No Claim Filed,No
+WL-1289,61,Female,Port Harcourt,Home,22,50600,0,No Claim Filed,Yes
+WL-1290,38,Male,Abuja,Auto,10,22000,0,No Claim Filed,No
+WL-1291,22,Male,Lagos,Health,37,38500,1,Denied,No
+WL-1292,46,Female,Abuja,Health,51,32200,1,Settled,No
+WL-1293,64,Female,Lagos,Auto,36,20240,0,No Claim Filed,No
+WL-1294,61,Male,Lagos,Auto,37,20240,1,Settled,No
+WL-1295,63,Female,Abuja,Health,21,32200,0,No Claim Filed,No
+WL-1296,46,Male,Lagos,Home,35,50600,0,No Claim Filed,Yes
+WL-1297,60,Male,Port Harcourt,Auto,16,20240,1,Delayed,No
+WL-1298,56,Male,Lagos,Auto,30,20240,0,No Claim Filed,No
+WL-1299,24,Male,Abuja,Health,9,45500,2,Settled,No
+WL-1300,58,Male,Port Harcourt,Auto,3,20240,0,No Claim Filed,No
+WL-1301,51,Female,Abuja,Home,15,50600,0,No Claim Filed,No
+WL-1302,59,Male,Abuja,Health,18,32200,0,No Claim Filed,No
+WL-1303,55,Male,Enugu,Health,9,32200,1,Settled,No
+WL-1304,33,Female,Lagos,Auto,37,22000,1,Settled,No
+WL-1305,40,Male,Lagos,Auto,3,22000,1,Settled,No
+WL-1306,58,Male,Lagos,Health,8,32200,1,Settled,No
+WL-1307,38,Female,Lagos,Home,39,55000,0,No Claim Filed,No
+WL-1308,31,Female,Enugu,Home,17,55000,0,No Claim Filed,Yes
+WL-1309,33,Female,Lagos,Auto,35,22000,1,Settled,No
+WL-1310,37,Female,Port Harcourt,Auto,24,22000,0,No Claim Filed,No
+WL-1311,45,Female,Port Harcourt,Auto,60,28600,2,Delayed,No
+WL-1312,40,Male,Lagos,Home,26,55000,0,No Claim Filed,No
+WL-1313,29,Female,Abuja,Auto,1,22000,0,No Claim Filed,Yes
+WL-1314,52,Male,Lagos,Auto,13,20240,0,No Claim Filed,Yes
+WL-1315,42,Female,Abuja,Auto,5,22000,1,Settled,No
+WL-1316,38,Male,Lagos,Auto,60,28600,2,Settled,No
+WL-1317,44,Female,Kano,Home,4,55000,0,No Claim Filed,No
+WL-1318,58,Male,Enugu,Auto,14,20240,0,No Claim Filed,No
+WL-1319,37,Female,Lagos,Auto,8,22000,0,No Claim Filed,No
+WL-1320,27,Male,Lagos,Auto,53,22000,0,No Claim Filed,No
+WL-1321,29,Female,Port Harcourt,Auto,11,28600,3,Settled,Yes
+WL-1322,46,Female,Lagos,Auto,60,20240,0,No Claim Filed,Yes
+WL-1323,39,Male,Kano,Auto,2,22000,0,No Claim Filed,No
+WL-1324,46,Female,Abuja,Health,4,32200,0,No Claim Filed,No
+WL-1325,33,Female,Lagos,Auto,8,22000,0,No Claim Filed,No
+WL-1326,36,Female,Port Harcourt,Auto,47,22000,1,Settled,Yes
+WL-1327,47,Male,Abuja,Auto,60,20240,0,No Claim Filed,No
+WL-1328,62,Male,Kano,Health,3,32200,0,No Claim Filed,No
+WL-1329,47,Male,Kano,Health,1,46046,2,Denied,Yes
+WL-1330,53,Male,Lagos,Health,39,32200,0,No Claim Filed,No
+WL-1331,31,Female,Lagos,Health,5,35000,1,Settled,No
+WL-1332,37,Male,Enugu,Health,5,35000,0,No Claim Filed,No
+WL-1333,28,Female,Kano,Auto,1,22000,0,No Claim Filed,Yes
+WL-1334,38,Male,Lagos,Home,2,55000,0,No Claim Filed,No
+WL-1335,44,Male,Port Harcourt,Auto,9,22000,0,No Claim Filed,No
+WL-1336,47,Female,Abuja,Auto,2,20240,0,No Claim Filed,No
+WL-1337,42,Female,Lagos,Health,13,35000,0,No Claim Filed,No
+WL-1338,43,Male,Kano,Auto,51,22000,0,No Claim Filed,No
+WL-1339,28,Male,Lagos,Home,12,55000,0,No Claim Filed,Yes
+WL-1340,35,Male,Kano,Auto,37,22000,1,Settled,No
+WL-1341,36,Male,Lagos,Home,3,71500,2,Settled,No
+WL-1342,28,Male,Abuja,Health,31,35000,0,No Claim Filed,No
+WL-1343,30,Male,Lagos,Home,11,55000,0,No Claim Filed,Yes
+WL-1344,29,Male,Abuja,Home,39,55000,1,Settled,No
+WL-1345,44,Female,Abuja,Home,5,55000,1,Settled,No
+WL-1346,50,Male,Lagos,Health,60,32200,0,No Claim Filed,Yes
+WL-1347,39,Male,Abuja,Auto,8,22000,0,No Claim Filed,No
+WL-1348,52,Male,Abuja,Auto,13,20240,0,No Claim Filed,No
+WL-1349,51,Female,Lagos,Health,60,32200,0,No Claim Filed,No
+WL-1350,60,Female,Port Harcourt,Home,25,65780,2,Settled,Yes
+WL-1351,56,Male,Lagos,Health,13,32200,1,Settled,Yes
+WL-1352,39,Female,Abuja,Home,60,55000,1,Settled,No
+WL-1353,63,Male,Abuja,Health,12,32200,0,No Claim Filed,No
+WL-1354,60,Male,Abuja,Auto,3,20240,0,No Claim Filed,No
+WL-1355,38,Male,Lagos,Auto,60,22000,1,Settled,No
+WL-1356,35,Male,Lagos,Auto,9,22000,0,No Claim Filed,No
+WL-1357,52,Female,Abuja,Auto,54,20240,0,No Claim Filed,No
+WL-1358,45,Female,Port Harcourt,Health,6,35000,0,No Claim Filed,No
+WL-1359,56,Male,Port Harcourt,Home,37,50600,0,No Claim Filed,No
+WL-1360,55,Female,Abuja,Health,21,32200,0,No Claim Filed,No
+WL-1361,24,Female,Lagos,Auto,60,22000,0,No Claim Filed,No
+WL-1362,58,Male,Lagos,Auto,23,20240,1,Settled,Yes
+WL-1363,64,Male,Lagos,Auto,1,20240,1,Settled,No
+WL-1364,61,Male,Lagos,Auto,26,20240,0,No Claim Filed,No
+WL-1365,47,Male,Lagos,Auto,5,22264,1,Denied,Yes
+WL-1366,44,Male,Lagos,Auto,45,22000,0,No Claim Filed,No
+WL-1367,60,Male,Lagos,Auto,55,20240,0,No Claim Filed,No
+WL-1368,36,Male,Lagos,Auto,19,22000,1,Settled,No
+WL-1369,25,Female,Lagos,Home,43,55000,0,No Claim Filed,No
+WL-1370,50,Female,Lagos,Auto,5,20240,0,No Claim Filed,No
+WL-1371,43,Female,Lagos,Auto,20,24200,1,Denied,Yes
+WL-1372,46,Male,Lagos,Auto,15,26312,2,Settled,No
+WL-1373,34,Female,Abuja,Auto,27,22000,0,No Claim Filed,Yes
+WL-1374,39,Female,Lagos,Health,2,35000,0,No Claim Filed,No
+WL-1375,54,Female,Lagos,Health,40,32200,0,No Claim Filed,No
+WL-1376,37,Male,Lagos,Auto,3,22000,0,No Claim Filed,Yes
+WL-1377,63,Female,Lagos,Health,30,32200,0,No Claim Filed,No
+WL-1378,23,Male,Lagos,Auto,1,22000,0,No Claim Filed,No
+WL-1379,56,Male,Abuja,Health,51,32200,1,Delayed,No
+WL-1380,63,Male,Abuja,Auto,6,20240,0,No Claim Filed,No
+WL-1381,55,Female,Lagos,Auto,21,20240,0,No Claim Filed,No
+WL-1382,51,Male,Lagos,Health,9,32200,0,No Claim Filed,No
+WL-1383,34,Female,Kano,Health,36,35000,0,No Claim Filed,No
+WL-1384,34,Female,Lagos,Health,11,45500,3,Settled,Yes
+WL-1385,39,Male,Lagos,Auto,37,22000,0,No Claim Filed,No
+WL-1386,53,Female,Kano,Auto,10,20240,1,Settled,No
+WL-1387,53,Male,Port Harcourt,Home,40,65780,2,Settled,No
+WL-1388,56,Female,Lagos,Auto,1,20240,1,Settled,No
+WL-1389,60,Male,Abuja,Auto,10,20240,0,No Claim Filed,No
+WL-1390,50,Male,Lagos,Auto,20,26312,2,Settled,No
+WL-1391,50,Female,Lagos,Auto,2,20240,0,No Claim Filed,No
+WL-1392,37,Female,Abuja,Auto,6,22000,0,No Claim Filed,No
+WL-1393,31,Female,Lagos,Auto,60,22000,0,No Claim Filed,Yes
+WL-1394,51,Female,Lagos,Auto,60,20240,0,No Claim Filed,No
+WL-1395,46,Female,Kano,Home,38,50600,0,No Claim Filed,No
+WL-1396,60,Female,Enugu,Auto,9,20240,0,No Claim Filed,No
+WL-1397,41,Female,Lagos,Auto,9,22000,0,No Claim Filed,No
+WL-1398,26,Female,Abuja,Health,30,35000,1,Settled,No
+WL-1399,22,Male,Abuja,Health,4,35000,0,No Claim Filed,No
+WL-1400,51,Female,Kano,Auto,60,20240,0,No Claim Filed,Yes
+WL-1401,24,Male,Lagos,Health,8,45500,3,Settled,No
+WL-1402,35,Female,Lagos,Auto,60,22000,0,No Claim Filed,Yes
+WL-1403,51,Female,Lagos,Health,20,32200,1,Settled,No
+WL-1404,25,Female,Lagos,Auto,42,28600,2,Settled,No
+WL-1405,39,Female,Lagos,Auto,1,22000,0,No Claim Filed,Yes
+WL-1406,58,Female,Port Harcourt,Home,60,50600,0,No Claim Filed,Yes
+WL-1407,46,Male,Abuja,Health,9,32200,1,Settled,No
+WL-1408,22,Female,Lagos,Auto,31,28600,2,Settled,No
+WL-1409,36,Male,Abuja,Auto,47,22000,1,Settled,No
+WL-1410,30,Male,Lagos,Auto,6,22000,0,No Claim Filed,No
+WL-1411,36,Male,Kano,Health,17,45500,2,Settled,No
+WL-1412,45,Male,Kano,Auto,20,22000,0,No Claim Filed,No
+WL-1413,25,Male,Enugu,Auto,11,22000,0,No Claim Filed,Yes
+WL-1414,33,Female,Kano,Auto,19,22000,0,No Claim Filed,No
+WL-1415,58,Male,Lagos,Health,11,32200,0,No Claim Filed,No
+WL-1416,58,Male,Lagos,Health,13,32200,1,Settled,Yes
+WL-1417,64,Male,Abuja,Health,32,32200,1,Settled,No
+WL-1418,27,Male,Kano,Auto,29,22000,1,Settled,No
+WL-1419,60,Female,Lagos,Home,8,50600,0,No Claim Filed,No
+WL-1420,45,Male,Lagos,Health,60,35000,0,No Claim Filed,No
+WL-1421,32,Male,Port Harcourt,Home,56,60500,1,Denied,Yes
+WL-1422,34,Male,Lagos,Auto,20,22000,0,No Claim Filed,No
+WL-1423,55,Male,Lagos,Auto,16,26312,2,Settled,No
+WL-1424,46,Male,Abuja,Health,14,35420,1,Denied,Yes
+WL-1425,28,Male,Lagos,Auto,35,22000,1,Settled,Yes
+WL-1426,25,Female,Lagos,Auto,32,22000,0,No Claim Filed,No
+WL-1427,29,Female,Port Harcourt,Health,7,38500,1,Denied,Yes
+WL-1428,41,Male,Abuja,Health,32,45500,2,Delayed,Yes
+WL-1429,50,Female,Enugu,Home,9,50600,0,No Claim Filed,No
+WL-1430,31,Male,Lagos,Health,1,35000,1,Settled,No
+WL-1431,64,Male,Lagos,Auto,34,20240,0,No Claim Filed,Yes
+WL-1432,55,Female,Port Harcourt,Auto,30,20240,0,No Claim Filed,No
+WL-1433,47,Male,Abuja,Auto,15,20240,1,Settled,No
+WL-1434,62,Female,Lagos,Auto,21,20240,1,Settled,No
+WL-1435,24,Male,Port Harcourt,Auto,60,28600,2,Settled,No
+WL-1436,27,Male,Lagos,Auto,26,22000,0,No Claim Filed,No
+WL-1437,26,Male,Lagos,Health,31,35000,0,No Claim Filed,Yes
+WL-1438,26,Female,Lagos,Health,2,38500,1,Denied,Yes
+WL-1439,44,Female,Lagos,Home,6,55000,0,No Claim Filed,No
+WL-1440,30,Female,Lagos,Health,11,35000,0,No Claim Filed,No
+WL-1441,56,Male,Abuja,Health,22,32200,0,No Claim Filed,No
+WL-1442,41,Male,Port Harcourt,Health,43,35000,0,No Claim Filed,No
+WL-1443,63,Male,Kano,Home,11,55660,1,Denied,Yes
+WL-1444,56,Male,Lagos,Health,13,32200,1,Delayed,No
+WL-1445,39,Female,Lagos,Home,9,55000,0,No Claim Filed,No
+WL-1446,38,Male,Lagos,Home,9,55000,0,No Claim Filed,No
+WL-1447,45,Female,Lagos,Home,60,55000,0,No Claim Filed,No
+WL-1448,24,Female,Abuja,Auto,29,22000,0,No Claim Filed,No
+WL-1449,53,Male,Port Harcourt,Auto,5,20240,0,No Claim Filed,No
+WL-1450,56,Female,Port Harcourt,Auto,36,20240,0,No Claim Filed,Yes
+WL-1451,59,Male,Lagos,Auto,36,20240,1,Delayed,No
+WL-1452,34,Male,Lagos,Auto,31,24200,1,Denied,No
+WL-1453,46,Male,Abuja,Auto,5,20240,0,No Claim Filed,No
+WL-1454,30,Female,Lagos,Auto,15,22000,1,Settled,No
+WL-1455,25,Male,Abuja,Auto,4,28600,2,Settled,Yes
+WL-1456,35,Male,Enugu,Health,48,35000,0,No Claim Filed,Yes
+WL-1457,58,Male,Lagos,Auto,30,20240,0,No Claim Filed,No
+WL-1458,55,Male,Port Harcourt,Health,20,32200,0,No Claim Filed,Yes
+WL-1459,32,Female,Abuja,Health,12,35000,0,No Claim Filed,No
+WL-1460,62,Female,Lagos,Health,6,32200,1,Settled,No
+WL-1461,24,Male,Abuja,Home,4,55000,1,Settled,No
+WL-1462,49,Male,Lagos,Auto,60,20240,0,No Claim Filed,No
+WL-1463,50,Female,Lagos,Auto,7,20240,1,Settled,No
+WL-1464,30,Male,Abuja,Auto,2,22000,1,Settled,No
+WL-1465,24,Female,Kano,Auto,60,22000,0,No Claim Filed,No
+WL-1466,46,Male,Lagos,Health,23,32200,0,No Claim Filed,Yes
+WL-1467,55,Male,Lagos,Auto,45,26312,2,Settled,No
+WL-1468,33,Male,Kano,Auto,2,28600,2,Settled,No
+WL-1469,63,Male,Port Harcourt,Auto,24,20240,1,Delayed,No
+WL-1470,30,Female,Port Harcourt,Auto,15,28600,2,Settled,Yes
+WL-1471,36,Male,Lagos,Health,42,35000,0,No Claim Filed,No
+WL-1472,61,Female,Kano,Health,2,32200,0,No Claim Filed,Yes
+WL-1473,46,Female,Lagos,Auto,15,20240,0,No Claim Filed,No
+WL-1474,26,Male,Abuja,Auto,46,22000,0,No Claim Filed,Yes
+WL-1475,32,Female,Lagos,Auto,21,22000,1,Settled,No
+WL-1476,55,Male,Abuja,Auto,23,26312,3,Delayed,Yes
+WL-1477,45,Male,Lagos,Home,3,55000,1,Settled,No
+WL-1478,36,Female,Lagos,Auto,4,22000,0,No Claim Filed,No
+WL-1479,59,Male,Lagos,Health,32,32200,0,No Claim Filed,No
+WL-1480,29,Female,Lagos,Home,32,55000,0,No Claim Filed,No
+WL-1481,26,Male,Abuja,Auto,60,22000,0,No Claim Filed,Yes
+WL-1482,47,Female,Kano,Auto,35,20240,1,Settled,No
+WL-1483,39,Female,Enugu,Home,20,55000,0,No Claim Filed,No
+WL-1484,27,Female,Lagos,Health,55,45500,2,Settled,No
+WL-1485,58,Female,Port Harcourt,Auto,4,20240,1,Settled,No
+WL-1486,34,Female,Abuja,Health,17,35000,0,No Claim Filed,Yes
+WL-1487,49,Female,Lagos,Health,10,32200,0,No Claim Filed,No
+WL-1488,26,Female,Lagos,Auto,4,24200,1,Denied,Yes
+WL-1489,34,Male,Abuja,Home,41,55000,0,No Claim Filed,Yes
+WL-1490,38,Male,Kano,Auto,21,22000,1,Settled,No
+WL-1491,61,Male,Abuja,Auto,23,20240,0,No Claim Filed,No
+WL-1492,53,Female,Lagos,Home,15,50600,0,No Claim Filed,No
+WL-1493,50,Male,Abuja,Health,18,32200,0,No Claim Filed,No
+WL-1494,24,Male,Lagos,Auto,4,22000,0,No Claim Filed,No
+WL-1495,61,Male,Port Harcourt,Auto,32,20240,1,Settled,No
+WL-1496,55,Female,Port Harcourt,Health,16,32200,0,No Claim Filed,No
+WL-1497,61,Female,Lagos,Health,48,41860,2,Settled,Yes
+WL-1498,48,Male,Kano,Health,7,32200,1,Delayed,No
+WL-1499,34,Male,Lagos,Home,7,55000,1,Settled,Yes
+WL-1500,54,Female,Enugu,Home,30,50600,0,No Claim Filed,No
+WL-1501,27,Male,Lagos,Auto,53,22000,1,Delayed,No
+WL-1502,45,Male,Lagos,Auto,18,22000,0,No Claim Filed,No
+WL-1503,40,Female,Lagos,Auto,37,22000,0,No Claim Filed,No
+WL-1504,37,Female,Lagos,Health,60,35000,1,Settled,No
+WL-1505,61,Male,Lagos,Health,60,32200,0,No Claim Filed,No
+WL-1506,49,Female,Abuja,Auto,39,20240,1,Delayed,Yes
+WL-1507,54,Female,Abuja,Auto,38,20240,0,No Claim Filed,No
+WL-1508,62,Male,Port Harcourt,Auto,8,20240,1,Delayed,No
+WL-1509,34,Female,Lagos,Auto,51,22000,0,No Claim Filed,No
+WL-1510,64,Female,Abuja,Auto,15,20240,1,Delayed,No
+WL-1511,46,Female,Lagos,Auto,60,26312,2,Settled,No
+WL-1512,63,Female,Port Harcourt,Auto,3,20240,0,No Claim Filed,No
+WL-1513,57,Male,Lagos,Auto,17,20240,0,No Claim Filed,No
+WL-1514,48,Male,Kano,Health,23,32200,1,Delayed,Yes
+WL-1515,59,Male,Port Harcourt,Auto,15,20240,0,No Claim Filed,No
+WL-1516,28,Male,Abuja,Health,7,35000,0,No Claim Filed,No
+WL-1517,26,Male,Lagos,Health,26,35000,0,No Claim Filed,No
+WL-1518,64,Female,Lagos,Health,40,32200,1,Settled,No
+WL-1519,52,Female,Lagos,Health,30,32200,1,Delayed,Yes
+WL-1520,44,Female,Kano,Auto,8,22000,1,Settled,No
+WL-1521,63,Female,Kano,Auto,37,20240,1,Settled,No
+WL-1522,31,Female,Lagos,Home,9,55000,1,Settled,No
+WL-1523,53,Male,Abuja,Health,6,32200,0,No Claim Filed,No
+WL-1524,64,Male,Port Harcourt,Home,33,50600,0,No Claim Filed,No
+WL-1525,51,Male,Abuja,Health,52,32200,0,No Claim Filed,No
+WL-1526,60,Female,Lagos,Auto,19,26312,2,Settled,No
+WL-1527,52,Male,Lagos,Auto,22,20240,1,Settled,No
+WL-1528,39,Female,Lagos,Health,11,35000,0,No Claim Filed,No
+WL-1529,57,Male,Port Harcourt,Auto,20,20240,1,Settled,No
+WL-1530,23,Female,Abuja,Auto,4,22000,0,No Claim Filed,No
+WL-1531,35,Female,Abuja,Health,60,35000,1,Settled,No
+WL-1532,34,Female,Kano,Auto,46,22000,0,No Claim Filed,No
+WL-1533,50,Female,Abuja,Auto,31,20240,0,No Claim Filed,No
+WL-1534,33,Female,Kano,Health,22,35000,1,Delayed,Yes
+WL-1535,60,Female,Abuja,Health,45,32200,1,Settled,No
+WL-1536,23,Female,Lagos,Auto,20,22000,0,No Claim Filed,No
+WL-1537,53,Female,Kano,Health,11,32200,0,No Claim Filed,Yes
+WL-1538,34,Female,Abuja,Home,5,55000,1,Settled,No
+WL-1539,48,Male,Lagos,Auto,30,20240,1,Delayed,No
+WL-1540,62,Male,Lagos,Auto,60,26312,2,Settled,Yes
+WL-1541,38,Female,Lagos,Auto,5,22000,0,No Claim Filed,No
+WL-1542,61,Male,Abuja,Auto,6,26312,2,Settled,Yes
+WL-1543,52,Male,Kano,Auto,16,20240,1,Settled,No
+WL-1544,55,Female,Kano,Home,47,50600,1,Settled,Yes
+WL-1545,45,Female,Kano,Health,10,35000,1,Settled,Yes
+WL-1546,56,Female,Lagos,Health,9,32200,0,No Claim Filed,No
+WL-1547,27,Male,Lagos,Home,28,55000,0,No Claim Filed,No
+WL-1548,40,Male,Lagos,Home,22,55000,1,Settled,No
+WL-1549,51,Male,Kano,Auto,2,20240,0,No Claim Filed,No
+WL-1550,28,Male,Lagos,Auto,3,24200,1,Denied,No
+WL-1551,31,Male,Abuja,Health,29,35000,0,No Claim Filed,No
+WL-1552,62,Male,Port Harcourt,Auto,18,20240,0,No Claim Filed,No
+WL-1553,53,Female,Lagos,Auto,60,20240,0,No Claim Filed,No
+WL-1554,55,Female,Lagos,Health,32,32200,1,Settled,No
+WL-1555,49,Male,Enugu,Home,1,50600,0,No Claim Filed,No
+WL-1556,36,Male,Enugu,Auto,19,22000,1,Settled,No
+WL-1557,51,Male,Lagos,Health,16,32200,0,No Claim Filed,No
+WL-1558,58,Male,Abuja,Auto,4,20240,1,Delayed,Yes
+WL-1559,50,Female,Enugu,Health,60,32200,0,No Claim Filed,Yes
+WL-1560,43,Male,Lagos,Auto,46,22000,0,No Claim Filed,No
+WL-1561,25,Male,Lagos,Home,8,55000,1,Settled,No
+WL-1562,41,Male,Lagos,Auto,9,22000,0,No Claim Filed,No
+WL-1563,53,Male,Abuja,Health,1,32200,0,No Claim Filed,No
+WL-1564,57,Female,Lagos,Auto,10,26312,2,Settled,No
+WL-1565,25,Female,Lagos,Auto,25,22000,0,No Claim Filed,Yes
+WL-1566,48,Female,Lagos,Auto,16,20240,0,No Claim Filed,No
+WL-1567,38,Male,Abuja,Auto,60,22000,0,No Claim Filed,No
+WL-1568,33,Female,Enugu,Auto,2,22000,0,No Claim Filed,No
+WL-1569,43,Female,Port Harcourt,Auto,26,22000,0,No Claim Filed,Yes
+WL-1570,38,Female,Port Harcourt,Health,55,35000,0,No Claim Filed,No
+WL-1571,31,Male,Abuja,Health,19,35000,1,Delayed,No
+WL-1572,22,Male,Lagos,Auto,1,22000,0,No Claim Filed,No
+WL-1573,43,Female,Lagos,Health,8,35000,1,Settled,No
+WL-1574,47,Female,Kano,Auto,11,20240,0,No Claim Filed,No
+WL-1575,39,Male,Lagos,Auto,60,22000,0,No Claim Filed,No
+WL-1576,35,Male,Lagos,Auto,60,22000,0,No Claim Filed,No
+WL-1577,50,Male,Port Harcourt,Health,60,35420,1,Denied,Yes
+WL-1578,33,Female,Lagos,Auto,50,22000,1,Settled,No
+WL-1579,57,Male,Lagos,Home,13,50600,1,Delayed,Yes
+WL-1580,56,Female,Enugu,Auto,60,20240,0,No Claim Filed,No
+WL-1581,33,Male,Kano,Auto,60,22000,1,Settled,No
+WL-1582,28,Female,Lagos,Auto,13,22000,1,Settled,No
+WL-1583,50,Female,Enugu,Home,9,50600,0,No Claim Filed,No
+WL-1584,32,Male,Abuja,Health,23,35000,0,No Claim Filed,Yes
+WL-1585,54,Female,Port Harcourt,Health,6,32200,0,No Claim Filed,No
+WL-1586,27,Male,Lagos,Home,1,55000,1,Settled,No
+WL-1587,36,Female,Lagos,Home,60,55000,0,No Claim Filed,No
+WL-1588,53,Female,Abuja,Health,60,35420,1,Denied,Yes
+WL-1589,32,Male,Kano,Auto,5,22000,0,No Claim Filed,No
+WL-1590,44,Female,Abuja,Health,15,35000,0,No Claim Filed,No
+WL-1591,47,Female,Lagos,Auto,50,20240,0,No Claim Filed,No
+WL-1592,55,Male,Lagos,Health,31,32200,0,No Claim Filed,No
+WL-1593,55,Female,Port Harcourt,Health,15,32200,0,No Claim Filed,No
+WL-1594,50,Female,Lagos,Health,39,32200,0,No Claim Filed,No
+WL-1595,25,Female,Abuja,Auto,60,22000,1,Delayed,Yes
+WL-1596,38,Male,Lagos,Health,60,35000,0,No Claim Filed,Yes
+WL-1597,56,Male,Lagos,Home,14,50600,0,No Claim Filed,No
+WL-1598,34,Male,Abuja,Auto,6,22000,0,No Claim Filed,No
+WL-1599,62,Female,Abuja,Auto,60,20240,0,No Claim Filed,No
+WL-1600,60,Male,Lagos,Health,3,32200,0,No Claim Filed,Yes
+WL-1601,36,Female,Lagos,Home,36,55000,0,No Claim Filed,Yes
+WL-1602,50,Male,Port Harcourt,Auto,5,20240,0,No Claim Filed,No
+WL-1603,50,Female,Lagos,Auto,14,20240,0,No Claim Filed,No
+WL-1604,32,Male,Abuja,Auto,15,28600,3,Settled,Yes
+WL-1605,53,Male,Enugu,Auto,5,20240,0,No Claim Filed,No
+WL-1606,23,Male,Lagos,Home,60,55000,0,No Claim Filed,Yes
+WL-1607,35,Male,Kano,Health,1,35000,0,No Claim Filed,No
+WL-1608,41,Female,Lagos,Health,60,35000,0,No Claim Filed,Yes
+WL-1609,43,Female,Abuja,Auto,60,24200,1,Denied,Yes
+WL-1610,32,Female,Lagos,Health,11,35000,0,No Claim Filed,Yes
+WL-1611,48,Female,Enugu,Auto,35,20240,0,No Claim Filed,Yes
+WL-1612,24,Female,Lagos,Auto,9,22000,1,Settled,No
+WL-1613,38,Female,Lagos,Auto,40,22000,0,No Claim Filed,No
+WL-1614,49,Female,Enugu,Auto,24,26312,3,Settled,No
+WL-1615,50,Female,Abuja,Auto,11,20240,1,Settled,Yes
+WL-1616,42,Male,Abuja,Auto,15,22000,0,No Claim Filed,No
+WL-1617,37,Female,Lagos,Auto,33,22000,0,No Claim Filed,No
+WL-1618,58,Male,Port Harcourt,Auto,60,20240,0,No Claim Filed,No
+WL-1619,41,Female,Lagos,Health,4,35000,0,No Claim Filed,No
+WL-1620,27,Female,Lagos,Auto,24,22000,0,No Claim Filed,No
+WL-1621,40,Male,Abuja,Home,9,55000,0,No Claim Filed,Yes
+WL-1622,26,Male,Lagos,Auto,46,28600,2,Settled,Yes
+WL-1623,24,Female,Enugu,Health,3,35000,0,No Claim Filed,Yes
+WL-1624,22,Female,Kano,Home,33,55000,1,Delayed,No
+WL-1625,59,Male,Port Harcourt,Home,6,50600,1,Settled,No
+WL-1626,36,Female,Port Harcourt,Home,26,60500,1,Denied,No
+WL-1627,55,Female,Abuja,Auto,51,20240,0,No Claim Filed,No
+WL-1628,56,Male,Lagos,Auto,40,20240,0,No Claim Filed,No
+WL-1629,46,Female,Port Harcourt,Auto,40,20240,1,Settled,No
+WL-1630,45,Female,Lagos,Auto,21,22000,1,Settled,No
+WL-1631,33,Male,Lagos,Auto,60,28600,2,Settled,No
+WL-1632,39,Female,Port Harcourt,Home,25,60500,1,Denied,Yes
+WL-1633,36,Female,Abuja,Health,60,35000,0,No Claim Filed,Yes
+WL-1634,37,Male,Kano,Health,23,35000,0,No Claim Filed,Yes
+WL-1635,48,Male,Lagos,Home,20,50600,0,No Claim Filed,No
+WL-1636,29,Male,Abuja,Health,8,35000,1,Settled,No
+WL-1637,46,Female,Lagos,Health,23,32200,0,No Claim Filed,No
+WL-1638,38,Female,Abuja,Health,5,35000,1,Settled,No
+WL-1639,50,Female,Port Harcourt,Auto,58,26312,2,Settled,No
+WL-1640,29,Female,Abuja,Auto,32,22000,1,Settled,No
+WL-1641,36,Female,Lagos,Home,60,55000,0,No Claim Filed,Yes
+WL-1642,48,Male,Lagos,Home,3,50600,0,No Claim Filed,No
+WL-1643,28,Male,Lagos,Home,8,55000,1,Settled,No
+WL-1644,24,Male,Abuja,Auto,59,22000,0,No Claim Filed,No
+WL-1645,50,Male,Kano,Home,15,50600,0,No Claim Filed,No
+WL-1646,45,Female,Lagos,Auto,18,22000,0,No Claim Filed,No
+WL-1647,24,Female,Port Harcourt,Auto,56,22000,0,No Claim Filed,No
+WL-1648,41,Male,Kano,Auto,21,22000,0,No Claim Filed,No
+WL-1649,36,Female,Abuja,Auto,7,28600,2,Settled,No
+WL-1650,46,Female,Abuja,Auto,60,28943,2,Denied,Yes
+WL-1651,51,Male,Port Harcourt,Auto,1,26312,2,Settled,No
+WL-1652,35,Male,Lagos,Auto,60,22000,0,No Claim Filed,Yes
+WL-1653,28,Male,Lagos,Auto,2,28600,2,Settled,No
+WL-1654,38,Male,Lagos,Health,31,45500,3,Delayed,Yes
+WL-1655,41,Female,Enugu,Health,3,45500,2,Settled,No
+WL-1656,57,Male,Kano,Auto,35,22264,1,Denied,Yes
+WL-1657,30,Male,Port Harcourt,Auto,1,22000,1,Settled,No
+WL-1658,59,Male,Lagos,Health,52,32200,0,No Claim Filed,No
+WL-1659,43,Female,Lagos,Auto,18,22000,1,Settled,No
+WL-1660,23,Male,Lagos,Auto,3,22000,0,No Claim Filed,No
+WL-1661,45,Male,Lagos,Health,35,35000,0,No Claim Filed,Yes
+WL-1662,29,Male,Abuja,Home,19,71500,3,Settled,No
+WL-1663,32,Male,Enugu,Auto,6,22000,0,No Claim Filed,No
+WL-1664,34,Male,Kano,Auto,1,22000,0,No Claim Filed,Yes
+WL-1665,38,Female,Abuja,Auto,16,28600,2,Delayed,Yes
+WL-1666,29,Male,Lagos,Health,3,50050,3,Denied,Yes
+WL-1667,42,Male,Lagos,Auto,3,22000,0,No Claim Filed,No
+WL-1668,39,Female,Lagos,Auto,9,22000,1,Settled,No
+WL-1669,51,Male,Port Harcourt,Auto,28,20240,0,No Claim Filed,No
+WL-1670,39,Male,Port Harcourt,Home,22,55000,0,No Claim Filed,No
+WL-1671,52,Male,Lagos,Health,3,32200,0,No Claim Filed,No
+WL-1672,59,Female,Lagos,Health,60,32200,0,No Claim Filed,No
+WL-1673,53,Male,Lagos,Health,60,32200,0,No Claim Filed,Yes
+WL-1674,32,Female,Lagos,Auto,9,22000,0,No Claim Filed,No
+WL-1675,46,Female,Abuja,Home,4,65780,2,Settled,No
+WL-1676,54,Male,Lagos,Health,60,32200,1,Settled,Yes
+WL-1677,59,Female,Abuja,Auto,18,26312,2,Settled,No
+WL-1678,62,Male,Kano,Health,11,32200,1,Settled,Yes
+WL-1679,29,Male,Abuja,Health,19,35000,0,No Claim Filed,No
+WL-1680,32,Female,Lagos,Health,42,45500,2,Settled,No
+WL-1681,43,Female,Lagos,Auto,6,28600,2,Settled,No
+WL-1682,45,Female,Abuja,Home,41,55000,0,No Claim Filed,No
+WL-1683,62,Male,Lagos,Home,39,50600,0,No Claim Filed,No
+WL-1684,38,Male,Lagos,Auto,22,22000,1,Settled,No
+WL-1685,33,Female,Abuja,Auto,57,22000,1,Delayed,No
+WL-1686,53,Male,Abuja,Auto,4,26312,2,Settled,Yes
+WL-1687,36,Male,Port Harcourt,Home,26,55000,0,No Claim Filed,No
+WL-1688,37,Male,Lagos,Health,17,35000,0,No Claim Filed,No
+WL-1689,43,Male,Port Harcourt,Auto,16,22000,0,No Claim Filed,Yes
+WL-1690,49,Female,Lagos,Auto,9,20240,1,Settled,No
+WL-1691,41,Male,Lagos,Auto,14,22000,0,No Claim Filed,No
+WL-1692,54,Female,Abuja,Health,4,32200,0,No Claim Filed,Yes
+WL-1693,31,Male,Abuja,Auto,9,22000,0,No Claim Filed,No
+WL-1694,61,Female,Kano,Home,9,50600,1,Settled,Yes
+WL-1695,53,Male,Port Harcourt,Health,36,32200,0,No Claim Filed,No
+WL-1696,54,Male,Kano,Health,2,32200,0,No Claim Filed,No
+WL-1697,23,Male,Kano,Auto,30,22000,1,Settled,No
+WL-1698,54,Male,Abuja,Auto,8,26312,2,Delayed,Yes
+WL-1699,54,Male,Abuja,Auto,3,20240,0,No Claim Filed,Yes
+WL-1700,62,Female,Abuja,Auto,11,20240,0,No Claim Filed,Yes
+WL-1701,34,Female,Enugu,Auto,8,28600,2,Settled,Yes
+WL-1702,51,Male,Port Harcourt,Home,23,50600,0,No Claim Filed,No
+WL-1703,54,Male,Lagos,Auto,13,20240,1,Settled,No
+WL-1704,34,Male,Port Harcourt,Auto,60,22000,1,Settled,No
+WL-1705,47,Female,Lagos,Auto,60,20240,0,No Claim Filed,Yes
+WL-1706,43,Female,Lagos,Auto,17,22000,1,Delayed,No
+WL-1707,60,Female,Lagos,Home,45,50600,1,Settled,No
+WL-1708,23,Male,Abuja,Auto,1,22000,0,No Claim Filed,No
+WL-1709,59,Male,Kano,Auto,23,20240,0,No Claim Filed,No
+WL-1710,60,Male,Lagos,Health,39,41860,3,Settled,Yes
+WL-1711,47,Female,Lagos,Auto,7,20240,0,No Claim Filed,No
+WL-1712,36,Female,Lagos,Auto,2,22000,1,Settled,No
+WL-1713,55,Female,Abuja,Auto,5,26312,2,Settled,No
+WL-1714,63,Female,Lagos,Auto,17,20240,0,No Claim Filed,No
+WL-1715,61,Male,Lagos,Auto,20,20240,1,Settled,No
+WL-1716,32,Female,Lagos,Auto,14,28600,2,Settled,Yes
+WL-1717,24,Male,Abuja,Health,17,35000,0,No Claim Filed,No
+WL-1718,27,Female,Lagos,Auto,18,22000,0,No Claim Filed,No
+WL-1719,30,Male,Port Harcourt,Health,42,45500,2,Delayed,Yes
+WL-1720,27,Male,Lagos,Health,4,35000,0,No Claim Filed,No
+WL-1721,30,Female,Abuja,Auto,42,22000,0,No Claim Filed,No
+WL-1722,60,Female,Lagos,Auto,33,26312,2,Delayed,Yes
+WL-1723,52,Female,Abuja,Auto,38,20240,1,Settled,No
+WL-1724,53,Male,Lagos,Health,38,41860,2,Settled,No
+WL-1725,62,Female,Port Harcourt,Health,18,32200,0,No Claim Filed,No
+WL-1726,33,Male,Kano,Health,7,35000,0,No Claim Filed,No
+WL-1727,29,Female,Kano,Auto,22,22000,0,No Claim Filed,No
+WL-1728,29,Male,Abuja,Home,60,55000,1,Settled,No
+WL-1729,49,Female,Abuja,Auto,25,20240,1,Settled,Yes
+WL-1730,41,Female,Port Harcourt,Auto,1,22000,0,No Claim Filed,Yes
+WL-1731,28,Female,Abuja,Auto,2,22000,0,No Claim Filed,Yes
+WL-1732,32,Male,Lagos,Auto,60,22000,1,Settled,Yes
+WL-1733,41,Male,Port Harcourt,Auto,3,22000,0,No Claim Filed,No
+WL-1734,37,Female,Lagos,Health,2,35000,0,No Claim Filed,No
+WL-1735,25,Male,Lagos,Health,13,45500,2,Settled,No
+WL-1736,27,Female,Lagos,Home,60,55000,0,No Claim Filed,Yes
+WL-1737,43,Male,Lagos,Auto,11,22000,1,Settled,Yes
+WL-1738,47,Male,Abuja,Health,15,41860,2,Settled,No
+WL-1739,24,Female,Lagos,Auto,29,22000,0,No Claim Filed,No
+WL-1740,62,Female,Lagos,Auto,1,20240,0,No Claim Filed,Yes
+WL-1741,63,Female,Lagos,Auto,60,20240,0,No Claim Filed,No
+WL-1742,35,Female,Abuja,Auto,21,28600,2,Settled,No
+WL-1743,32,Male,Port Harcourt,Auto,18,22000,0,No Claim Filed,No
+WL-1744,39,Female,Lagos,Auto,56,22000,1,Settled,No
+WL-1745,33,Male,Lagos,Health,60,45500,3,Settled,Yes
+WL-1746,44,Female,Lagos,Home,16,78650,3,Denied,Yes
+WL-1747,33,Female,Kano,Auto,6,22000,0,No Claim Filed,No
+WL-1748,34,Male,Abuja,Home,48,55000,1,Settled,Yes
+WL-1749,46,Female,Abuja,Health,15,41860,3,Delayed,Yes
+WL-1750,40,Female,Lagos,Auto,60,22000,0,No Claim Filed,No
+WL-1751,57,Male,Port Harcourt,Health,60,32200,0,No Claim Filed,Yes
+WL-1752,29,Female,Abuja,Auto,4,22000,0,No Claim Filed,No
+WL-1753,50,Male,Lagos,Health,60,32200,0,No Claim Filed,Yes
+WL-1754,53,Male,Lagos,Health,13,32200,1,Settled,No
+WL-1755,39,Male,Lagos,Home,30,55000,0,No Claim Filed,No
+WL-1756,27,Male,Port Harcourt,Health,1,35000,1,Delayed,Yes
+WL-1757,39,Female,Kano,Health,60,35000,1,Settled,Yes
+WL-1758,40,Female,Abuja,Health,29,38500,1,Denied,Yes
+WL-1759,43,Female,Port Harcourt,Auto,29,22000,1,Settled,No
+WL-1760,58,Female,Lagos,Auto,60,20240,0,No Claim Filed,Yes
+WL-1761,53,Male,Abuja,Auto,20,20240,1,Settled,Yes
+WL-1762,62,Male,Abuja,Auto,15,20240,0,No Claim Filed,No
+WL-1763,24,Male,Lagos,Auto,57,22000,0,No Claim Filed,Yes
+WL-1764,49,Male,Kano,Home,39,50600,0,No Claim Filed,No
+WL-1765,31,Female,Lagos,Auto,60,28600,2,Settled,No
+WL-1766,56,Male,Lagos,Home,60,65780,2,Settled,Yes
+WL-1767,50,Male,Abuja,Health,14,32200,0,No Claim Filed,No
+WL-1768,36,Male,Abuja,Health,17,35000,0,No Claim Filed,Yes
+WL-1769,54,Female,Abuja,Home,9,50600,1,Settled,No
+WL-1770,28,Female,Lagos,Auto,31,22000,0,No Claim Filed,No
+WL-1771,33,Female,Port Harcourt,Home,13,55000,0,No Claim Filed,Yes
+WL-1772,51,Female,Abuja,Auto,44,20240,1,Settled,No
+WL-1773,42,Female,Abuja,Auto,4,22000,0,No Claim Filed,No
+WL-1774,52,Female,Enugu,Auto,4,20240,0,No Claim Filed,No
+WL-1775,45,Male,Port Harcourt,Auto,7,22000,0,No Claim Filed,No
+WL-1776,41,Female,Lagos,Health,3,35000,0,No Claim Filed,No
+WL-1777,58,Female,Port Harcourt,Auto,28,20240,0,No Claim Filed,Yes
+WL-1778,25,Female,Lagos,Auto,5,22000,0,No Claim Filed,Yes
+WL-1779,49,Female,Lagos,Home,5,50600,0,No Claim Filed,No
+WL-1780,41,Male,Lagos,Health,1,35000,0,No Claim Filed,No
+WL-1781,45,Female,Enugu,Auto,43,22000,1,Settled,No
+WL-1782,53,Female,Lagos,Health,47,41860,2,Settled,No
+WL-1783,62,Male,Abuja,Health,5,32200,0,No Claim Filed,No
+WL-1784,57,Female,Lagos,Home,38,50600,1,Settled,No
+WL-1785,55,Male,Port Harcourt,Auto,16,20240,0,No Claim Filed,No
+WL-1786,57,Female,Abuja,Auto,8,20240,0,No Claim Filed,Yes
+WL-1787,23,Female,Abuja,Auto,28,22000,0,No Claim Filed,No
+WL-1788,36,Male,Lagos,Auto,6,22000,0,No Claim Filed,No
+WL-1789,55,Female,Port Harcourt,Home,40,50600,1,Settled,Yes
+WL-1790,57,Male,Enugu,Auto,2,20240,0,No Claim Filed,No
+WL-1791,27,Female,Abuja,Home,60,55000,0,No Claim Filed,Yes
+WL-1792,60,Male,Abuja,Auto,3,20240,1,Settled,No
+WL-1793,63,Female,Kano,Home,25,50600,0,No Claim Filed,No
+WL-1794,33,Male,Lagos,Auto,60,22000,0,No Claim Filed,Yes
+WL-1795,24,Female,Port Harcourt,Home,1,55000,0,No Claim Filed,Yes
+WL-1796,39,Male,Kano,Home,20,55000,0,No Claim Filed,No
+WL-1797,61,Female,Lagos,Home,13,50600,0,No Claim Filed,Yes
+WL-1798,42,Female,Abuja,Auto,25,22000,0,No Claim Filed,No
+WL-1799,36,Female,Lagos,Auto,8,22000,0,No Claim Filed,No
+WL-1800,54,Female,Abuja,Health,2,32200,0,No Claim Filed,No
+WL-1801,56,Female,Abuja,Auto,28,22264,1,Denied,No
+WL-1802,47,Male,Lagos,Auto,16,22264,1,Denied,Yes
+WL-1803,29,Male,Abuja,Auto,28,28600,3,Delayed,Yes
+WL-1804,57,Male,Lagos,Auto,7,26312,2,Delayed,No
+WL-1805,51,Female,Lagos,Auto,12,26312,2,Settled,No
+WL-1806,44,Female,Lagos,Auto,24,24200,1,Denied,Yes
+WL-1807,63,Male,Kano,Auto,26,20240,1,Settled,No
+WL-1808,35,Female,Lagos,Auto,14,22000,0,No Claim Filed,No
+WL-1809,35,Female,Kano,Health,10,35000,1,Settled,No
+WL-1810,23,Female,Abuja,Auto,9,22000,0,No Claim Filed,Yes
+WL-1811,58,Male,Lagos,Auto,6,26312,2,Delayed,No
+WL-1812,26,Male,Port Harcourt,Home,12,55000,0,No Claim Filed,Yes
+WL-1813,59,Female,Abuja,Home,7,50600,1,Settled,Yes
+WL-1814,62,Female,Abuja,Home,29,50600,0,No Claim Filed,No
+WL-1815,35,Male,Lagos,Home,24,55000,0,No Claim Filed,Yes
+WL-1816,60,Female,Lagos,Auto,14,20240,0,No Claim Filed,No
+WL-1817,46,Female,Lagos,Health,12,32200,0,No Claim Filed,Yes
+WL-1818,41,Female,Lagos,Auto,8,22000,0,No Claim Filed,No
+WL-1819,23,Female,Lagos,Health,22,35000,0,No Claim Filed,No
+WL-1820,60,Male,Lagos,Auto,60,20240,0,No Claim Filed,Yes
+WL-1821,27,Male,Lagos,Health,33,35000,0,No Claim Filed,Yes
+WL-1822,38,Female,Lagos,Auto,39,22000,1,Settled,No
+WL-1823,46,Male,Lagos,Auto,51,20240,0,No Claim Filed,No
+WL-1824,49,Male,Lagos,Health,13,32200,0,No Claim Filed,Yes
+WL-1825,23,Male,Enugu,Auto,2,28600,3,Settled,No
+WL-1826,56,Male,Lagos,Auto,28,20240,0,No Claim Filed,No
+WL-1827,58,Male,Abuja,Auto,6,20240,0,No Claim Filed,Yes
+WL-1828,26,Male,Lagos,Auto,24,22000,0,No Claim Filed,No
+WL-1829,22,Male,Kano,Auto,38,22000,1,Settled,No
+WL-1830,61,Male,Lagos,Home,43,50600,0,No Claim Filed,No
+WL-1831,33,Female,Enugu,Auto,11,22000,0,No Claim Filed,Yes
+WL-1832,57,Female,Abuja,Auto,21,20240,1,Settled,No
+WL-1833,44,Female,Lagos,Auto,28,22000,0,No Claim Filed,No
+WL-1834,52,Male,Kano,Health,49,32200,1,Settled,No
+WL-1835,32,Male,Abuja,Health,41,35000,0,No Claim Filed,No
+WL-1836,31,Female,Lagos,Health,60,35000,0,No Claim Filed,No
+WL-1837,24,Female,Port Harcourt,Health,1,35000,1,Settled,No
+WL-1838,35,Male,Kano,Home,17,55000,0,No Claim Filed,No
+WL-1839,37,Male,Abuja,Home,9,71500,2,Settled,No
+WL-1840,31,Female,Lagos,Health,4,45500,2,Settled,No
+WL-1841,50,Male,Port Harcourt,Auto,60,20240,0,No Claim Filed,Yes
+WL-1842,31,Male,Abuja,Health,60,45500,2,Settled,Yes
+WL-1843,33,Female,Kano,Auto,6,22000,0,No Claim Filed,No
+WL-1844,51,Male,Abuja,Health,2,46046,2,Denied,Yes
+WL-1845,62,Male,Lagos,Health,10,32200,0,No Claim Filed,Yes
+WL-1846,22,Male,Kano,Health,51,35000,0,No Claim Filed,No
+WL-1847,26,Female,Lagos,Health,10,35000,0,No Claim Filed,No
+WL-1848,41,Male,Lagos,Auto,2,22000,0,No Claim Filed,No
+WL-1849,29,Male,Abuja,Auto,2,22000,0,No Claim Filed,No
+WL-1850,64,Male,Abuja,Auto,16,26312,2,Settled,No
+WL-1851,33,Female,Lagos,Home,60,71500,2,Delayed,Yes
+WL-1852,22,Male,Port Harcourt,Health,10,35000,0,No Claim Filed,No
+WL-1853,41,Female,Lagos,Health,16,35000,0,No Claim Filed,No
+WL-1854,49,Male,Lagos,Health,4,32200,1,Settled,No
+WL-1855,64,Female,Port Harcourt,Health,20,32200,0,No Claim Filed,Yes
+WL-1856,58,Female,Lagos,Home,34,50600,0,No Claim Filed,No
+WL-1857,58,Male,Lagos,Health,9,32200,0,No Claim Filed,No
+WL-1858,33,Male,Lagos,Health,10,35000,0,No Claim Filed,No
+WL-1859,58,Male,Enugu,Health,52,32200,0,No Claim Filed,No
+WL-1860,49,Male,Lagos,Auto,1,20240,1,Settled,No
+WL-1861,36,Female,Lagos,Health,29,35000,1,Settled,No
+WL-1862,27,Male,Abuja,Auto,15,22000,0,No Claim Filed,No
+WL-1863,41,Male,Abuja,Auto,10,28600,2,Settled,No
+WL-1864,35,Male,Lagos,Health,31,35000,0,No Claim Filed,Yes
+WL-1865,23,Female,Abuja,Auto,51,22000,0,No Claim Filed,Yes
+WL-1866,30,Male,Lagos,Home,23,55000,0,No Claim Filed,Yes
+WL-1867,58,Male,Enugu,Auto,1,20240,0,No Claim Filed,No
+WL-1868,41,Male,Lagos,Auto,18,22000,0,No Claim Filed,No
+WL-1869,47,Female,Lagos,Auto,18,20240,0,No Claim Filed,No
+WL-1870,50,Female,Lagos,Auto,23,20240,0,No Claim Filed,Yes
+WL-1871,22,Male,Lagos,Auto,32,22000,0,No Claim Filed,Yes
+WL-1872,56,Male,Abuja,Auto,1,20240,1,Settled,No
+WL-1873,27,Male,Lagos,Auto,20,22000,1,Settled,No
+WL-1874,58,Male,Lagos,Auto,25,20240,0,No Claim Filed,No
+WL-1875,26,Female,Port Harcourt,Auto,12,22000,1,Settled,Yes
+WL-1876,54,Female,Abuja,Health,31,41860,2,Settled,No
+WL-1877,35,Male,Lagos,Auto,8,22000,1,Settled,No
+WL-1878,33,Female,Lagos,Health,11,35000,0,No Claim Filed,No
+WL-1879,63,Male,Lagos,Health,60,32200,0,No Claim Filed,Yes
+WL-1880,41,Female,Lagos,Auto,13,24200,1,Denied,Yes
+WL-1881,45,Female,Lagos,Home,12,55000,0,No Claim Filed,Yes
+WL-1882,64,Male,Abuja,Health,26,32200,0,No Claim Filed,No
+WL-1883,55,Female,Kano,Health,60,32200,0,No Claim Filed,No
+WL-1884,46,Male,Lagos,Auto,60,20240,1,Settled,No
+WL-1885,50,Male,Lagos,Health,25,32200,1,Settled,Yes
+WL-1886,60,Male,Lagos,Health,1,32200,0,No Claim Filed,No
+WL-1887,52,Male,Lagos,Auto,60,20240,0,No Claim Filed,No
+WL-1888,64,Female,Lagos,Auto,24,26312,2,Delayed,Yes
+WL-1889,44,Female,Kano,Auto,13,22000,0,No Claim Filed,No
+WL-1890,59,Female,Abuja,Health,50,32200,0,No Claim Filed,No
+WL-1891,41,Female,Enugu,Auto,15,22000,0,No Claim Filed,No
+WL-1892,44,Female,Kano,Health,1,35000,1,Settled,No
+WL-1893,37,Male,Abuja,Auto,49,22000,1,Delayed,No
+WL-1894,63,Male,Abuja,Health,23,46046,2,Denied,Yes
+WL-1895,29,Male,Lagos,Auto,12,22000,0,No Claim Filed,No
+WL-1896,42,Female,Abuja,Auto,9,22000,0,No Claim Filed,Yes
+WL-1897,22,Female,Kano,Health,26,35000,0,No Claim Filed,No
+WL-1898,29,Male,Lagos,Auto,7,22000,1,Settled,No
+WL-1899,50,Female,Kano,Auto,11,20240,0,No Claim Filed,Yes
+WL-1900,53,Female,Lagos,Auto,29,20240,0,No Claim Filed,No
+WL-1901,59,Female,Kano,Auto,60,20240,1,Settled,No
+WL-1902,26,Male,Kano,Home,22,55000,0,No Claim Filed,No
+WL-1903,43,Male,Abuja,Health,40,35000,0,No Claim Filed,No
+WL-1904,55,Male,Abuja,Auto,41,26312,2,Settled,No
+WL-1905,22,Male,Abuja,Auto,31,22000,0,No Claim Filed,No
+WL-1906,47,Male,Port Harcourt,Auto,8,20240,0,No Claim Filed,No
+WL-1907,64,Female,Enugu,Health,57,32200,0,No Claim Filed,No
+WL-1908,31,Male,Port Harcourt,Auto,17,22000,0,No Claim Filed,No
+WL-1909,51,Female,Abuja,Auto,2,20240,0,No Claim Filed,No
+WL-1910,39,Male,Abuja,Auto,8,22000,1,Settled,No
+WL-1911,38,Female,Port Harcourt,Health,41,35000,0,No Claim Filed,Yes
+WL-1912,47,Male,Abuja,Auto,3,26312,2,Settled,No
+WL-1913,29,Female,Port Harcourt,Health,5,35000,0,No Claim Filed,No
+WL-1914,61,Female,Abuja,Auto,34,20240,0,No Claim Filed,No
+WL-1915,33,Male,Lagos,Auto,60,22000,0,No Claim Filed,No
+WL-1916,48,Male,Lagos,Auto,29,22264,1,Denied,Yes
+WL-1917,29,Female,Lagos,Auto,8,22000,0,No Claim Filed,No
+WL-1918,46,Male,Lagos,Auto,2,20240,1,Delayed,No
+WL-1919,25,Male,Lagos,Auto,27,22000,1,Settled,No
+WL-1920,54,Male,Abuja,Auto,2,26312,2,Settled,No
+WL-1921,22,Male,Lagos,Auto,27,24200,1,Denied,Yes
+WL-1922,40,Female,Lagos,Auto,8,22000,0,No Claim Filed,No
+WL-1923,52,Male,Port Harcourt,Home,60,50600,1,Settled,Yes
+WL-1924,37,Female,Enugu,Auto,19,28600,2,Settled,No
+WL-1925,35,Female,Port Harcourt,Health,8,45500,3,Settled,No
+WL-1926,26,Female,Enugu,Auto,54,22000,0,No Claim Filed,Yes
+WL-1927,62,Female,Abuja,Auto,9,20240,1,Settled,No
+WL-1928,47,Female,Lagos,Auto,11,20240,0,No Claim Filed,Yes
+WL-1929,49,Male,Abuja,Auto,51,20240,0,No Claim Filed,No
+WL-1930,23,Female,Port Harcourt,Auto,11,22000,1,Settled,No
+WL-1931,27,Female,Lagos,Auto,15,28600,2,Settled,No
+WL-1932,30,Female,Lagos,Health,12,35000,0,No Claim Filed,No
+WL-1933,54,Female,Port Harcourt,Auto,4,20240,1,Settled,No
+WL-1934,62,Male,Lagos,Auto,2,20240,0,No Claim Filed,No
+WL-1935,46,Male,Abuja,Auto,37,20240,0,No Claim Filed,Yes
+WL-1936,34,Female,Lagos,Health,30,35000,0,No Claim Filed,No
+WL-1937,30,Male,Abuja,Health,10,35000,0,No Claim Filed,No
+WL-1938,34,Female,Abuja,Auto,10,28600,2,Settled,No
+WL-1939,52,Male,Lagos,Auto,60,20240,0,No Claim Filed,Yes
+WL-1940,62,Male,Lagos,Auto,60,20240,0,No Claim Filed,No
+WL-1941,32,Male,Abuja,Auto,19,22000,0,No Claim Filed,No
+WL-1942,25,Male,Port Harcourt,Health,46,35000,0,No Claim Filed,No
+WL-1943,55,Male,Kano,Health,38,41860,2,Settled,No
+WL-1944,59,Male,Abuja,Auto,10,20240,0,No Claim Filed,No
+WL-1945,25,Female,Port Harcourt,Auto,2,22000,0,No Claim Filed,No
+WL-1946,59,Female,Lagos,Health,5,32200,1,Settled,No
+WL-1947,40,Male,Lagos,Auto,52,22000,0,No Claim Filed,No
+WL-1948,27,Female,Lagos,Auto,37,22000,1,Delayed,No
+WL-1949,55,Female,Abuja,Health,31,32200,0,No Claim Filed,No
+WL-1950,39,Female,Lagos,Auto,4,22000,0,No Claim Filed,Yes
+WL-1951,34,Male,Lagos,Auto,29,28600,2,Settled,No
+WL-1952,62,Female,Abuja,Auto,42,20240,1,Settled,No
+WL-1953,44,Female,Port Harcourt,Health,56,35000,0,No Claim Filed,No
+WL-1954,40,Male,Lagos,Auto,1,22000,1,Settled,No
+WL-1955,32,Male,Lagos,Home,33,71500,2,Settled,No
+WL-1956,22,Female,Lagos,Health,1,35000,0,No Claim Filed,No
+WL-1957,45,Male,Lagos,Auto,35,22000,0,No Claim Filed,No
+WL-1958,28,Female,Abuja,Auto,29,22000,0,No Claim Filed,No
+WL-1959,46,Male,Lagos,Auto,5,20240,0,No Claim Filed,No
+WL-1960,42,Female,Abuja,Auto,41,22000,0,No Claim Filed,No
+WL-1961,36,Female,Kano,Health,2,50050,2,Denied,Yes
+WL-1962,22,Male,Lagos,Health,50,35000,0,No Claim Filed,No
+WL-1963,33,Male,Enugu,Auto,9,22000,1,Settled,No
+WL-1964,28,Female,Lagos,Health,33,35000,0,No Claim Filed,No
+WL-1965,36,Female,Lagos,Auto,60,22000,0,No Claim Filed,No
+WL-1966,42,Female,Lagos,Health,12,35000,1,Settled,Yes
+WL-1967,40,Male,Lagos,Health,20,35000,0,No Claim Filed,No
+WL-1968,50,Male,Lagos,Auto,18,20240,0,No Claim Filed,Yes
+WL-1969,46,Male,Lagos,Auto,5,20240,0,No Claim Filed,No
+WL-1970,54,Female,Port Harcourt,Health,26,32200,1,Delayed,No
+WL-1971,53,Male,Kano,Health,39,32200,0,No Claim Filed,No
+WL-1972,56,Male,Abuja,Auto,60,20240,0,No Claim Filed,Yes
+WL-1973,59,Female,Lagos,Auto,54,26312,2,Settled,No
+WL-1974,47,Female,Abuja,Health,21,41860,3,Settled,No
+WL-1975,32,Male,Abuja,Auto,36,22000,0,No Claim Filed,Yes
+WL-1976,56,Male,Port Harcourt,Auto,46,20240,0,No Claim Filed,No
+WL-1977,29,Female,Port Harcourt,Auto,20,22000,1,Settled,No
+WL-1978,35,Female,Kano,Auto,4,22000,1,Delayed,No
+WL-1979,31,Male,Lagos,Auto,17,22000,0,No Claim Filed,No
+WL-1980,23,Female,Abuja,Home,52,55000,0,No Claim Filed,Yes
+WL-1981,30,Female,Lagos,Health,26,35000,1,Settled,No
+WL-1982,24,Male,Enugu,Auto,37,28600,2,Delayed,No
+WL-1983,42,Male,Lagos,Auto,6,22000,1,Settled,No
+WL-1984,47,Male,Lagos,Auto,60,20240,0,No Claim Filed,No
+WL-1985,29,Female,Lagos,Auto,15,22000,0,No Claim Filed,No
+WL-1986,23,Male,Port Harcourt,Home,30,55000,1,Settled,No
+WL-1987,27,Female,Lagos,Auto,1,22000,0,No Claim Filed,No
+WL-1988,49,Female,Lagos,Home,4,50600,0,No Claim Filed,No
+WL-1989,50,Male,Enugu,Auto,43,20240,0,No Claim Filed,Yes
+WL-1990,47,Female,Kano,Health,60,32200,0,No Claim Filed,No
+WL-1991,46,Female,Lagos,Auto,11,20240,0,No Claim Filed,No
+WL-1992,33,Male,Lagos,Auto,2,24200,1,Denied,Yes
+WL-1993,26,Male,Port Harcourt,Auto,13,22000,1,Settled,Yes
+WL-1994,55,Male,Kano,Health,1,41860,2,Delayed,Yes
+WL-1995,58,Female,Abuja,Health,6,32200,1,Delayed,Yes
+WL-1996,36,Female,Abuja,Health,40,35000,0,No Claim Filed,No
+WL-1997,57,Male,Lagos,Health,60,32200,0,No Claim Filed,Yes
+WL-1998,36,Female,Port Harcourt,Health,3,35000,0,No Claim Filed,No
+WL-1999,64,Male,Abuja,Auto,23,20240,0,No Claim Filed,Yes
+WL-2000,44,Male,Abuja,Auto,9,31460,2,Denied,Yes
+WL-2001,27,Male,Lagos,Health,5,35000,0,No Claim Filed,No
+WL-2002,64,Male,Kano,Health,7,32200,0,No Claim Filed,Yes
+WL-2003,42,Male,Abuja,Health,25,35000,0,No Claim Filed,No
+WL-2004,44,Female,Lagos,Auto,2,22000,0,No Claim Filed,No
+WL-2005,64,Male,Abuja,Auto,16,20240,1,Settled,No
+WL-2006,37,Female,Abuja,Home,5,55000,0,No Claim Filed,Yes
+WL-2007,36,Male,Abuja,Health,9,35000,0,No Claim Filed,Yes
+WL-2008,46,Male,Port Harcourt,Auto,6,20240,0,No Claim Filed,No
+WL-2009,57,Male,Abuja,Health,60,41860,2,Settled,Yes
+WL-2010,32,Female,Kano,Home,35,55000,0,No Claim Filed,Yes
+WL-2011,36,Male,Lagos,Auto,57,22000,0,No Claim Filed,Yes
+WL-2012,25,Male,Lagos,Health,14,35000,0,No Claim Filed,No
+WL-2013,42,Female,Lagos,Home,11,55000,0,No Claim Filed,Yes
+WL-2014,34,Male,Abuja,Home,14,55000,0,No Claim Filed,No
+WL-2015,43,Male,Abuja,Home,1,55000,1,Delayed,Yes
+WL-2016,40,Female,Kano,Auto,37,22000,1,Settled,No
+WL-2017,55,Male,Port Harcourt,Auto,13,20240,1,Settled,Yes
+WL-2018,35,Male,Abuja,Auto,11,22000,0,No Claim Filed,No
+WL-2019,25,Male,Enugu,Auto,26,22000,0,No Claim Filed,No
+WL-2020,48,Male,Lagos,Auto,17,20240,0,No Claim Filed,No
+WL-2021,50,Male,Port Harcourt,Auto,60,20240,0,No Claim Filed,Yes
+WL-2022,49,Male,Lagos,Auto,13,20240,0,No Claim Filed,No
+WL-2023,56,Male,Abuja,Auto,27,20240,0,No Claim Filed,No
+WL-2024,29,Male,Port Harcourt,Auto,11,22000,1,Settled,No
+WL-2025,37,Female,Abuja,Health,60,35000,1,Settled,Yes
+WL-2026,63,Male,Lagos,Auto,17,26312,2,Settled,No
+WL-2027,57,Male,Lagos,Health,29,32200,1,Settled,No
+WL-2028,51,Female,Abuja,Auto,4,20240,0,No Claim Filed,No
+WL-2029,39,Female,Port Harcourt,Auto,38,22000,0,No Claim Filed,No
+WL-2030,23,Male,Lagos,Home,9,55000,0,No Claim Filed,No
+WL-2031,34,Female,Kano,Auto,17,22000,0,No Claim Filed,No
+WL-2032,25,Male,Lagos,Auto,60,22000,0,No Claim Filed,No
+WL-2033,47,Male,Abuja,Auto,60,20240,0,No Claim Filed,No
+WL-2034,46,Female,Port Harcourt,Auto,16,20240,0,No Claim Filed,No
+WL-2035,51,Male,Abuja,Auto,51,20240,1,Settled,Yes
+WL-2036,32,Male,Enugu,Auto,2,22000,1,Settled,No
+WL-2037,28,Male,Abuja,Auto,53,22000,0,No Claim Filed,No
+WL-2038,52,Male,Abuja,Home,28,50600,0,No Claim Filed,No
+WL-2039,31,Male,Lagos,Health,19,35000,0,No Claim Filed,No
+WL-2040,60,Female,Lagos,Auto,60,20240,1,Settled,No
+WL-2041,34,Male,Lagos,Auto,53,22000,0,No Claim Filed,No
+WL-2042,52,Female,Port Harcourt,Auto,10,20240,1,Delayed,No
+WL-2043,28,Female,Lagos,Auto,45,22000,0,No Claim Filed,No
+WL-2044,63,Female,Lagos,Auto,3,20240,0,No Claim Filed,No
+WL-2045,63,Female,Lagos,Health,49,32200,0,No Claim Filed,No
+WL-2046,57,Female,Lagos,Auto,32,20240,0,No Claim Filed,No
+WL-2047,41,Male,Lagos,Health,3,35000,0,No Claim Filed,No
+WL-2048,25,Male,Kano,Auto,33,22000,1,Settled,No
+WL-2049,28,Male,Port Harcourt,Home,25,55000,0,No Claim Filed,No
+WL-2050,22,Female,Port Harcourt,Health,26,35000,0,No Claim Filed,Yes
+WL-2051,63,Female,Port Harcourt,Health,10,41860,2,Settled,Yes
+WL-2052,34,Male,Lagos,Auto,9,22000,0,No Claim Filed,No
+WL-2053,43,Male,Kano,Home,41,55000,0,No Claim Filed,No
+WL-2054,42,Male,Lagos,Health,9,35000,0,No Claim Filed,No
+WL-2055,43,Female,Lagos,Health,17,35000,1,Settled,No
+WL-2056,49,Male,Abuja,Auto,34,20240,1,Settled,No
+WL-2057,30,Female,Lagos,Health,3,35000,0,No Claim Filed,No
+WL-2058,47,Female,Port Harcourt,Auto,26,26312,2,Settled,Yes
+WL-2059,30,Male,Lagos,Health,25,35000,1,Delayed,No
+WL-2060,36,Male,Port Harcourt,Health,33,35000,0,No Claim Filed,No
+WL-2061,31,Male,Abuja,Auto,13,22000,1,Delayed,Yes
+WL-2062,45,Male,Lagos,Auto,17,22000,0,No Claim Filed,No
+WL-2063,63,Male,Port Harcourt,Auto,12,20240,1,Delayed,No
+WL-2064,29,Male,Lagos,Health,47,35000,0,No Claim Filed,Yes
+WL-2065,45,Female,Abuja,Auto,4,22000,1,Settled,No
+WL-2066,37,Male,Lagos,Auto,60,22000,0,No Claim Filed,No
+WL-2067,47,Male,Abuja,Auto,29,20240,1,Settled,No
+WL-2068,48,Female,Abuja,Health,60,32200,0,No Claim Filed,No
+WL-2069,58,Female,Lagos,Auto,16,20240,1,Settled,No
+WL-2070,25,Male,Enugu,Health,12,35000,0,No Claim Filed,No
+WL-2071,45,Female,Kano,Auto,60,28600,2,Settled,No
+WL-2072,40,Male,Port Harcourt,Health,3,35000,1,Settled,No
+WL-2073,57,Female,Port Harcourt,Home,4,50600,0,No Claim Filed,No
+WL-2074,60,Female,Lagos,Auto,10,26312,2,Settled,No
+WL-2075,31,Female,Abuja,Auto,60,22000,0,No Claim Filed,No
+WL-2076,46,Male,Lagos,Health,29,32200,1,Settled,No
+WL-2077,39,Female,Lagos,Auto,23,22000,1,Settled,No
+WL-2078,40,Male,Enugu,Auto,35,22000,0,No Claim Filed,Yes
+WL-2079,57,Male,Abuja,Health,16,41860,2,Settled,Yes
+WL-2080,31,Male,Lagos,Home,40,55000,0,No Claim Filed,Yes
+WL-2081,54,Male,Lagos,Health,15,32200,0,No Claim Filed,No
+WL-2082,26,Male,Abuja,Auto,50,22000,1,Settled,No
+WL-2083,56,Female,Lagos,Auto,9,22264,1,Denied,No
+WL-2084,55,Female,Lagos,Auto,10,20240,0,No Claim Filed,No
+WL-2085,54,Male,Lagos,Health,21,32200,0,No Claim Filed,No
+WL-2086,42,Male,Abuja,Health,16,35000,1,Settled,No
+WL-2087,38,Male,Abuja,Home,30,55000,0,No Claim Filed,No
+WL-2088,43,Male,Lagos,Auto,13,28600,2,Settled,Yes
+WL-2089,58,Male,Port Harcourt,Health,8,32200,1,Settled,No
+WL-2090,36,Female,Lagos,Auto,18,22000,0,No Claim Filed,No
+WL-2091,56,Male,Abuja,Auto,24,20240,0,No Claim Filed,Yes
+WL-2092,49,Male,Enugu,Health,5,32200,0,No Claim Filed,Yes
+WL-2093,28,Male,Abuja,Auto,23,22000,0,No Claim Filed,Yes
+WL-2094,53,Female,Kano,Health,11,35420,1,Denied,Yes
+WL-2095,32,Female,Kano,Health,14,45500,2,Settled,No
+WL-2096,31,Female,Abuja,Home,10,55000,0,No Claim Filed,No
+WL-2097,30,Female,Port Harcourt,Health,60,35000,0,No Claim Filed,Yes
+WL-2098,35,Male,Kano,Health,33,35000,0,No Claim Filed,No
+WL-2099,34,Male,Lagos,Auto,9,22000,1,Delayed,Yes
+WL-2100,46,Female,Lagos,Auto,30,20240,1,Settled,No
+WL-2101,23,Male,Kano,Auto,53,22000,1,Delayed,Yes
+WL-2102,56,Female,Port Harcourt,Auto,15,20240,0,No Claim Filed,No
+WL-2103,28,Male,Lagos,Health,50,45500,2,Settled,No
+WL-2104,42,Male,Lagos,Health,5,35000,0,No Claim Filed,Yes
+WL-2105,39,Male,Port Harcourt,Auto,49,22000,1,Settled,No
+WL-2106,24,Female,Abuja,Auto,22,22000,1,Settled,No
+WL-2107,63,Female,Abuja,Auto,8,20240,1,Settled,No
+WL-2108,60,Male,Port Harcourt,Health,15,32200,0,No Claim Filed,No
+WL-2109,62,Male,Abuja,Health,60,32200,1,Delayed,No
+WL-2110,32,Male,Abuja,Health,43,35000,0,No Claim Filed,No
+WL-2111,60,Male,Port Harcourt,Auto,25,20240,1,Settled,No
+WL-2112,45,Male,Port Harcourt,Auto,4,22000,0,No Claim Filed,No
+WL-2113,40,Male,Abuja,Health,16,35000,0,No Claim Filed,No
+WL-2114,25,Male,Lagos,Health,9,35000,0,No Claim Filed,No
+WL-2115,47,Male,Lagos,Auto,3,20240,1,Settled,No
+WL-2116,59,Male,Enugu,Health,22,32200,0,No Claim Filed,No
+WL-2117,63,Male,Lagos,Auto,60,22264,1,Denied,Yes
+WL-2118,53,Male,Lagos,Health,32,32200,1,Settled,No
+WL-2119,60,Male,Abuja,Health,9,35420,1,Denied,Yes
+WL-2120,57,Male,Port Harcourt,Health,24,32200,0,No Claim Filed,Yes
+WL-2121,61,Female,Lagos,Auto,60,20240,1,Settled,Yes
+WL-2122,58,Male,Lagos,Auto,37,20240,0,No Claim Filed,Yes
+WL-2123,54,Male,Lagos,Health,33,32200,0,No Claim Filed,Yes
+WL-2124,57,Male,Port Harcourt,Health,60,32200,0,No Claim Filed,Yes
+WL-2125,24,Female,Lagos,Health,46,35000,0,No Claim Filed,No
+WL-2126,30,Female,Lagos,Health,5,35000,0,No Claim Filed,No
+WL-2127,29,Female,Lagos,Auto,12,22000,0,No Claim Filed,No
+WL-2128,54,Female,Kano,Home,60,50600,0,No Claim Filed,No
+WL-2129,27,Male,Lagos,Health,19,35000,0,No Claim Filed,No
+WL-2130,62,Female,Lagos,Auto,4,20240,0,No Claim Filed,No
+WL-2131,60,Female,Abuja,Health,18,32200,0,No Claim Filed,No
+WL-2132,25,Male,Enugu,Auto,34,31460,2,Denied,No
+WL-2133,34,Male,Abuja,Auto,60,22000,0,No Claim Filed,Yes
+WL-2134,23,Male,Enugu,Auto,11,22000,0,No Claim Filed,No
+WL-2135,26,Female,Port Harcourt,Health,21,35000,0,No Claim Filed,No
+WL-2136,48,Male,Lagos,Home,60,50600,0,No Claim Filed,No
+WL-2137,53,Female,Abuja,Health,13,32200,0,No Claim Filed,No
+WL-2138,42,Male,Lagos,Auto,4,22000,0,No Claim Filed,Yes
+WL-2139,29,Male,Abuja,Auto,60,28600,2,Settled,Yes
+WL-2140,59,Male,Lagos,Auto,19,20240,1,Settled,No
+WL-2141,29,Male,Lagos,Auto,20,22000,1,Settled,No
+WL-2142,24,Female,Kano,Health,28,45500,3,Settled,No
+WL-2143,24,Female,Lagos,Home,1,71500,2,Settled,No
+WL-2144,43,Male,Kano,Auto,60,22000,1,Settled,No
+WL-2145,27,Female,Lagos,Health,13,38500,1,Denied,Yes
+WL-2146,23,Male,Lagos,Home,15,55000,0,No Claim Filed,No
+WL-2147,44,Female,Kano,Auto,6,22000,0,No Claim Filed,Yes
+WL-2148,23,Male,Abuja,Health,14,35000,0,No Claim Filed,Yes
+WL-2149,59,Male,Port Harcourt,Health,46,32200,0,No Claim Filed,No
+WL-2150,38,Male,Lagos,Health,46,50050,2,Denied,No
+WL-2151,56,Male,Abuja,Auto,60,20240,0,No Claim Filed,Yes
+WL-2152,55,Male,Port Harcourt,Health,15,35420,1,Denied,Yes
+WL-2153,44,Female,Abuja,Health,35,35000,0,No Claim Filed,No
+WL-2154,51,Female,Abuja,Auto,20,20240,0,No Claim Filed,No
+WL-2155,29,Female,Enugu,Auto,46,22000,0,No Claim Filed,Yes
+WL-2156,43,Male,Abuja,Auto,35,22000,0,No Claim Filed,No
+WL-2157,57,Male,Kano,Home,13,50600,0,No Claim Filed,No
+WL-2158,26,Male,Port Harcourt,Auto,12,22000,0,No Claim Filed,No
+WL-2159,34,Male,Port Harcourt,Health,9,35000,0,No Claim Filed,No
+WL-2160,50,Female,Lagos,Auto,25,20240,0,No Claim Filed,No
+WL-2161,52,Male,Lagos,Auto,60,22264,1,Denied,Yes
+WL-2162,37,Male,Kano,Auto,7,22000,0,No Claim Filed,No
+WL-2163,63,Male,Lagos,Auto,3,20240,0,No Claim Filed,No
+WL-2164,51,Female,Lagos,Auto,4,20240,0,No Claim Filed,No
+WL-2165,37,Male,Lagos,Health,43,35000,0,No Claim Filed,No
+WL-2166,33,Male,Lagos,Auto,13,22000,0,No Claim Filed,No
+WL-2167,38,Male,Kano,Auto,8,22000,0,No Claim Filed,No
+WL-2168,37,Male,Kano,Auto,13,22000,0,No Claim Filed,Yes
+WL-2169,33,Male,Abuja,Health,30,35000,1,Delayed,Yes
+WL-2170,29,Male,Lagos,Health,23,35000,0,No Claim Filed,No
+WL-2171,41,Female,Port Harcourt,Health,39,35000,0,No Claim Filed,Yes
+WL-2172,24,Male,Abuja,Home,12,55000,0,No Claim Filed,No
+WL-2173,37,Female,Enugu,Auto,17,22000,0,No Claim Filed,Yes
+WL-2174,51,Female,Abuja,Auto,4,20240,0,No Claim Filed,No
+WL-2175,44,Female,Lagos,Auto,3,24200,1,Denied,No
+WL-2176,49,Male,Abuja,Auto,18,20240,1,Delayed,Yes
+WL-2177,61,Male,Enugu,Health,11,32200,0,No Claim Filed,Yes
+WL-2178,26,Female,Abuja,Auto,27,28600,2,Settled,No
+WL-2179,41,Female,Abuja,Auto,2,22000,0,No Claim Filed,No
+WL-2180,61,Male,Lagos,Auto,4,20240,1,Delayed,No
+WL-2181,22,Female,Port Harcourt,Home,57,60500,1,Denied,Yes
+WL-2182,51,Male,Port Harcourt,Home,24,50600,1,Settled,No
+WL-2183,42,Male,Lagos,Auto,35,22000,0,No Claim Filed,No
+WL-2184,41,Male,Abuja,Auto,52,22000,0,No Claim Filed,Yes
+WL-2185,27,Male,Lagos,Health,18,35000,0,No Claim Filed,No
+WL-2186,43,Male,Lagos,Home,41,55000,0,No Claim Filed,Yes
+WL-2187,39,Female,Lagos,Auto,21,22000,0,No Claim Filed,No
+WL-2188,29,Male,Lagos,Auto,8,22000,0,No Claim Filed,No
+WL-2189,60,Male,Abuja,Home,12,50600,0,No Claim Filed,No
+WL-2190,53,Male,Lagos,Health,19,32200,1,Settled,No
+WL-2191,54,Male,Lagos,Auto,11,20240,0,No Claim Filed,No
+WL-2192,37,Male,Kano,Health,12,35000,1,Settled,No
+WL-2193,33,Female,Abuja,Home,12,55000,0,No Claim Filed,No
+WL-2194,59,Female,Abuja,Health,4,41860,2,Delayed,Yes
+WL-2195,55,Female,Lagos,Health,3,32200,0,No Claim Filed,No
+WL-2196,35,Female,Abuja,Health,2,35000,0,No Claim Filed,Yes
+WL-2197,57,Male,Lagos,Auto,4,28943,2,Denied,No
+WL-2198,54,Male,Port Harcourt,Health,12,32200,0,No Claim Filed,No
+WL-2199,44,Male,Lagos,Auto,26,22000,0,No Claim Filed,No
+WL-2200,23,Male,Abuja,Home,6,55000,0,No Claim Filed,No
+WL-2201,62,Female,Lagos,Auto,60,20240,0,No Claim Filed,Yes
+WL-2202,42,Male,Port Harcourt,Home,47,55000,0,No Claim Filed,No
+WL-2203,23,Male,Abuja,Auto,21,22000,0,No Claim Filed,Yes
+WL-2204,48,Female,Abuja,Auto,37,20240,1,Settled,Yes
+WL-2205,30,Female,Lagos,Auto,13,22000,1,Settled,No
+WL-2206,22,Female,Abuja,Health,2,35000,0,No Claim Filed,Yes
+WL-2207,32,Male,Enugu,Health,60,35000,1,Settled,No
+WL-2208,24,Male,Port Harcourt,Health,4,35000,0,No Claim Filed,No
+WL-2209,44,Male,Lagos,Auto,60,22000,0,No Claim Filed,No
+WL-2210,47,Male,Lagos,Auto,24,20240,0,No Claim Filed,Yes
+WL-2211,25,Male,Kano,Home,11,55000,1,Settled,No
+WL-2212,39,Male,Abuja,Health,20,35000,0,No Claim Filed,No
+WL-2213,27,Female,Abuja,Health,20,35000,1,Settled,No
+WL-2214,56,Male,Kano,Health,1,32200,0,No Claim Filed,No
+WL-2215,43,Female,Kano,Health,13,45500,2,Settled,No
+WL-2216,64,Female,Abuja,Auto,38,22264,1,Denied,Yes
+WL-2217,36,Male,Lagos,Health,21,35000,0,No Claim Filed,No
+WL-2218,43,Female,Lagos,Health,8,35000,1,Settled,No
+WL-2219,58,Male,Port Harcourt,Home,12,50600,0,No Claim Filed,No
+WL-2220,63,Male,Lagos,Health,56,32200,0,No Claim Filed,No
+WL-2221,33,Female,Lagos,Auto,21,22000,0,No Claim Filed,No
+WL-2222,63,Male,Lagos,Auto,22,20240,0,No Claim Filed,No
+WL-2223,59,Female,Lagos,Auto,60,20240,1,Settled,No
+WL-2224,39,Male,Abuja,Auto,11,22000,0,No Claim Filed,No
+WL-2225,56,Female,Abuja,Health,19,32200,0,No Claim Filed,Yes
+WL-2226,51,Male,Abuja,Home,47,50600,0,No Claim Filed,Yes
+WL-2227,45,Male,Lagos,Auto,40,22000,0,No Claim Filed,No
+WL-2228,63,Male,Kano,Auto,9,20240,0,No Claim Filed,No
+WL-2229,51,Female,Lagos,Home,5,55660,1,Denied,No
+WL-2230,35,Female,Port Harcourt,Health,34,45500,2,Settled,No
+WL-2231,27,Female,Kano,Auto,9,22000,0,No Claim Filed,No
+WL-2232,24,Male,Lagos,Health,60,35000,0,No Claim Filed,Yes
+WL-2233,37,Female,Abuja,Auto,4,22000,0,No Claim Filed,No
+WL-2234,28,Female,Kano,Auto,11,22000,1,Settled,Yes
+WL-2235,35,Female,Lagos,Auto,2,22000,0,No Claim Filed,No
+WL-2236,30,Male,Abuja,Auto,35,22000,0,No Claim Filed,Yes
+WL-2237,36,Female,Abuja,Auto,60,22000,1,Settled,No
+WL-2238,42,Female,Lagos,Home,29,55000,0,No Claim Filed,No
+WL-2239,56,Male,Port Harcourt,Health,60,32200,0,No Claim Filed,No
+WL-2240,23,Female,Kano,Auto,4,22000,1,Settled,No
+WL-2241,48,Female,Port Harcourt,Auto,3,20240,0,No Claim Filed,No
+WL-2242,23,Male,Lagos,Auto,52,22000,0,No Claim Filed,No
+WL-2243,56,Male,Lagos,Health,55,32200,0,No Claim Filed,Yes
+WL-2244,39,Male,Abuja,Health,50,35000,0,No Claim Filed,No
+WL-2245,35,Male,Lagos,Auto,46,22000,0,No Claim Filed,No
+WL-2246,41,Female,Abuja,Auto,13,28600,2,Delayed,Yes
+WL-2247,39,Male,Abuja,Health,7,35000,0,No Claim Filed,No
+WL-2248,31,Female,Abuja,Health,60,38500,1,Denied,Yes
+WL-2249,46,Female,Abuja,Auto,11,20240,0,No Claim Filed,No
+WL-2250,23,Male,Lagos,Health,15,35000,0,No Claim Filed,No
+WL-2251,46,Female,Lagos,Health,34,32200,0,No Claim Filed,No
+WL-2252,54,Female,Lagos,Auto,10,20240,0,No Claim Filed,No
+WL-2253,57,Female,Abuja,Auto,48,20240,0,No Claim Filed,Yes
+WL-2254,52,Female,Abuja,Auto,3,20240,0,No Claim Filed,No
+WL-2255,35,Female,Port Harcourt,Home,44,55000,0,No Claim Filed,No
+WL-2256,22,Female,Port Harcourt,Home,26,55000,0,No Claim Filed,No
+WL-2257,37,Male,Enugu,Home,24,71500,2,Settled,No
+WL-2258,24,Female,Lagos,Health,18,35000,0,No Claim Filed,No
+WL-2259,56,Female,Lagos,Health,10,32200,0,No Claim Filed,No
+WL-2260,62,Female,Lagos,Health,18,32200,0,No Claim Filed,No
+WL-2261,27,Male,Port Harcourt,Home,17,55000,0,No Claim Filed,No
+WL-2262,46,Female,Lagos,Auto,25,20240,1,Settled,Yes
+WL-2263,34,Male,Port Harcourt,Auto,10,22000,0,No Claim Filed,No
+WL-2264,55,Female,Abuja,Health,3,32200,0,No Claim Filed,Yes
+WL-2265,29,Male,Kano,Health,5,35000,0,No Claim Filed,No
+WL-2266,42,Male,Kano,Auto,34,22000,1,Settled,No
+WL-2267,55,Male,Lagos,Health,1,32200,0,No Claim Filed,Yes
+WL-2268,25,Male,Abuja,Health,55,35000,0,No Claim Filed,No
+WL-2269,46,Female,Abuja,Auto,34,20240,0,No Claim Filed,No
+WL-2270,36,Female,Lagos,Health,42,35000,0,No Claim Filed,No
+WL-2271,25,Female,Lagos,Auto,51,22000,0,No Claim Filed,Yes
+WL-2272,33,Male,Abuja,Home,4,71500,2,Delayed,Yes
+WL-2273,53,Male,Lagos,Auto,49,20240,1,Delayed,No
+WL-2274,53,Female,Abuja,Health,20,32200,0,No Claim Filed,No
+WL-2275,49,Female,Abuja,Auto,60,20240,0,No Claim Filed,Yes
+WL-2276,34,Male,Lagos,Auto,60,22000,0,No Claim Filed,No
+WL-2277,52,Male,Abuja,Health,1,32200,0,No Claim Filed,Yes
+WL-2278,35,Male,Lagos,Auto,14,22000,0,No Claim Filed,Yes
+WL-2279,41,Female,Port Harcourt,Auto,21,22000,0,No Claim Filed,No
+WL-2280,39,Female,Lagos,Auto,32,28600,2,Settled,No
+WL-2281,50,Male,Kano,Health,10,32200,0,No Claim Filed,No
+WL-2282,27,Male,Lagos,Health,9,45500,2,Settled,Yes
+WL-2283,53,Female,Lagos,Auto,14,20240,0,No Claim Filed,No
+WL-2284,50,Male,Lagos,Health,20,32200,0,No Claim Filed,No
+WL-2285,64,Male,Lagos,Health,60,32200,0,No Claim Filed,No
+WL-2286,23,Female,Lagos,Health,41,38500,1,Denied,Yes
+WL-2287,44,Male,Abuja,Auto,16,22000,0,No Claim Filed,No
+WL-2288,40,Male,Abuja,Health,2,38500,1,Denied,Yes
+WL-2289,52,Female,Lagos,Auto,6,20240,1,Settled,No
+WL-2290,26,Female,Lagos,Auto,18,22000,1,Delayed,No
+WL-2291,40,Female,Port Harcourt,Auto,48,22000,1,Settled,Yes
+WL-2292,55,Female,Abuja,Health,14,32200,1,Settled,No
+WL-2293,31,Female,Lagos,Auto,22,22000,1,Settled,No
+WL-2294,46,Female,Port Harcourt,Home,60,50600,0,No Claim Filed,No
+WL-2295,23,Male,Lagos,Auto,60,22000,1,Settled,No
+WL-2296,32,Female,Port Harcourt,Auto,7,28600,2,Settled,No
+WL-2297,52,Female,Lagos,Auto,2,20240,0,No Claim Filed,No
+WL-2298,36,Male,Lagos,Auto,11,28600,2,Settled,No
+WL-2299,30,Male,Kano,Auto,34,22000,0,No Claim Filed,No
+WL-2300,44,Male,Lagos,Auto,60,22000,0,No Claim Filed,No
+WL-2301,40,Male,Port Harcourt,Auto,3,22000,0,No Claim Filed,No
+WL-2302,30,Male,Lagos,Auto,1,22000,0,No Claim Filed,No
+WL-2303,56,Female,Abuja,Auto,60,20240,1,Settled,No
+WL-2304,42,Female,Kano,Auto,39,28600,2,Settled,No
+WL-2305,30,Male,Lagos,Health,60,35000,1,Settled,No
+WL-2306,49,Male,Port Harcourt,Health,15,41860,2,Settled,No
+WL-2307,28,Male,Abuja,Health,16,35000,0,No Claim Filed,Yes
+WL-2308,37,Female,Abuja,Auto,6,22000,0,No Claim Filed,No
+WL-2309,37,Male,Abuja,Health,4,35000,0,No Claim Filed,No
+WL-2310,54,Male,Kano,Home,25,50600,1,Delayed,Yes
+WL-2311,25,Male,Lagos,Auto,13,22000,0,No Claim Filed,Yes
+WL-2312,25,Male,Lagos,Auto,3,28600,3,Settled,No
+WL-2313,60,Male,Kano,Auto,60,20240,1,Settled,No
+WL-2314,61,Female,Port Harcourt,Auto,7,28943,2,Denied,No
+WL-2315,38,Female,Lagos,Auto,39,22000,0,No Claim Filed,No
+WL-2316,58,Female,Abuja,Health,10,32200,0,No Claim Filed,No
+WL-2317,60,Male,Abuja,Auto,48,20240,1,Settled,No
+WL-2318,50,Female,Lagos,Home,4,50600,1,Settled,No
+WL-2319,57,Female,Lagos,Auto,40,20240,0,No Claim Filed,Yes
+WL-2320,59,Male,Abuja,Auto,3,26312,2,Settled,Yes
+WL-2321,60,Female,Lagos,Home,17,50600,1,Delayed,Yes
+WL-2322,58,Male,Port Harcourt,Health,38,32200,0,No Claim Filed,No
+WL-2323,56,Female,Port Harcourt,Auto,6,20240,0,No Claim Filed,No
+WL-2324,28,Male,Lagos,Health,10,35000,0,No Claim Filed,No
+WL-2325,48,Female,Lagos,Health,57,32200,0,No Claim Filed,No
+WL-2326,49,Male,Lagos,Auto,60,20240,1,Delayed,No
+WL-2327,43,Female,Abuja,Auto,2,22000,0,No Claim Filed,No
+WL-2328,35,Female,Port Harcourt,Health,6,35000,1,Settled,No
+WL-2329,28,Female,Lagos,Auto,4,22000,1,Settled,Yes
+WL-2330,58,Male,Abuja,Auto,6,20240,0,No Claim Filed,No
+WL-2331,43,Male,Lagos,Auto,60,22000,0,No Claim Filed,Yes
+WL-2332,26,Female,Lagos,Auto,23,22000,0,No Claim Filed,Yes
+WL-2333,23,Male,Lagos,Home,18,55000,0,No Claim Filed,No
+WL-2334,48,Male,Lagos,Auto,60,20240,0,No Claim Filed,Yes
+WL-2335,42,Female,Lagos,Home,23,71500,2,Settled,Yes
+WL-2336,59,Male,Lagos,Auto,31,20240,0,No Claim Filed,No
+WL-2337,36,Male,Kano,Auto,12,22000,0,No Claim Filed,No
+WL-2338,42,Male,Port Harcourt,Auto,14,22000,0,No Claim Filed,No
+WL-2339,31,Male,Lagos,Health,26,35000,0,No Claim Filed,Yes
+WL-2340,44,Female,Lagos,Home,3,55000,0,No Claim Filed,No
+WL-2341,60,Female,Lagos,Auto,9,22264,1,Denied,Yes
+WL-2342,26,Female,Lagos,Auto,7,22000,0,No Claim Filed,No
+WL-2343,22,Female,Abuja,Health,1,45500,2,Settled,No
+WL-2344,34,Male,Lagos,Health,22,35000,0,No Claim Filed,No
+WL-2345,42,Male,Lagos,Auto,24,28600,2,Delayed,Yes
+WL-2346,47,Male,Lagos,Health,14,41860,2,Settled,No
+WL-2347,42,Male,Lagos,Health,9,35000,0,No Claim Filed,No
+WL-2348,39,Female,Lagos,Auto,30,22000,0,No Claim Filed,No
+WL-2349,58,Male,Port Harcourt,Auto,5,20240,0,No Claim Filed,Yes
+WL-2350,53,Male,Lagos,Auto,21,20240,1,Settled,No
+WL-2351,57,Male,Abuja,Health,42,35420,1,Denied,No
+WL-2352,38,Female,Abuja,Health,6,35000,0,No Claim Filed,No
+WL-2353,56,Female,Kano,Auto,40,20240,0,No Claim Filed,Yes
+WL-2354,32,Male,Kano,Auto,41,22000,1,Delayed,Yes
+WL-2355,42,Female,Port Harcourt,Auto,2,28600,3,Settled,No
+WL-2356,47,Male,Lagos,Health,1,32200,1,Settled,No
+WL-2357,25,Male,Abuja,Auto,60,22000,1,Settled,No
+WL-2358,55,Female,Port Harcourt,Auto,7,20240,0,No Claim Filed,No
+WL-2359,39,Male,Lagos,Auto,49,22000,1,Settled,No
+WL-2360,61,Female,Abuja,Auto,24,20240,1,Settled,No
+WL-2361,56,Female,Kano,Auto,9,20240,1,Settled,Yes
+WL-2362,62,Female,Abuja,Auto,4,20240,0,No Claim Filed,No
+WL-2363,50,Female,Lagos,Auto,20,20240,0,No Claim Filed,No
+WL-2364,50,Male,Lagos,Health,15,32200,0,No Claim Filed,No
+WL-2365,59,Female,Lagos,Auto,34,20240,0,No Claim Filed,No
+WL-2366,63,Male,Lagos,Auto,60,20240,0,No Claim Filed,No
+WL-2367,42,Female,Abuja,Health,46,35000,1,Settled,No
+WL-2368,63,Female,Port Harcourt,Auto,10,20240,0,No Claim Filed,No
+WL-2369,34,Female,Lagos,Health,60,35000,0,No Claim Filed,No
+WL-2370,62,Female,Kano,Auto,51,20240,1,Settled,No
+WL-2371,38,Male,Lagos,Auto,60,28600,2,Settled,No
+WL-2372,30,Female,Lagos,Auto,18,22000,0,No Claim Filed,Yes
+WL-2373,62,Female,Port Harcourt,Auto,42,20240,0,No Claim Filed,Yes
+WL-2374,22,Female,Port Harcourt,Health,26,45500,2,Settled,No
+WL-2375,23,Female,Abuja,Auto,11,28600,2,Settled,No
+WL-2376,50,Male,Kano,Auto,60,20240,0,No Claim Filed,No
+WL-2377,54,Male,Port Harcourt,Auto,2,20240,0,No Claim Filed,No
+WL-2378,31,Female,Kano,Auto,5,22000,0,No Claim Filed,No
+WL-2379,61,Female,Lagos,Auto,60,20240,1,Delayed,Yes
+WL-2380,42,Male,Port Harcourt,Auto,2,22000,0,No Claim Filed,No
+WL-2381,49,Female,Enugu,Auto,60,20240,0,No Claim Filed,No
+WL-2382,32,Male,Port Harcourt,Health,36,35000,0,No Claim Filed,Yes
+WL-2383,55,Female,Lagos,Auto,2,26312,2,Settled,No
+WL-2384,29,Male,Abuja,Health,16,35000,0,No Claim Filed,No
+WL-2385,43,Male,Abuja,Home,40,55000,0,No Claim Filed,No
+WL-2386,29,Male,Lagos,Auto,25,28600,2,Settled,Yes
+WL-2387,36,Male,Enugu,Health,60,35000,0,No Claim Filed,No
+WL-2388,38,Male,Lagos,Health,57,35000,0,No Claim Filed,Yes
+WL-2389,44,Male,Lagos,Auto,12,22000,1,Settled,No
+WL-2390,45,Male,Kano,Home,3,55000,0,No Claim Filed,No
+WL-2391,40,Female,Abuja,Auto,60,22000,1,Settled,No
+WL-2392,26,Female,Lagos,Auto,21,22000,0,No Claim Filed,No
+WL-2393,53,Male,Abuja,Health,3,32200,0,No Claim Filed,No
+WL-2394,22,Female,Abuja,Auto,48,28600,2,Settled,No
+WL-2395,44,Male,Lagos,Auto,57,22000,0,No Claim Filed,No
+WL-2396,58,Female,Enugu,Auto,29,20240,1,Settled,No
+WL-2397,29,Female,Abuja,Health,17,35000,0,No Claim Filed,Yes
+WL-2398,34,Male,Abuja,Health,31,35000,0,No Claim Filed,No
+WL-2399,29,Male,Abuja,Health,35,35000,1,Settled,Yes
+WL-2400,44,Male,Abuja,Home,60,55000,0,No Claim Filed,Yes
+WL-2401,64,Male,Lagos,Auto,60,20240,0,No Claim Filed,No
+WL-2402,22,Female,Lagos,Auto,21,22000,0,No Claim Filed,No
+WL-2403,45,Male,Abuja,Health,45,35000,0,No Claim Filed,No
+WL-2404,56,Male,Port Harcourt,Health,60,32200,1,Delayed,Yes
+WL-2405,45,Male,Lagos,Auto,5,24200,1,Denied,No
+WL-2406,38,Male,Abuja,Auto,1,22000,1,Settled,No
+WL-2407,26,Male,Port Harcourt,Health,58,35000,1,Settled,No
+WL-2408,41,Male,Lagos,Home,7,55000,0,No Claim Filed,No
+WL-2409,42,Female,Lagos,Health,2,35000,0,No Claim Filed,No
+WL-2410,61,Male,Lagos,Auto,5,20240,1,Settled,No
+WL-2411,52,Male,Abuja,Home,14,50600,0,No Claim Filed,No
+WL-2412,57,Female,Lagos,Home,7,50600,0,No Claim Filed,No
+WL-2413,32,Male,Lagos,Auto,11,28600,2,Settled,No
+WL-2414,36,Female,Abuja,Health,60,35000,0,No Claim Filed,No
+WL-2415,40,Female,Abuja,Health,35,35000,0,No Claim Filed,No
+WL-2416,28,Male,Lagos,Home,35,55000,0,No Claim Filed,No
+WL-2417,49,Male,Lagos,Health,3,32200,1,Settled,No
+WL-2418,64,Male,Port Harcourt,Health,37,32200,0,No Claim Filed,No
+WL-2419,26,Male,Kano,Health,38,35000,0,No Claim Filed,No
+WL-2420,26,Male,Kano,Auto,31,28600,2,Settled,No
+WL-2421,51,Male,Abuja,Health,8,32200,1,Settled,No
+WL-2422,53,Male,Lagos,Health,16,35420,1,Denied,No
+WL-2423,29,Male,Lagos,Home,53,55000,0,No Claim Filed,Yes
+WL-2424,31,Female,Lagos,Auto,32,22000,0,No Claim Filed,Yes
+WL-2425,59,Female,Lagos,Health,38,32200,0,No Claim Filed,No
+WL-2426,53,Male,Abuja,Auto,25,20240,0,No Claim Filed,No
+WL-2427,49,Male,Lagos,Health,17,32200,0,No Claim Filed,No
+WL-2428,38,Female,Lagos,Health,40,35000,0,No Claim Filed,No
+WL-2429,52,Female,Enugu,Auto,2,20240,0,No Claim Filed,No
+WL-2430,29,Female,Lagos,Auto,32,22000,1,Settled,No
+WL-2431,61,Male,Lagos,Auto,60,20240,1,Settled,No
+WL-2432,46,Female,Lagos,Auto,43,20240,0,No Claim Filed,Yes
+WL-2433,30,Male,Abuja,Health,10,35000,0,No Claim Filed,No
+WL-2434,23,Male,Abuja,Auto,10,22000,0,No Claim Filed,No
+WL-2435,36,Male,Lagos,Auto,31,22000,0,No Claim Filed,No
+WL-2436,24,Male,Abuja,Auto,60,22000,0,No Claim Filed,Yes
+WL-2437,57,Male,Port Harcourt,Auto,25,20240,0,No Claim Filed,Yes
+WL-2438,25,Male,Port Harcourt,Health,22,45500,2,Delayed,No
+WL-2439,35,Female,Enugu,Auto,5,22000,1,Settled,No
+WL-2440,62,Female,Port Harcourt,Home,36,50600,1,Settled,No
+WL-2441,62,Male,Abuja,Auto,35,26312,2,Settled,No
+WL-2442,46,Male,Lagos,Auto,60,20240,1,Settled,No
+WL-2443,31,Male,Lagos,Auto,11,22000,1,Settled,Yes
+WL-2444,42,Female,Lagos,Health,40,35000,0,No Claim Filed,No
+WL-2445,57,Male,Abuja,Health,16,32200,0,No Claim Filed,Yes
+WL-2446,33,Female,Port Harcourt,Home,23,55000,1,Settled,No
+WL-2447,48,Male,Abuja,Health,48,32200,0,No Claim Filed,No
+WL-2448,61,Male,Lagos,Auto,8,20240,1,Settled,No
+WL-2449,23,Female,Abuja,Health,12,45500,2,Settled,Yes
+WL-2450,34,Female,Kano,Home,42,60500,1,Denied,Yes
+WL-2451,53,Male,Abuja,Auto,24,20240,0,No Claim Filed,No
+WL-2452,52,Male,Port Harcourt,Auto,3,20240,0,No Claim Filed,No
+WL-2453,37,Female,Port Harcourt,Health,16,35000,1,Settled,No
+WL-2454,53,Male,Kano,Auto,25,26312,2,Settled,No
+WL-2455,53,Female,Port Harcourt,Home,60,50600,0,No Claim Filed,Yes
+WL-2456,55,Male,Port Harcourt,Auto,6,22264,1,Denied,No
+WL-2457,32,Female,Lagos,Auto,47,22000,1,Settled,No
+WL-2458,31,Female,Lagos,Home,4,55000,0,No Claim Filed,No
+WL-2459,36,Male,Abuja,Health,8,35000,1,Settled,No
+WL-2460,38,Female,Lagos,Auto,8,22000,0,No Claim Filed,No
+WL-2461,61,Male,Enugu,Home,59,50600,0,No Claim Filed,No
+WL-2462,39,Male,Lagos,Auto,7,22000,0,No Claim Filed,Yes
+WL-2463,30,Female,Kano,Auto,44,22000,1,Settled,No
+WL-2464,46,Male,Lagos,Home,18,50600,1,Settled,No
+WL-2465,61,Female,Lagos,Auto,60,20240,0,No Claim Filed,Yes
+WL-2466,35,Male,Kano,Auto,52,28600,2,Settled,No
+WL-2467,46,Male,Lagos,Auto,38,20240,1,Settled,No
+WL-2468,43,Male,Lagos,Health,58,38500,1,Denied,Yes
+WL-2469,51,Male,Lagos,Auto,29,20240,0,No Claim Filed,No
+WL-2470,41,Male,Abuja,Health,53,35000,0,No Claim Filed,No
+WL-2471,42,Female,Lagos,Health,9,35000,0,No Claim Filed,No
+WL-2472,53,Female,Abuja,Auto,3,26312,2,Settled,No
+WL-2473,42,Female,Abuja,Health,27,35000,0,No Claim Filed,No
+WL-2474,56,Male,Port Harcourt,Home,17,65780,3,Settled,Yes
+WL-2475,53,Male,Port Harcourt,Auto,16,20240,1,Settled,Yes
+WL-2476,51,Male,Abuja,Auto,21,20240,1,Settled,No
+WL-2477,60,Male,Lagos,Auto,13,20240,1,Settled,No
+WL-2478,33,Male,Port Harcourt,Health,28,35000,0,No Claim Filed,No
+WL-2479,62,Male,Lagos,Home,1,50600,1,Settled,No
+WL-2480,39,Male,Abuja,Auto,60,22000,0,No Claim Filed,Yes
+WL-2481,42,Female,Lagos,Auto,60,22000,1,Settled,No
+WL-2482,34,Male,Kano,Auto,60,22000,1,Settled,No
+WL-2483,42,Male,Lagos,Health,13,38500,1,Denied,No
+WL-2484,29,Male,Lagos,Auto,22,22000,1,Delayed,Yes
+WL-2485,61,Male,Abuja,Health,60,32200,0,No Claim Filed,No
+WL-2486,28,Female,Abuja,Auto,60,22000,0,No Claim Filed,Yes
+WL-2487,44,Male,Lagos,Health,44,35000,1,Settled,No
+WL-2488,53,Male,Abuja,Auto,15,20240,0,No Claim Filed,Yes
+WL-2489,32,Male,Port Harcourt,Health,24,35000,0,No Claim Filed,No
+WL-2490,43,Male,Enugu,Auto,45,22000,0,No Claim Filed,No
+WL-2491,43,Male,Abuja,Health,9,35000,0,No Claim Filed,No
+WL-2492,64,Female,Lagos,Auto,28,20240,0,No Claim Filed,No
+WL-2493,46,Female,Lagos,Auto,50,20240,1,Delayed,Yes
+WL-2494,43,Female,Kano,Auto,35,22000,1,Settled,No
+WL-2495,49,Male,Port Harcourt,Health,19,32200,0,No Claim Filed,No
+WL-2496,50,Female,Lagos,Auto,25,26312,2,Delayed,Yes
+WL-2497,34,Male,Lagos,Auto,60,22000,0,No Claim Filed,No
+WL-2498,39,Male,Port Harcourt,Health,26,35000,0,No Claim Filed,No
+WL-2499,23,Female,Lagos,Health,44,35000,1,Settled,No
+WL-2500,50,Male,Lagos,Auto,37,20240,1,Settled,No
